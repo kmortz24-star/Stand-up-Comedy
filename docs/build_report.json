@@ -4,17 +4,17 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 83,
+    "Hidden Gems": 85,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 55,
+    "Viral & Rising Comedians": 63,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 211,
-    "CD": 192,
+    "Comedians AB": 213,
+    "CD": 193,
     "EFGHI": 171,
     "J": 195,
-    "KLM": 241,
-    "NOPQR": 194,
-    "STUVWXYZ": 193,
+    "KLM": 244,
+    "NOPQR": 195,
+    "STUVWXYZ": 195,
     "Stand-Up TV Shows": 37
   },
   "total_unique_records": 3038,
@@ -1095,8 +1095,8 @@
       "The Comedy Lineup": 16,
       "Premium Blend": 97,
       "John Oliver's New York Stand-Up Show": 26,
-      "The Half Hour": 74,
       "Comedy Now!": 6,
+      "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
       "The Degenerates": 12,
       "Just for Laughs: All Access": 28,
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 50,
-      "hidden_gems_added": 53,
-      "alphabetical_full_specials_added": 66
+      "viral_and_rising_added": 58,
+      "hidden_gems_added": 55,
+      "alphabetical_full_specials_added": 75
     }
   },
   "rankings": {

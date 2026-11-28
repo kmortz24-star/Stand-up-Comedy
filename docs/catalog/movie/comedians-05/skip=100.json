@@ -260,10 +260,28 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_J2mYyGhtajM",
+      "type": "movie",
+      "name": "Lucas O'Neil | Emotional Man (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/J2mYyGhtajM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/J2mYyGhtajM/hqdefault.jpg",
+      "description": "Lucas O'Neil · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt38907278",
       "type": "movie",
       "name": "Luis J. Gomez: You're Making This Worse",
       "poster": "https://image.tmdb.org/t/p/w500/xf3bQFyoTBGa7aqXO9MgX7uai5j.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_s3V9HM4xySw",
+      "type": "movie",
+      "name": "Luke Heggie | Tiprat (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/s3V9HM4xySw/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/s3V9HM4xySw/hqdefault.jpg",
+      "description": "Luke Heggie · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
     },
     {
@@ -335,20 +353,6 @@
       "name": "Marc Maron: From Bleak to Dark",
       "poster": "https://image.tmdb.org/t/p/w500/dap1rGaaxLUW1K2kDKgkO7qu2nb.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tt36048590",
-      "type": "movie",
-      "name": "Marc Maron: Panicked",
-      "poster": "https://image.tmdb.org/t/p/w500/bwViCxMfpewW38VDVHxdiJq6rcK.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39132072",
-      "type": "movie",
-      "name": "Marcello Hernández: American Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

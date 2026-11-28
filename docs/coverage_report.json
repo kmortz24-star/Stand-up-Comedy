@@ -9,7 +9,7 @@
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3038,
     "tv_review_leads": 3296,
-    "youtube_review_candidates": 330
+    "youtube_review_candidates": 372
   },
   "comedians": [
     {
@@ -168,7 +168,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 7,
       "independent_unmatched_works": [
         {
           "title": "Flying Saucer Tour Vol. 1",
@@ -400,7 +400,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 4,
       "independent_unmatched_works": [
         {
           "title": "Live (Tig Notaro album)",
@@ -419,7 +419,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 4,
+      "youtube_review_candidates": 7,
       "independent_unmatched_works": [
         {
           "title": "These Are Jokes",
@@ -1420,7 +1420,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 8,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

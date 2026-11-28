@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt9170648",
+      "type": "movie",
+      "name": "Trevor Noah: Son of Patricia",
+      "poster": "https://image.tmdb.org/t/p/w500/dQefCK4Y94gngyAaemJkoKakcEm.jpg",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt30028158",
+      "type": "movie",
+      "name": "Trevor Noah: Where Was I",
+      "poster": "https://image.tmdb.org/t/p/w500/nt2uIRpYZ68g0J7dCSnJZqA5unS.jpg",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:1614256",
       "type": "movie",
       "name": "Trevor Noah: The LOST South African Show",
