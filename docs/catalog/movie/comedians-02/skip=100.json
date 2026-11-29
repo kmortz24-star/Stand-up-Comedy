@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt0930053",
+      "type": "movie",
+      "name": "Dara Ó Briain: Live at the Theatre Royal",
+      "poster": "https://image.tmdb.org/t/p/w500/9scgKwqsiquU74Hu38x8HzXZoSX.jpg",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt1781798",
+      "type": "movie",
+      "name": "Dara Ó Briain: This Is the Show",
+      "poster": "https://image.tmdb.org/t/p/w500/jxehydhr3lz5lP7DMU0kVkxQGun.jpg",
+      "releaseInfo": "2010"
+    },
+    {
       "id": "tt14397214",
       "type": "movie",
       "name": "Dara Ó Briain: Voice of Reason",
@@ -335,20 +349,6 @@
       "type": "movie",
       "name": "Des Bishop: Live at Vicar Street",
       "releaseInfo": "2005"
-    },
-    {
-      "id": "tt32805486",
-      "type": "movie",
-      "name": "Des Bishop: Of All People",
-      "poster": "https://image.tmdb.org/t/p/w500/bRMhJymScGGunjbWew5MbhAPV2F.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:801963",
-      "type": "movie",
-      "name": "One Night Stand: D.L. Hughley",
-      "poster": "https://image.tmdb.org/t/p/w500/4K7Mx37LQI0bPZs7g9OmbagJVMH.jpg",
-      "releaseInfo": "1992"
     }
   ]
 }

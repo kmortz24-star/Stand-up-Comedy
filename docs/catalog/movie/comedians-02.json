@@ -36,6 +36,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_8w2_3epeZxE",
+      "type": "movie",
+      "name": "Cameron Esposito | Rape Jokes (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/8w2_3epeZxE/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/8w2_3epeZxE/hqdefault.jpg",
+      "description": "Cameron Esposito · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt1207643",
       "type": "movie",
       "name": "Carlos Mencia: The Best of 'Funny is Funny'",
@@ -351,13 +360,6 @@
       "name": "Chris Rock: Kill the Messenger",
       "poster": "https://image.tmdb.org/t/p/w500/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
       "releaseInfo": "2008"
-    },
-    {
-      "id": "tt8005338",
-      "type": "movie",
-      "name": "Chris Rock: Tamborine",
-      "poster": "https://image.tmdb.org/t/p/w500/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
-      "releaseInfo": "2018"
     }
   ]
 }

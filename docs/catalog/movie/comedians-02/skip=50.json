@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt8005338",
+      "type": "movie",
+      "name": "Chris Rock: Tamborine",
+      "poster": "https://image.tmdb.org/t/p/w500/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+      "releaseInfo": "2018"
+    },
+    {
       "id": "tt19783524",
       "type": "movie",
       "name": "Chris Rock: One Man Show",
@@ -64,6 +71,15 @@
       "name": "Christopher Titus: Carrying Monsters",
       "poster": "https://image.tmdb.org/t/p/w500/8uJo9rwJRatjxai5D9DcVrCgNbH.jpg",
       "releaseInfo": "2020"
+    },
+    {
+      "id": "standupyt_xqhhYbhbOIw",
+      "type": "movie",
+      "name": "Christopher Titus | Carrying Monsters (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/xqhhYbhbOIw/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/xqhhYbhbOIw/hqdefault.jpg",
+      "description": "Christopher Titus · 102 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt33362443",
@@ -342,20 +358,6 @@
       "type": "movie",
       "name": "Danny Bhoy: Subject to Change",
       "poster": "https://image.tmdb.org/t/p/w500/suh1dOVpdxruvEqD5JmHwWCuWOd.jpg",
-      "releaseInfo": "2010"
-    },
-    {
-      "id": "tt0930053",
-      "type": "movie",
-      "name": "Dara Ó Briain: Live at the Theatre Royal",
-      "poster": "https://image.tmdb.org/t/p/w500/9scgKwqsiquU74Hu38x8HzXZoSX.jpg",
-      "releaseInfo": "2006"
-    },
-    {
-      "id": "tt1781798",
-      "type": "movie",
-      "name": "Dara Ó Briain: This Is the Show",
-      "poster": "https://image.tmdb.org/t/p/w500/jxehydhr3lz5lP7DMU0kVkxQGun.jpg",
       "releaseInfo": "2010"
     }
   ]

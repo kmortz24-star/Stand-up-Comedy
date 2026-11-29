@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 85,
+    "Hidden Gems": 94,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 63,
+    "Viral & Rising Comedians": 70,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 213,
-    "CD": 193,
+    "Comedians AB": 214,
+    "CD": 196,
     "EFGHI": 171,
-    "J": 195,
-    "KLM": 244,
+    "J": 196,
+    "KLM": 246,
     "NOPQR": 195,
-    "STUVWXYZ": 195,
+    "STUVWXYZ": 196,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3038,
+  "total_unique_records": 3039,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1046,9 +1046,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1659,
+    "original_alphabetical_movies": 1660,
     "remaining_alphabetical_movies": 1331,
-    "unrated_movies_hidden": 328,
+    "unrated_movies_hidden": 329,
     "unrated_established_movies_kept": 144
   },
   "quality_cleanup": {
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 58,
-      "hidden_gems_added": 55,
-      "alphabetical_full_specials_added": 75
+      "viral_and_rising_added": 65,
+      "hidden_gems_added": 64,
+      "alphabetical_full_specials_added": 83
     }
   },
   "rankings": {

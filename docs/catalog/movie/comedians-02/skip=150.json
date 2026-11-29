@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt32805486",
+      "type": "movie",
+      "name": "Des Bishop: Of All People",
+      "poster": "https://image.tmdb.org/t/p/w500/bRMhJymScGGunjbWew5MbhAPV2F.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:801963",
+      "type": "movie",
+      "name": "One Night Stand: D.L. Hughley",
+      "poster": "https://image.tmdb.org/t/p/w500/4K7Mx37LQI0bPZs7g9OmbagJVMH.jpg",
+      "releaseInfo": "1992"
+    },
+    {
       "id": "tt0233511",
       "type": "movie",
       "name": "D.L. Hughley: Going Home",
@@ -165,6 +179,15 @@
       "name": "Doug Stanhope: The Dying of a Last Breed",
       "poster": "https://image.tmdb.org/t/p/w500/kCwz99uX70JrjsTS80IclJpu5dZ.jpg",
       "releaseInfo": "2020"
+    },
+    {
+      "id": "standupyt_tEJQO-1DADI",
+      "type": "movie",
+      "name": "Doug Stanhope (2024) - DISCOUNT MEAT [Full Special 18+] [YouTube]",
+      "poster": "https://i.ytimg.com/vi/tEJQO-1DADI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/tEJQO-1DADI/hqdefault.jpg",
+      "description": "Doug Stanhope · 78 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt0294542",
