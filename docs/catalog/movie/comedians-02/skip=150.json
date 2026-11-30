@@ -1,11 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt40205709",
+      "type": "movie",
+      "name": "Derrick Stroup: Nostalgic",
+      "poster": "https://image.tmdb.org/t/p/w500/iRJY4fY55hptWqPAb8ooE1qWafB.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt0480756",
+      "type": "movie",
+      "name": "Des Bishop: Live at Vicar Street",
+      "releaseInfo": "2005"
+    },
+    {
       "id": "tt32805486",
       "type": "movie",
       "name": "Des Bishop: Of All People",
       "poster": "https://image.tmdb.org/t/p/w500/bRMhJymScGGunjbWew5MbhAPV2F.jpg",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_MARRK5MWxbo",
+      "type": "movie",
+      "name": "Des Bishop | Of All People (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/MARRK5MWxbo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/MARRK5MWxbo/hqdefault.jpg",
+      "description": "Des Bishop · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:801963",

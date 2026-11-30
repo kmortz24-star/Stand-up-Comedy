@@ -142,12 +142,30 @@
       "releaseInfo": "2012"
     },
     {
+      "id": "standupyt_UAPFzYwUVec",
+      "type": "movie",
+      "name": "Don’t Trip, He Ain't Through With Me Yet | Steve Harvey Full Stand-Up Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/UAPFzYwUVec/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/UAPFzYwUVec/hqdefault.jpg",
+      "description": "Steve Harvey · 70 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_CDhlx3jyQLE",
       "type": "movie",
       "name": "Still Trippin' | Steve Harvey Full Stand-Up Special [YouTube]",
       "poster": "https://i.ytimg.com/vi/CDhlx3jyQLE/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/CDhlx3jyQLE/hqdefault.jpg",
       "description": "Steve Harvey · 70 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_wM0CZoGkMOs",
+      "type": "movie",
+      "name": "Grand Finale | Steve Harvey Full Stand-Up Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/wM0CZoGkMOs/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/wM0CZoGkMOs/hqdefault.jpg",
+      "description": "Steve Harvey · 77 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     },
     {
@@ -338,20 +356,6 @@
       "name": "Theo Von: No Offense",
       "poster": "https://image.tmdb.org/t/p/w500/bXlygET5oc2ElepvYHJ2lW37wEX.jpg",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tt15579188",
-      "type": "movie",
-      "name": "Theo Von: Regular People",
-      "poster": "https://image.tmdb.org/t/p/w500/xjo30E2uZXbYGXJXOd4Nlhb0Plm.jpg",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tt48933405",
-      "type": "movie",
-      "name": "Theo Von: I'm Doing Fine",
-      "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

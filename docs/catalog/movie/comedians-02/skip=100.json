@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:21116",
+      "type": "movie",
+      "name": "Danny Bhoy: Live at the Sydney Opera House",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfZyj3KkUicegyTIGzdWF7weeX.jpg",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt3131034",
+      "type": "movie",
+      "name": "Danny Bhoy: Subject to Change",
+      "poster": "https://image.tmdb.org/t/p/w500/suh1dOVpdxruvEqD5JmHwWCuWOd.jpg",
+      "releaseInfo": "2010"
+    },
+    {
       "id": "tt0930053",
       "type": "movie",
       "name": "Dara Ó Briain: Live at the Theatre Royal",
@@ -336,19 +350,6 @@
       "name": "Out of the Loop",
       "poster": "https://image.tmdb.org/t/p/w500/tcXdKnmzcZGrrgI9B2oQ3hysBAy.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tt40205709",
-      "type": "movie",
-      "name": "Derrick Stroup: Nostalgic",
-      "poster": "https://image.tmdb.org/t/p/w500/iRJY4fY55hptWqPAb8ooE1qWafB.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0480756",
-      "type": "movie",
-      "name": "Des Bishop: Live at Vicar Street",
-      "releaseInfo": "2005"
     }
   ]
 }

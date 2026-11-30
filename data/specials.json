@@ -393,12 +393,12 @@
     "performer": null,
     "release_date": "",
     "poster_path": null,
-    "popularity": 0.0,
+    "popularity": 0.0132,
     "original_language": "en",
     "vote_average": 9.0,
     "vote_count": 1,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt22030350",
@@ -2591,12 +2591,12 @@
     "performer": null,
     "release_date": "",
     "poster_path": "/joLuI89hvuryQaGOtbpG6gR9meh.jpg",
-    "popularity": 0.1695,
+    "popularity": 0.1132,
     "original_language": "id",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:1114733",
@@ -2955,12 +2955,12 @@
     "performer": null,
     "release_date": "2022-08-08",
     "poster_path": "/mvkOxHKuSd6mPhLwBhP5OgfxTGP.jpg",
-    "popularity": 0.0207,
+    "popularity": 0.0125,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt41670314",
@@ -3781,12 +3781,12 @@
     "performer": null,
     "release_date": "2023-08-28",
     "poster_path": null,
-    "popularity": 0.0159,
+    "popularity": 0.0246,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:1171683",
@@ -3795,12 +3795,12 @@
     "performer": null,
     "release_date": "2023-08-09",
     "poster_path": null,
-    "popularity": 0.0168,
+    "popularity": 0.0,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt28092820",
@@ -4671,6 +4671,20 @@
     "last_checked": "2026-11-24"
   },
   {
+    "id": "tt29550687",
+    "tmdb_id": 1193094,
+    "title": "Thomas Ngijol : L'Œil du tigre",
+    "performer": "Thomas Ngijol",
+    "release_date": "2023-10-18",
+    "poster_path": "/y6GdgGpwbPCjMvFEBCs6YHuGyvk.jpg",
+    "popularity": 0.5841,
+    "original_language": "fr",
+    "vote_average": 7.2,
+    "vote_count": 15,
+    "tags": [],
+    "last_checked": "2026-11-30"
+  },
+  {
     "id": "tt29543598",
     "tmdb_id": 1193125,
     "title": "Kevin Hart & Chris Rock: Headliners Only",
@@ -5069,12 +5083,12 @@
     "performer": null,
     "release_date": "2023-03-19",
     "poster_path": "/cFmTtceF8uTVOz5TLgwkpwERUYc.jpg",
-    "popularity": 0.1097,
+    "popularity": 0.2431,
     "original_language": "hu",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt34540455",
@@ -5363,12 +5377,12 @@
     "performer": null,
     "release_date": "2023-12-07",
     "poster_path": "/pFAAb18LpI0sDEAc9TTnIk0UHmV.jpg",
-    "popularity": 0.0415,
+    "popularity": 0.0091,
     "original_language": "en",
     "vote_average": 6.0,
     "vote_count": 1,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:1222217",
@@ -14085,12 +14099,12 @@
     "performer": null,
     "release_date": "2025-04-01",
     "poster_path": "/cJImk3FrRKdAMZ6jhbyKOsdng5m.jpg",
-    "popularity": 0.4588,
+    "popularity": 0.3637,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt34601055",
@@ -16381,12 +16395,12 @@
     "performer": null,
     "release_date": "2025-12-12",
     "poster_path": "/pAivJ5PoiPiGNoOqyEkE9feGzXl.jpg",
-    "popularity": 0.2662,
+    "popularity": 0.436,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt39301669",
@@ -17361,12 +17375,12 @@
     "performer": null,
     "release_date": "",
     "poster_path": null,
-    "popularity": 0.3032,
+    "popularity": 0.0957,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt0475359",
@@ -17865,12 +17879,12 @@
     "performer": null,
     "release_date": "2026-03-19",
     "poster_path": "/oy1iBaRSpcq1bSrpZptrc0OpTki.jpg",
-    "popularity": 0.132,
+    "popularity": 0.0696,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:1655120",
@@ -18803,12 +18817,12 @@
     "performer": null,
     "release_date": "2024-12-20",
     "poster_path": "/kFnj8gCbzu7PeGURaknJVk183r4.jpg",
-    "popularity": 0.0217,
+    "popularity": 0.0741,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt32997335",
@@ -21681,6 +21695,20 @@
     "original_language": "en"
   },
   {
+    "id": "tt50274834",
+    "tmdb_id": 1821638,
+    "title": "Colum Tyrrell: BELLS AND WHISTLES",
+    "performer": "Colum Tyrrell",
+    "release_date": "2026-10-28",
+    "poster_path": null,
+    "popularity": 0.1422,
+    "original_language": "en",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-11-30"
+  },
+  {
     "id": "tmdb:1822496",
     "tmdb_id": 1822496,
     "title": "Abby Howells: Welcome to My Dream",
@@ -21749,6 +21777,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-11-24"
+  },
+  {
+    "id": "tt39367834",
+    "tmdb_id": 1824693,
+    "title": "Bobby Lee: Finally",
+    "performer": "Bobby Lee",
+    "release_date": "2026-11-27",
+    "poster_path": "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+    "popularity": 2.0775,
+    "original_language": "en",
+    "vote_average": 2.0,
+    "vote_count": 2,
+    "tags": [],
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:1825512",
@@ -25187,12 +25229,12 @@
     "performer": null,
     "release_date": "2006-06-06",
     "poster_path": "/qktbZnfIVr744stggNMdlyiK8mm.jpg",
-    "popularity": 0.0231,
+    "popularity": 0.0077,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt3794552",
@@ -28121,6 +28163,20 @@
     "last_checked": "2026-11-23"
   },
   {
+    "id": "tt6696210",
+    "tmdb_id": 373639,
+    "title": "Pete Correale: Let Me Tell Ya",
+    "performer": "Pete Correale",
+    "release_date": "2015-11-06",
+    "poster_path": "/6y2DSTuOWeilaqvu8yHrBoQvZFs.jpg",
+    "popularity": 0.4497,
+    "original_language": "en",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "tags": [],
+    "last_checked": "2026-11-30"
+  },
+  {
     "id": "tt0814187",
     "tmdb_id": 37406,
     "title": "Lewis Black: Red, White & Screwed",
@@ -30311,12 +30367,12 @@
     "performer": null,
     "release_date": "2016-01-24",
     "poster_path": "/iir9JM5acZqDLEfjylLiresBtWx.jpg",
-    "popularity": 0.2036,
+    "popularity": 0.2074,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt6648926",
@@ -31795,12 +31851,12 @@
     "performer": null,
     "release_date": "2016-12-20",
     "poster_path": "/5LXkMnMIY18qnTxcx082GF4A6pB.jpg",
-    "popularity": 0.2419,
+    "popularity": 0.1888,
     "original_language": "nl",
     "vote_average": 10.0,
     "vote_count": 1,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt0305697",
@@ -32985,12 +33041,12 @@
     "performer": null,
     "release_date": "2010-05-21",
     "poster_path": "/nqOAP5dE8iXMuTra7YsMCClzNek.jpg",
-    "popularity": 0.3387,
+    "popularity": 0.7053,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt8075256",
@@ -35225,12 +35281,12 @@
     "performer": null,
     "release_date": "2008-07-19",
     "poster_path": "/kbRqSuUqlceoxxgmZ1XuB2T9dTA.jpg",
-    "popularity": 0.1792,
+    "popularity": 0.1158,
     "original_language": "th",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:621160",
@@ -35239,12 +35295,12 @@
     "performer": null,
     "release_date": "2011-09-16",
     "poster_path": "/dNtUNc4t4v5iXqaVb89UDYK7xbk.jpg",
-    "popularity": 0.0401,
+    "popularity": 0.067,
     "original_language": "th",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt5889564",
@@ -36435,6 +36491,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-11-23"
+  },
+  {
+    "id": "tt13089758",
+    "tmdb_id": 673835,
+    "title": "Pete Correale: For Pete's Sake",
+    "performer": "Pete Correale",
+    "release_date": "2019-10-21",
+    "poster_path": "/dWn4pzNg5bBl6dGLfp6fXv23288.jpg",
+    "popularity": 0.4471,
+    "original_language": "en",
+    "vote_average": 6.5,
+    "vote_count": 2,
+    "tags": [],
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tmdb:674036",
@@ -37871,12 +37941,12 @@
     "performer": null,
     "release_date": "2020-07-21",
     "poster_path": "/jYcNJDnRB6ImtFdBk7ev21QJv8F.jpg",
-    "popularity": 0.0754,
+    "popularity": 0.0662,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt21093380",
@@ -41441,12 +41511,12 @@
     "performer": null,
     "release_date": "2019-12-17",
     "poster_path": "/gPTxw04ZPz78fyDdzHo53pDoOLh.jpg",
-    "popularity": 0.5484,
+    "popularity": 0.5575,
     "original_language": "nl",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "tt28327319",

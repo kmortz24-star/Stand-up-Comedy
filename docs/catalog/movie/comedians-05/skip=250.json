@@ -1,3 +1,11 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tmdb:1591324",
+      "type": "movie",
+      "name": "Myq Kaplan - Rini",
+      "poster": "https://image.tmdb.org/t/p/w500/hlGzqcfgKNdB3G8gFqGlPAKQoLd.jpg",
+      "releaseInfo": "2025"
+    }
+  ]
 }

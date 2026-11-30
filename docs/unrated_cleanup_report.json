@@ -3,9 +3,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1660,
-    "remaining_alphabetical_movies": 1331,
-    "unrated_movies_hidden": 329,
+    "original_alphabetical_movies": 1664,
+    "remaining_alphabetical_movies": 1334,
+    "unrated_movies_hidden": 330,
     "unrated_established_movies_kept": 144
   },
   "hidden": [
@@ -95,13 +95,13 @@
     },
     {
       "id": "tt29134283",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok",
       "release_date": "2024-01-18"
     },
     {
       "id": "tt35052947",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok: Biology!",
       "release_date": "2024-12-18"
     },
@@ -269,13 +269,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob The Drag Queen",
+      "performer": "Bob the Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob The Drag Queen",
+      "performer": "Bob the Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -476,6 +476,12 @@
       "performer": "Cody Clarke",
       "title": "Cody Clarke: Marie",
       "release_date": "2025-12-14"
+    },
+    {
+      "id": "tt50274834",
+      "performer": "Colum Tyrrell",
+      "title": "Colum Tyrrell: BELLS AND WHISTLES",
+      "release_date": "2026-10-28"
     },
     {
       "id": "tmdb:1052293",
@@ -1697,7 +1703,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy 'Chubby' Brown",
+      "performer": "Roy Chubby Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },

@@ -136,6 +136,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_TtRYQIqvDrE",
+      "type": "movie",
+      "name": "Chad Daniels | For Reels (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/TtRYQIqvDrE/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/TtRYQIqvDrE/hqdefault.jpg",
+      "description": "Chad Daniels · 46 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_72ddEna5ozQ",
       "type": "movie",
       "name": "Chad Daniels: Nothing To Fix (FULL COMEDY SPECIAL) [YouTube]",
@@ -353,13 +362,6 @@
       "name": "Chris Rock: Never Scared",
       "poster": "https://image.tmdb.org/t/p/w500/wM0BIi1olItUHNCvGKNaeeERsk8.jpg",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tt1213574",
-      "type": "movie",
-      "name": "Chris Rock: Kill the Messenger",
-      "poster": "https://image.tmdb.org/t/p/w500/cIuIOVRl558GziBkX3GbpsVGaik.jpg",
-      "releaseInfo": "2008"
     }
   ]
 }

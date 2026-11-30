@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1503646",
+      "type": "movie",
+      "name": "Patton Oswalt: My Weakness Is Strong",
+      "poster": "https://image.tmdb.org/t/p/w500/fk7grnwQtt1W9PkJj0Gc2sc300N.jpg",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tt3628334",
       "type": "movie",
       "name": "Patton Oswalt: Tragedy Plus Comedy Equals Time",
@@ -188,6 +195,20 @@
       "releaseInfo": "2006"
     },
     {
+      "id": "tt6696210",
+      "type": "movie",
+      "name": "Pete Correale: Let Me Tell Ya",
+      "poster": "https://image.tmdb.org/t/p/w500/6y2DSTuOWeilaqvu8yHrBoQvZFs.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt13089758",
+      "type": "movie",
+      "name": "Pete Correale: For Pete's Sake",
+      "poster": "https://image.tmdb.org/t/p/w500/dWn4pzNg5bBl6dGLfp6fXv23288.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tt6114246",
       "type": "movie",
       "name": "Pete Davidson: SMD",
@@ -329,27 +350,6 @@
       "name": "Ralphie May: Just Correct",
       "poster": "https://image.tmdb.org/t/p/w500/oWqXdsC7jPUxgFnIzvzkGmiICJ0.jpg",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tt1116040",
-      "type": "movie",
-      "name": "Ralphie May: Prime Cut",
-      "poster": "https://image.tmdb.org/t/p/w500/7TZZXMIg55AVqKieT1S7uBMUicf.jpg",
-      "releaseInfo": "2007"
-    },
-    {
-      "id": "tt1326167",
-      "type": "movie",
-      "name": "Ralphie May: Austin-Tatious",
-      "poster": "https://image.tmdb.org/t/p/w500/97j6ZOPgsGrzb4vZeoASHq6h0Rj.jpg",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tt3693492",
-      "type": "movie",
-      "name": "Ralphie May: Filthy Animal Tour",
-      "poster": "https://image.tmdb.org/t/p/w500/fJhNiOPnTLSvK9UpHE11Dr8mbPT.jpg",
-      "releaseInfo": "2014"
     }
   ]
 }

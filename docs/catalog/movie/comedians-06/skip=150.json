@@ -1,6 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt1560169",
+      "type": "movie",
+      "name": "Robin Williams: Weapons of Self Destruction",
+      "poster": "https://image.tmdb.org/t/p/w500/kjEElgEFtAtyadUt8JayBLUw5Sf.jpg",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt1156072",
+      "type": "movie",
+      "name": "Rodney Carrington: Live at the Majestic",
+      "poster": "https://image.tmdb.org/t/p/w500/cYQNdbgXA9bRY9VmsNjI1sQWRid.jpg",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt4838690",
+      "type": "movie",
+      "name": "Rodney Carrington - Laughter's Good",
+      "poster": "https://image.tmdb.org/t/p/w500/iTb6nTJaFYZyHAykvtM1qEXdNBD.jpg",
+      "releaseInfo": "2014"
+    },
+    {
       "id": "tt7582798",
       "type": "movie",
       "name": "Rodney Carrington: Here Comes the Truth",
@@ -202,6 +223,15 @@
       "type": "movie",
       "name": "Roy Wood Jr.: Lonely Flowers",
       "poster": "https://image.tmdb.org/t/p/w500/uxAJmb9RDgT9udAMALBjLEWKCpj.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_wb2LatT16Ok",
+      "type": "movie",
+      "name": "Rufat Agayev | The Bad Rufat (Full Stand-Up Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/wb2LatT16Ok/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/wb2LatT16Ok/hqdefault.jpg",
+      "description": "Rufat Agayev · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
     },
     {

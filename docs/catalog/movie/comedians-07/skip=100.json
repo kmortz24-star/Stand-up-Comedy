@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt15579188",
+      "type": "movie",
+      "name": "Theo Von: Regular People",
+      "poster": "https://image.tmdb.org/t/p/w500/xjo30E2uZXbYGXJXOd4Nlhb0Plm.jpg",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt48933405",
+      "type": "movie",
+      "name": "Theo Von: I'm Doing Fine",
+      "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt6328116",
       "type": "movie",
       "name": "Tiffany Haddish: She Ready! From the Hood to Hollywood!",
@@ -338,20 +352,6 @@
       "name": "Trevor Noah: Crazy Normal",
       "poster": "https://image.tmdb.org/t/p/w500/yGfj9HTfjX20BEnQOsQpU63tfem.jpg",
       "releaseInfo": "2011"
-    },
-    {
-      "id": "tt2566524",
-      "type": "movie",
-      "name": "Trevor Noah: That's Racist",
-      "poster": "https://image.tmdb.org/t/p/w500/6vQNu03dfDnyWAdLaOkYqFXfqsp.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt5426692",
-      "type": "movie",
-      "name": "Trevor Noah: Pay Back The Funny",
-      "poster": "https://image.tmdb.org/t/p/w500/gW9198vrfJ7CPb45yB0W4h5BA4i.jpg",
-      "releaseInfo": "2015"
     }
   ]
 }

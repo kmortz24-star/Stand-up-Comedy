@@ -294,6 +294,24 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_FSbE9EAHiGU",
+      "type": "movie",
+      "name": "ALI SIDDIQ: RUGGED [Full Stand Up Comedy Special] [YouTube]",
+      "poster": "https://i.ytimg.com/vi/FSbE9EAHiGU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/FSbE9EAHiGU/hqdefault.jpg",
+      "description": "Ali Siddiq · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_t5q5KMc4Yho",
+      "type": "movie",
+      "name": "Ryan Davis: UNDER-RATED {FULL COMEDY SPECIAL} Presented by Ali Siddiq [YouTube]",
+      "poster": "https://i.ytimg.com/vi/t5q5KMc4Yho/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/t5q5KMc4Yho/hqdefault.jpg",
+      "description": "Ali Siddiq · 50 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_XiSewRUOVyg",
       "type": "movie",
       "name": "ALI SIDDIQ: MY FATHER  [Full Stand Up Comedy Special - 65 minutes] [YouTube]",
@@ -343,20 +361,6 @@
       "name": "Amy Schumer: Mostly Sex Stuff",
       "poster": "https://image.tmdb.org/t/p/w500/uG7J72qZo8fUht8wE6xzjhzVjVi.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tt4909348",
-      "type": "movie",
-      "name": "Amy Schumer: Live at the Apollo",
-      "poster": "https://image.tmdb.org/t/p/w500/bZji0NPuue5QkO9K5ypvb4CoRnj.jpg",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tt9770590",
-      "type": "movie",
-      "name": "Amy Schumer: Growing",
-      "poster": "https://image.tmdb.org/t/p/w500/uQa9lkX1fYCpsG5Uq8ONOsqlbQw.jpg",
-      "releaseInfo": "2019"
     }
   ]
 }

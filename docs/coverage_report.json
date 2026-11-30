@@ -4,12 +4,12 @@
     "established_comedians": 207,
     "selected_underrated_comedians": 12,
     "priority_comedians_total": 219,
-    "priority_comedians_without_movie_records": 5,
+    "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3039,
+    "catalog_movie_records": 3044,
     "tv_review_leads": 3296,
-    "youtube_review_candidates": 417
+    "youtube_review_candidates": 472
   },
   "comedians": [
     {
@@ -18,16 +18,6 @@
       "movie_special_records": 0,
       "tv_episode_review_leads": 0,
       "youtube_review_candidates": 0,
-      "independent_unmatched_works": [],
-      "needs_attention": true,
-      "coverage_claim": "incomplete_evidence_only"
-    },
-    {
-      "name": "Bobby Lee",
-      "priority": "established",
-      "movie_special_records": 0,
-      "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 10,
       "independent_unmatched_works": [],
       "needs_attention": true,
       "coverage_claim": "incomplete_evidence_only"
@@ -646,7 +636,7 @@
       "priority": "established",
       "movie_special_records": 11,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 7,
+      "youtube_review_candidates": 8,
       "independent_unmatched_works": [
         {
           "title": "Beer Hall Putsch",
@@ -811,6 +801,16 @@
       "movie_special_records": 1,
       "tv_episode_review_leads": 1,
       "youtube_review_candidates": 0,
+      "independent_unmatched_works": [],
+      "needs_attention": false,
+      "coverage_claim": "incomplete_evidence_only"
+    },
+    {
+      "name": "Bobby Lee",
+      "priority": "established",
+      "movie_special_records": 1,
+      "tv_episode_review_leads": 1,
+      "youtube_review_candidates": 10,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1180,7 +1180,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 17,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1260,7 +1260,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 11,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

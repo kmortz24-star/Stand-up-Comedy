@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt39367834",
+      "type": "movie",
+      "name": "Bobby Lee: Finally",
+      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1849321",
       "type": "movie",
       "name": "Dane Cook: Gritty in Pink",
@@ -338,13 +345,6 @@
       "type": "movie",
       "name": "Sheng Wang: Purple",
       "poster": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1664093",
-      "type": "movie",
-      "name": "Bill Bailey: Thoughtifier",
-      "poster": "https://image.tmdb.org/t/p/w500/gwNxtWXlwfvYOK147ezJ5jxXWtZ.jpg",
       "releaseInfo": "2026"
     }
   ]
