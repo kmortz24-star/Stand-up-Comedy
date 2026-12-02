@@ -57,6 +57,20 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1270539",
+      "type": "movie",
+      "name": "Family Friendly Jokes for Friendly Families",
+      "poster": "https://image.tmdb.org/t/p/w500/gDc6lAIRKwR0lbReHVCXfZrVpE9.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:1510599",
+      "type": "movie",
+      "name": "Naveen Richard - Read Between the Lines",
+      "poster": "https://image.tmdb.org/t/p/w500/mIfFyKuSkOuljH9rAXDjxKv23Rx.jpg",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt2161022",
       "type": "movie",
       "name": "Neal Brennan: The Half Hour",
@@ -340,20 +354,6 @@
       "name": "Patrice O'Neal: One-Night Stand",
       "poster": "https://image.tmdb.org/t/p/w500/6RKZT4brq2d6QA4nbs9uGnoKUtj.jpg",
       "releaseInfo": "2005"
-    },
-    {
-      "id": "tt1625345",
-      "type": "movie",
-      "name": "Patrice O'Neal: Elephant in the Room",
-      "poster": "https://image.tmdb.org/t/p/w500/tSe60nA5St4AVfQqFgllTlw3nOu.jpg",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:1192375",
-      "type": "movie",
-      "name": "Patrick Hastie: I Will Fight All Of You",
-      "poster": "https://image.tmdb.org/t/p/w500/2m0Dq5iFgDMz8LKBY6QY5OGIeFM.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

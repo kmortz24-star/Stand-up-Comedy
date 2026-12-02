@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3044,
+    "catalog_movie_records": 3055,
     "tv_review_leads": 3296,
-    "youtube_review_candidates": 472
+    "youtube_review_candidates": 584
   },
   "comedians": [
     {
@@ -27,7 +27,7 @@
       "priority": "established",
       "movie_special_records": 0,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [],
       "needs_attention": true,
       "coverage_claim": "incomplete_evidence_only"
@@ -524,41 +524,6 @@
       "coverage_claim": "incomplete_evidence_only"
     },
     {
-      "name": "David Cross",
-      "priority": "established",
-      "movie_special_records": 7,
-      "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
-      "independent_unmatched_works": [
-        {
-          "title": "It's Not Funny",
-          "source": "wikidata",
-          "source_id": "Q16850475",
-          "imdb_id": "",
-          "tmdb_id": "",
-          "status": "independent_metadata_lead_not_catalogued"
-        },
-        {
-          "title": "Bigger and Blackerer",
-          "source": "wikidata",
-          "source_id": "Q4906904",
-          "imdb_id": "",
-          "tmdb_id": "",
-          "status": "independent_metadata_lead_not_catalogued"
-        },
-        {
-          "title": "Shut Up You Fucking Baby!",
-          "source": "wikidata",
-          "source_id": "Q7505564",
-          "imdb_id": "",
-          "tmdb_id": "",
-          "status": "independent_metadata_lead_not_catalogued"
-        }
-      ],
-      "needs_attention": true,
-      "coverage_claim": "incomplete_evidence_only"
-    },
-    {
       "name": "Jack Dee",
       "priority": "established",
       "movie_special_records": 7,
@@ -604,6 +569,41 @@
           "title": "JRE End of the World (Live from the Comedy Store)",
           "source": "wikidata",
           "source_id": "Q109305465",
+          "imdb_id": "",
+          "tmdb_id": "",
+          "status": "independent_metadata_lead_not_catalogued"
+        }
+      ],
+      "needs_attention": true,
+      "coverage_claim": "incomplete_evidence_only"
+    },
+    {
+      "name": "David Cross",
+      "priority": "established",
+      "movie_special_records": 8,
+      "tv_episode_review_leads": 1,
+      "youtube_review_candidates": 11,
+      "independent_unmatched_works": [
+        {
+          "title": "It's Not Funny",
+          "source": "wikidata",
+          "source_id": "Q16850475",
+          "imdb_id": "",
+          "tmdb_id": "",
+          "status": "independent_metadata_lead_not_catalogued"
+        },
+        {
+          "title": "Bigger and Blackerer",
+          "source": "wikidata",
+          "source_id": "Q4906904",
+          "imdb_id": "",
+          "tmdb_id": "",
+          "status": "independent_metadata_lead_not_catalogued"
+        },
+        {
+          "title": "Shut Up You Fucking Baby!",
+          "source": "wikidata",
+          "source_id": "Q7505564",
           "imdb_id": "",
           "tmdb_id": "",
           "status": "independent_metadata_lead_not_catalogued"

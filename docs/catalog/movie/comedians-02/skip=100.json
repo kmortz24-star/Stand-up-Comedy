@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt1853533",
+      "type": "movie",
+      "name": "Daniel Tosh: Happy Thoughts",
+      "poster": "https://image.tmdb.org/t/p/w500/5yJ0UHbkzcHe2wGNZKqgkeY3RAs.jpg",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt5652620",
+      "type": "movie",
+      "name": "Daniel Tosh: People Pleaser",
+      "poster": "https://image.tmdb.org/t/p/w500/6vPICnl59SdMjcM3bEudLFZ3K3X.jpg",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tmdb:21116",
       "type": "movie",
       "name": "Danny Bhoy: Live at the Sydney Opera House",
@@ -209,6 +223,13 @@
       "releaseInfo": "1999"
     },
     {
+      "id": "tt1646887",
+      "type": "movie",
+      "name": "David Cross: Bigger and Blackerer",
+      "poster": "https://image.tmdb.org/t/p/w500/feEi9S3Y4xJFLFEcbsLx4we33lF.jpg",
+      "releaseInfo": "2010"
+    },
+    {
       "id": "tt5943936",
       "type": "movie",
       "name": "David Cross: Making America Great Again",
@@ -237,6 +258,33 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_8diio38QVGA",
+      "type": "movie",
+      "name": "David Cross | I'm From The Future (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/8diio38QVGA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/8diio38QVGA/hqdefault.jpg",
+      "description": "David Cross · 66 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_Fnw65BBrlY4",
+      "type": "movie",
+      "name": "David Cross | Worst Daddy in the World (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Fnw65BBrlY4/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Fnw65BBrlY4/hqdefault.jpg",
+      "description": "David Cross · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_sQ2jTEoYaqo",
+      "type": "movie",
+      "name": "David Cross | Worst Daddy In The World (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
+      "description": "David Cross · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_OfqMkJwVgmo",
       "type": "movie",
       "name": "David Cross | The End of The Beginning of The End (Full Comedy Special) [YouTube]",
@@ -244,6 +292,69 @@
       "background": "https://i.ytimg.com/vi/OfqMkJwVgmo/hqdefault.jpg",
       "description": "David Cross · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_nTbsq1XRVGU",
+      "type": "movie",
+      "name": "Masks Are Nothing Compared to This | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/nTbsq1XRVGU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/nTbsq1XRVGU/hqdefault.jpg",
+      "description": "David Cross · 69 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_z61sH6otsWQ",
+      "type": "movie",
+      "name": "Couples Who Colon Cleanse Together | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/z61sH6otsWQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/z61sH6otsWQ/hqdefault.jpg",
+      "description": "David Cross · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_HgV9PYLSizQ",
+      "type": "movie",
+      "name": "The Unexpected Joy of Colon Cleansing | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
+      "description": "David Cross · 62 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_i-Pprzch0aA",
+      "type": "movie",
+      "name": "Buying Things Won’t Make You Happy | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
+      "description": "David Cross · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_Hv6rBTzGcHY",
+      "type": "movie",
+      "name": "Auschwitz and Vaccine Mandates? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
+      "description": "David Cross · 82 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_kHzQp56_VGo",
+      "type": "movie",
+      "name": "Every Comedian Is a Narcissist? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
+      "description": "David Cross · 68 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_snLUNa7YhYU",
+      "type": "movie",
+      "name": "David Gborie | Gbirth Of A Nation (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/snLUNa7YhYU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/snLUNa7YhYU/hqdefault.jpg",
+      "description": "David Gborie · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt0233528",
@@ -258,98 +369,6 @@
       "name": "David Spade: My Fake Problems",
       "poster": "https://image.tmdb.org/t/p/w500/hgLpUDbiGwdCgZzjHJt9bIgHcXk.jpg",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tt18955474",
-      "type": "movie",
-      "name": "David Spade: Nothing Personal",
-      "poster": "https://image.tmdb.org/t/p/w500/jc3u2yD3rpq6WyKAIpg85LnAVDe.jpg",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tt0480816",
-      "type": "movie",
-      "name": "Demetri Martin: If I",
-      "poster": "https://image.tmdb.org/t/p/w500/6y7w9BCIn4btKSGxLEmOZjE7TX4.jpg",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "tt0954327",
-      "type": "movie",
-      "name": "Demetri Martin. Person.",
-      "poster": "https://image.tmdb.org/t/p/w500/gaG1cisIvh6CHLkYCWncF7wJDLs.jpg",
-      "releaseInfo": "2007"
-    },
-    {
-      "id": "tt2493210",
-      "type": "movie",
-      "name": "Demetri Martin: Standup Comedian",
-      "poster": "https://image.tmdb.org/t/p/w500/a7CcVM3xF4ZOnX0H6UUL9fw1uoA.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt7725144",
-      "type": "movie",
-      "name": "Demetri Martin: The Overthinker",
-      "poster": "https://image.tmdb.org/t/p/w500/h8PafIg6XlvgR9NO6njX8i3PkqT.jpg",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tt31916241",
-      "type": "movie",
-      "name": "Demetri Martin: Demetri Deconstructed",
-      "poster": "https://image.tmdb.org/t/p/w500/cIZwQbAZkpzip3kWXH5yPgKxWRu.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_eP0C8Duv_vs",
-      "type": "movie",
-      "name": "Demetri Martin. Person. - Full Special [YouTube]",
-      "poster": "https://i.ytimg.com/vi/eP0C8Duv_vs/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/eP0C8Duv_vs/hqdefault.jpg",
-      "description": "Demetri Martin · 42 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tt0248752",
-      "type": "movie",
-      "name": "Denis Leary: No Cure for Cancer",
-      "poster": "https://image.tmdb.org/t/p/w500/bjybZeS8uPK0nezEz1CEZpZcbpa.jpg",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "tt0248751",
-      "type": "movie",
-      "name": "Denis Leary: Lock 'N Load",
-      "poster": "https://image.tmdb.org/t/p/w500/wkvxEx5Hhyz1zKXHVBthjxsS883.jpg",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "tt5738064",
-      "type": "movie",
-      "name": "Deon Cole: Cole-Blooded Seminar",
-      "poster": "https://image.tmdb.org/t/p/w500/k5X1mnl7b2o1jInJpP6eK6FysE3.jpg",
-      "releaseInfo": "2016"
-    },
-    {
-      "id": "tt13444608",
-      "type": "movie",
-      "name": "Deon Cole: Workin' It Out",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt23024594",
-      "type": "movie",
-      "name": "Deon Cole: Charleen's Boy",
-      "poster": "https://image.tmdb.org/t/p/w500/jinfpjAukYygPVOBWvZStD0CjS3.jpg",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tt26121370",
-      "type": "movie",
-      "name": "Out of the Loop",
-      "poster": "https://image.tmdb.org/t/p/w500/tcXdKnmzcZGrrgI9B2oQ3hysBAy.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

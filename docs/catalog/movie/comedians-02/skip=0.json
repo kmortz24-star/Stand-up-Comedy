@@ -293,6 +293,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_vxCqQgZH53I",
+      "type": "movie",
+      "name": "Chris Gethard | A Father and The Sun (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/vxCqQgZH53I/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/vxCqQgZH53I/hqdefault.jpg",
+      "description": "Chris Gethard · 77 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1802948",
       "type": "movie",
       "name": "Chris Hardwick: The Middle Ages",
@@ -355,13 +364,6 @@
       "name": "Chris Rock: Bigger & Blacker",
       "poster": "https://image.tmdb.org/t/p/w500/b5T4xRePE7VckU5xAFZh6jUEgD0.jpg",
       "releaseInfo": "1999"
-    },
-    {
-      "id": "tt0405832",
-      "type": "movie",
-      "name": "Chris Rock: Never Scared",
-      "poster": "https://image.tmdb.org/t/p/w500/wM0BIi1olItUHNCvGKNaeeERsk8.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

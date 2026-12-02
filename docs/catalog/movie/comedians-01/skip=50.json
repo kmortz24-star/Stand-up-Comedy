@@ -338,6 +338,13 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tt9569212",
+      "type": "movie",
+      "name": "Azeem Banatwalla: Problems",
+      "poster": "https://image.tmdb.org/t/p/w500/a5i40OWQRe7NgcUjNRp8E9Z7aFF.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tt1588412",
       "type": "movie",
       "name": "Aziz Ansari: Intimate Moments for a Sensual Evening",
@@ -350,13 +357,6 @@
       "name": "Aziz Ansari: Dangerously Delicious",
       "poster": "https://image.tmdb.org/t/p/w500/8YrfERnlUJyR9k1gvtapCtIWcxF.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tt2836450",
-      "type": "movie",
-      "name": "Aziz Ansari: Buried Alive",
-      "poster": "https://image.tmdb.org/t/p/w500/rGkwXZEP1zLV6HBSbDBjxi8wXCH.jpg",
-      "releaseInfo": "2013"
     }
   ]
 }

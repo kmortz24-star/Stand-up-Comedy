@@ -2949,6 +2949,20 @@
     "original_language": "en"
   },
   {
+    "id": "tmdb:1128881",
+    "tmdb_id": 1128881,
+    "title": "Aakash Mehta: No Smoking",
+    "performer": "Aakash Mehta",
+    "release_date": "2023-03-01",
+    "poster_path": "/tfTCnJ3fxHJVaUtlnEZDAT5e8Pq.jpg",
+    "popularity": 0.0825,
+    "original_language": "hi",
+    "vote_average": 9.0,
+    "vote_count": 1,
+    "tags": [],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "tt19850322",
     "tmdb_id": 1128974,
     "title": "Can't Stand It! Comedy Special",
@@ -3381,6 +3395,20 @@
     "tags": [],
     "last_checked": "2026-11-19",
     "original_language": "fr"
+  },
+  {
+    "id": "tt27795016",
+    "tmdb_id": 1149489,
+    "title": "Aakash Mehta: Nasty",
+    "performer": "Aakash Mehta",
+    "release_date": "2023-07-07",
+    "poster_path": "/7ETvZyOFXSQ7KBcPHAggVE4rxLx.jpg",
+    "popularity": 0.0041,
+    "original_language": "hi",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt13559964",
@@ -6867,6 +6895,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-11-23"
+  },
+  {
+    "id": "tmdb:1270539",
+    "tmdb_id": 1270539,
+    "title": "Family Friendly Jokes for Friendly Families",
+    "performer": "Naveen Richard",
+    "release_date": "2024-04-01",
+    "poster_path": "/gDc6lAIRKwR0lbReHVCXfZrVpE9.jpg",
+    "popularity": 0.1241,
+    "original_language": "en",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1270565",
@@ -14533,12 +14575,12 @@
     "performer": null,
     "release_date": "2025-07-04",
     "poster_path": null,
-    "popularity": 0.1754,
+    "popularity": 0.0911,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1562035",
@@ -15367,18 +15409,18 @@
     "original_language": "en"
   },
   {
-    "id": "tmdb:1583125",
+    "id": "tt38990825",
     "tmdb_id": 1583125,
     "title": "Lars Hjortshøj - Plat & Krone",
     "performer": null,
     "release_date": "2025-04-10",
     "poster_path": "/ni0K6K1U6YTc3hcOkEOC77jcyPF.jpg",
-    "popularity": 0.3749,
+    "popularity": 0.3738,
     "original_language": "da",
     "vote_average": 7.0,
     "vote_count": 2,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt0283259",
@@ -16157,12 +16199,12 @@
     "performer": null,
     "release_date": "2025-12-13",
     "poster_path": "/oq07vZe7rgW23sttEOPdylRl1un.jpg",
-    "popularity": 0.0719,
+    "popularity": 0.0117,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1599991",
@@ -16171,12 +16213,12 @@
     "performer": null,
     "release_date": "2025-11-16",
     "poster_path": "/wpbZN45LMDO3oqJshsN9FYWyN5v.jpg",
-    "popularity": 0.1031,
+    "popularity": 0.0701,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1601138",
@@ -17207,12 +17249,12 @@
     "performer": null,
     "release_date": "2025-03-06",
     "poster_path": "/ApowQkuyTMUPC32W6It2eWl1qFn.jpg",
-    "popularity": 0.446,
+    "popularity": 0.2936,
     "original_language": "da",
     "vote_average": 6.0,
     "vote_count": 1,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt39900868",
@@ -18957,12 +18999,12 @@
     "performer": null,
     "release_date": "2025-09-19",
     "poster_path": "/KClJGhVeVMMMakKHJGnvSA8veR.jpg",
-    "popularity": 0.6864,
+    "popularity": 0.5164,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt1671547",
@@ -19559,12 +19601,12 @@
     "performer": null,
     "release_date": "2026-02-05",
     "poster_path": "/lc1Ks5M4Z6A8lKixDEBiKtSgGP.jpg",
-    "popularity": 0.1471,
+    "popularity": 0.1245,
     "original_language": "da",
     "vote_average": 10.0,
     "vote_count": 1,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1717987",
@@ -21015,12 +21057,12 @@
     "performer": null,
     "release_date": "2026-04-19",
     "poster_path": "/h5f56tQAfIAWVW3RYgRLN6uJeDX.jpg",
-    "popularity": 0.4218,
+    "popularity": 0.2674,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1787517",
@@ -21029,12 +21071,12 @@
     "performer": null,
     "release_date": "2026-06-27",
     "poster_path": "/itkgWFInrCZeHAeu290GnGDNIaA.jpg",
-    "popularity": 0.1953,
+    "popularity": 0.1386,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1787521",
@@ -21043,12 +21085,12 @@
     "performer": null,
     "release_date": "2026-09-23",
     "poster_path": "/kX54ZwdqLn7kUSxciCfYiNFnA6N.jpg",
-    "popularity": 0.0975,
+    "popularity": 0.1051,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1787529",
@@ -21057,12 +21099,12 @@
     "performer": null,
     "release_date": "2025-12-09",
     "poster_path": null,
-    "popularity": 0.0824,
+    "popularity": 0.0415,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt47793872",
@@ -21617,12 +21659,12 @@
     "performer": null,
     "release_date": "2026-10-23",
     "poster_path": "/ibUU6PEGiaj5bH7LHyU213YbM6j.jpg",
-    "popularity": 0.1725,
+    "popularity": 0.07,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt8746682",
@@ -21849,6 +21891,20 @@
     "original_language": "en"
   },
   {
+    "id": "tmdb:1828518",
+    "tmdb_id": 1828518,
+    "title": "Nishant Suri: Tell Me I'm a Good Boy",
+    "performer": "Nishant Suri",
+    "release_date": "",
+    "poster_path": "/rNE25kP6KTWT8P9Bo48RUb4zXiW.jpg",
+    "popularity": 0.0668,
+    "original_language": "en",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "tmdb:1829246",
     "tmdb_id": 1829246,
     "title": "Ed Byrne: Tragedy Plus Time",
@@ -21979,56 +22035,56 @@
     "tmdb_id": 1841946,
     "title": "West End Big Boys - Shoot From The Hip Full Comedy Special",
     "performer": null,
-    "release_date": "",
-    "poster_path": null,
-    "popularity": 0.0,
+    "release_date": "2024-06-30",
+    "poster_path": "/k0WgiUgHX1BU1EuFRvfoAnciGmF.jpg",
+    "popularity": 0.0423,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1841954",
     "tmdb_id": 1841954,
     "title": "Huge - Shoot From The Hip Full Comedy Special",
     "performer": null,
-    "release_date": "",
-    "poster_path": null,
-    "popularity": 0.0,
+    "release_date": "2023-11-24",
+    "poster_path": "/uAOyXmbAReOzwzd3FVWdfZshlPq.jpg",
+    "popularity": 0.0323,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1841983",
     "tmdb_id": 1841983,
     "title": "Jingle Boys - Shoot From The Hip Full Comedy Special",
     "performer": null,
-    "release_date": "",
-    "poster_path": null,
-    "popularity": 0.0,
+    "release_date": "2024-12-22",
+    "poster_path": "/5J4BCmcd8ZVfg2L3yyDKlOgoJs.jpg",
+    "popularity": 0.0995,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1842037",
     "tmdb_id": 1842037,
     "title": "Edinburgh Big Boys - Shoot From The Hip Full Comedy Special",
     "performer": null,
-    "release_date": "",
-    "poster_path": null,
-    "popularity": 0.0,
+    "release_date": "2025-12-21",
+    "poster_path": "/mpnjnBShQwTYDRJCcZBhIicQod1.jpg",
+    "popularity": 0.086,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tmdb:1847766",
@@ -23891,6 +23947,20 @@
     "tags": [],
     "last_checked": "2026-11-19",
     "original_language": "da"
+  },
+  {
+    "id": "tt3586716",
+    "tmdb_id": 246980,
+    "title": "Carolin Kebekus: Pussy Terror",
+    "performer": "Carolin Kebekus",
+    "release_date": "2013-12-13",
+    "poster_path": "/zAlBGuDVubjT3Nel5sH8e65HKGz.jpg",
+    "popularity": 0.2168,
+    "original_language": "de",
+    "vote_average": 7.7,
+    "vote_count": 5,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt0305829",
@@ -29339,6 +29409,20 @@
     "last_checked": "2026-11-24"
   },
   {
+    "id": "tmdb:411476",
+    "tmdb_id": 411476,
+    "title": "Mirja Boes - Live - Ich doch nicht",
+    "performer": null,
+    "release_date": "2014-05-02",
+    "poster_path": null,
+    "popularity": 0.1739,
+    "original_language": "de",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "tt0991293",
     "tmdb_id": 41231,
     "title": "Carsten Bang - Har Satan En Fætter?",
@@ -29589,6 +29673,20 @@
     "vote_count": 10,
     "tags": [],
     "last_checked": "2026-11-23"
+  },
+  {
+    "id": "tt1646887",
+    "tmdb_id": 41994,
+    "title": "David Cross: Bigger and Blackerer",
+    "performer": "David Cross",
+    "release_date": "2010-05-25",
+    "poster_path": "/feEi9S3Y4xJFLFEcbsLx4we33lF.jpg",
+    "popularity": 0.642,
+    "original_language": "en",
+    "vote_average": 6.7,
+    "vote_count": 20,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt0094089",
@@ -34267,6 +34365,20 @@
     "original_language": "en"
   },
   {
+    "id": "tt9569212",
+    "tmdb_id": 574252,
+    "title": "Azeem Banatwalla: Problems",
+    "performer": "Azeem Banatwalla",
+    "release_date": "2019-01-11",
+    "poster_path": "/a5i40OWQRe7NgcUjNRp8E9Z7aFF.jpg",
+    "popularity": 0.1245,
+    "original_language": "en",
+    "vote_average": 7.1,
+    "vote_count": 4,
+    "tags": [],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "tt9372786",
     "tmdb_id": 574258,
     "title": "Abish Mathew: Whoop!",
@@ -35597,6 +35709,20 @@
     "original_language": "en"
   },
   {
+    "id": "tt9420268",
+    "tmdb_id": 634508,
+    "title": "Kaafi Filmy",
+    "performer": "Angad Singh Ranyal",
+    "release_date": "2019-03-15",
+    "poster_path": "/6OvjIqVU4SpIvSD6j8QnChzGT7d.jpg",
+    "popularity": 0.0955,
+    "original_language": "en",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "tags": [],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "tt10952752",
     "tmdb_id": 635769,
     "title": "Nikki Glaser: Bangin'",
@@ -36421,6 +36547,20 @@
     "tags": [],
     "last_checked": "2026-11-19",
     "original_language": "en"
+  },
+  {
+    "id": "tt11167884",
+    "tmdb_id": 671874,
+    "title": "Life is Good by Ashish Shakya",
+    "performer": "Ashish Shakya",
+    "release_date": "2020-02-08",
+    "poster_path": "/vrFhdqSS7NQfIkLZYSdZRro80wZ.jpg",
+    "popularity": 0.3903,
+    "original_language": "en",
+    "vote_average": 5.7,
+    "vote_count": 12,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt32809164",
@@ -40313,6 +40453,20 @@
     "tags": [],
     "last_checked": "2026-11-19",
     "original_language": "en"
+  },
+  {
+    "id": "tt14671004",
+    "tmdb_id": 840627,
+    "title": "Aalas Motaapa Ghabraahat",
+    "performer": "Karunesh Talwar",
+    "release_date": "2021-06-15",
+    "poster_path": "/nYx8CjFE2xjuUmK9LMfMdjcpJdO.jpg",
+    "popularity": 0.035,
+    "original_language": "hi",
+    "vote_average": 8.5,
+    "vote_count": 2,
+    "tags": [],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tt2345525",

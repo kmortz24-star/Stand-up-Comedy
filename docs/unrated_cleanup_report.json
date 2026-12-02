@@ -3,9 +3,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1664,
-    "remaining_alphabetical_movies": 1334,
-    "unrated_movies_hidden": 330,
+    "original_alphabetical_movies": 1669,
+    "remaining_alphabetical_movies": 1338,
+    "unrated_movies_hidden": 331,
     "unrated_established_movies_kept": 144
   },
   "hidden": [
@@ -95,13 +95,13 @@
     },
     {
       "id": "tt29134283",
-      "performer": "Alok",
+      "performer": "ALOK",
       "title": "Alok",
       "release_date": "2024-01-18"
     },
     {
       "id": "tt35052947",
-      "performer": "Alok",
+      "performer": "ALOK",
       "title": "Alok: Biology!",
       "release_date": "2024-12-18"
     },
@@ -269,13 +269,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -1115,13 +1115,13 @@
     },
     {
       "id": "tmdb:367345",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just for Laughs Stand Up, Vol. 2: On the Edge",
       "release_date": "2006-01-01"
     },
     {
       "id": "tmdb:456407",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just For Laughs: Working Class Comics",
       "release_date": "2009-01-01"
     },
@@ -1486,6 +1486,12 @@
       "release_date": "2026-07-01"
     },
     {
+      "id": "tmdb:1828518",
+      "performer": "Nishant Suri",
+      "title": "Nishant Suri: Tell Me I'm a Good Boy",
+      "release_date": ""
+    },
+    {
       "id": "tmdb:1178967",
       "performer": "Noel James",
       "title": "Noel James - Llive at Llanelli",
@@ -1703,7 +1709,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy Chubby Brown",
+      "performer": "Roy 'Chubby' Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },
