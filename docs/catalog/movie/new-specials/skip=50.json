@@ -1,6 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt41592024",
+      "type": "movie",
+      "name": "Trevor Noah: Joy in the Trenches",
+      "poster": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt41743373",
+      "type": "movie",
+      "name": "Brad Williams: Live on Short Street",
+      "poster": "https://image.tmdb.org/t/p/w500/xZRidUmyQQRtc63RlhzSTLfHFly.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt36933778",
+      "type": "movie",
+      "name": "Sheng Wang: Purple",
+      "poster": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1664093",
       "type": "movie",
       "name": "Bill Bailey: Thoughtifier",
@@ -327,27 +348,6 @@
       "type": "movie",
       "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
       "poster": "https://image.tmdb.org/t/p/w500/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt38846171",
-      "type": "movie",
-      "name": "Charlie Berens: Neighborly",
-      "poster": "https://image.tmdb.org/t/p/w500/16GO98B6qCzqPcxVre5cNzVg4Dh.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39577644",
-      "type": "movie",
-      "name": "Maggie Faris: Traditional Beauty",
-      "poster": "https://image.tmdb.org/t/p/w500/nr8w76aDU2DvFZeswbGjkfHa22v.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt38948229",
-      "type": "movie",
-      "name": "Kevin Hart: Acting My Age",
-      "poster": "https://image.tmdb.org/t/p/w500/89HPieER8jX9sGKKzhagGIGkMxi.jpg",
       "releaseInfo": "2025"
     }
   ]

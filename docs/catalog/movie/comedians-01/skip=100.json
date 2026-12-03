@@ -252,6 +252,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_rZD91nYHjgw",
+      "type": "movie",
+      "name": "The Best Stand Up Bill Burr 2016 [YouTube]",
+      "poster": "https://i.ytimg.com/vi/rZD91nYHjgw/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/rZD91nYHjgw/hqdefault.jpg",
+      "description": "Bill Burr · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tt0083652",
       "type": "movie",
       "name": "Bill Cosby: Himself",
@@ -346,13 +355,6 @@
       "name": "Bill Maher: I'm Swiss",
       "poster": "https://image.tmdb.org/t/p/w500/pUL8RNha6Ew0weQXtCcly3craH0.jpg",
       "releaseInfo": "2005"
-    },
-    {
-      "id": "tt1039915",
-      "type": "movie",
-      "name": "Bill Maher: The Decider",
-      "poster": "https://image.tmdb.org/t/p/w500/b25OuiVRigfGBryPQ2QwsGkcecI.jpg",
-      "releaseInfo": "2007"
     }
   ]
 }

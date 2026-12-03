@@ -197,6 +197,22 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1858405",
+      "type": "movie",
+      "name": "Kyle Kinane: La Jolla Comedy Store",
+      "poster": "https://image.tmdb.org/t/p/w500/ufWH8eriKZbeCVWKGBI8lVIYvwE.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_Lz20sdbrn-E",
+      "type": "movie",
+      "name": "Kyle Kinane | Dirt Nap (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Lz20sdbrn-E/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Lz20sdbrn-E/hqdefault.jpg",
+      "description": "Kyle Kinane · 72 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt36355176",
       "type": "movie",
       "name": "Lara Beitz: Stoppable",
@@ -335,22 +351,6 @@
       "name": "Leslie Jones: Life Part 2",
       "poster": "https://image.tmdb.org/t/p/w500/q1Ct4IgmHRn5gkV0U7bZq6zZuyW.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_j1AxfwQr-GA",
-      "type": "movie",
-      "name": "Leslie Liao | Silky Smooth (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/j1AxfwQr-GA/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/j1AxfwQr-GA/hqdefault.jpg",
-      "description": "Leslie Liao · 53 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0414224",
-      "type": "movie",
-      "name": "Lewis Black: Black on Broadway",
-      "poster": "https://image.tmdb.org/t/p/w500/1GSCsEVZovTdPOo9k1utkR9WgIL.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

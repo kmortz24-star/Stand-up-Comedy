@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt50662545",
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "poster": "https://image.tmdb.org/t/p/w500/347XhDSRu4BbCgRS7wjGHqvrFLM.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt44434617",
+      "type": "movie",
+      "name": "Ron Funches: Eat Cookies & Die",
+      "poster": "https://image.tmdb.org/t/p/w500/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt39367834",
       "type": "movie",
       "name": "Bobby Lee: Finally",
@@ -39,6 +53,13 @@
       "type": "movie",
       "name": "Rory Scovel: Improvised in Brooklyn",
       "poster": "https://image.tmdb.org/t/p/w500/vdlz9clK50eadRmE6xLzIjPCwba.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1858405",
+      "type": "movie",
+      "name": "Kyle Kinane: La Jolla Comedy Store",
+      "poster": "https://image.tmdb.org/t/p/w500/ufWH8eriKZbeCVWKGBI8lVIYvwE.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -324,27 +345,6 @@
       "type": "movie",
       "name": "Ramy Youssef: In Love",
       "poster": "https://image.tmdb.org/t/p/w500/5d3ZOUrlpTjV1WyH2IPovRVIF3I.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt41592024",
-      "type": "movie",
-      "name": "Trevor Noah: Joy in the Trenches",
-      "poster": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt41743373",
-      "type": "movie",
-      "name": "Brad Williams: Live on Short Street",
-      "poster": "https://image.tmdb.org/t/p/w500/xZRidUmyQQRtc63RlhzSTLfHFly.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt36933778",
-      "type": "movie",
-      "name": "Sheng Wang: Purple",
-      "poster": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
       "releaseInfo": "2026"
     }
   ]

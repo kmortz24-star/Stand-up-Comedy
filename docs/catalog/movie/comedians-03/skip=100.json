@@ -155,6 +155,13 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tt50662545",
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "poster": "https://image.tmdb.org/t/p/w500/347XhDSRu4BbCgRS7wjGHqvrFLM.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_sB9eWtzTOq0",
       "type": "movie",
       "name": "Gianmarco Soresi: Thief of Joy | Full Comedy Special [YouTube]",
@@ -348,13 +355,6 @@
       "name": "Harland Williams: A Force of Nature",
       "poster": "https://image.tmdb.org/t/p/w500/uTx36SgFcOj6HVoLYd7sJSP8lr6.jpg",
       "releaseInfo": "2011"
-    },
-    {
-      "id": "tt0251724",
-      "type": "movie",
-      "name": "Harry Anderson's \"Hello, Sucker!\"",
-      "poster": "https://image.tmdb.org/t/p/w500/6F945kJFq1KPwCYOEunLby1FhIc.jpg",
-      "releaseInfo": "1986"
     }
   ]
 }

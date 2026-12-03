@@ -3,10 +3,10 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1669,
-    "remaining_alphabetical_movies": 1338,
+    "original_alphabetical_movies": 1672,
+    "remaining_alphabetical_movies": 1341,
     "unrated_movies_hidden": 331,
-    "unrated_established_movies_kept": 144
+    "unrated_established_movies_kept": 147
   },
   "hidden": [
     {
@@ -599,13 +599,13 @@
     },
     {
       "id": "tmdb:1354467",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "Drew Michael: 41 Minutes of Stand-Up",
       "release_date": ""
     },
     {
       "id": "tmdb:1097047",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "Drew Michael: Lovely",
       "release_date": "2013-05-17"
     },
@@ -2293,6 +2293,11 @@
       "title": "Gianmarco Soresi: Shelf Life Vol. 2"
     },
     {
+      "id": "tt50662545",
+      "performer": "Gianmarco Soresi",
+      "title": "Gianmarco Soresi: God Forbid"
+    },
+    {
       "id": "tt0666191",
       "performer": "Gilbert Gottfried",
       "title": "Gilbert Gottfried: Command Performance"
@@ -2423,6 +2428,11 @@
       "title": "Kyle Kinane: Vermont Comedy Club"
     },
     {
+      "id": "tmdb:1858405",
+      "performer": "Kyle Kinane",
+      "title": "Kyle Kinane: La Jolla Comedy Store"
+    },
+    {
       "id": "tmdb:1551576",
       "performer": "Liz Miele",
       "title": "Liz Miele: Space Camp"
@@ -2534,7 +2544,7 @@
     },
     {
       "id": "tmdb:1089015",
-      "performer": "Patrice O'neal",
+      "performer": "Patrice O'Neal",
       "title": "Patrice O'neal: Live at the Comedy Store in Hollywood"
     },
     {
@@ -2581,6 +2591,11 @@
       "id": "tt6492468",
       "performer": "Rhys Nicholson",
       "title": "Rhys Nicholson - Live at The Eternity Playhouse"
+    },
+    {
+      "id": "tt44434617",
+      "performer": "Ron Funches",
+      "title": "Ron Funches: Eat Cookies & Die"
     },
     {
       "id": "tmdb:1827977",

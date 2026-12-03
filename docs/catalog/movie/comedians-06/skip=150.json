@@ -85,6 +85,13 @@
       "releaseInfo": "2019"
     },
     {
+      "id": "tt44434617",
+      "type": "movie",
+      "name": "Ron Funches: Eat Cookies & Die",
+      "poster": "https://image.tmdb.org/t/p/w500/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_KKzEkqLZs1E",
       "type": "movie",
       "name": "Ron Funches | Eat Cookies & Die (Full Comedy Special) [YouTube]",
@@ -346,13 +353,6 @@
       "name": "Ryan Goldsher: Many People",
       "poster": "https://image.tmdb.org/t/p/w500/uWVP8HGfDoIXUHxeLKeg3MUwnOT.jpg",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tt42898211",
-      "type": "movie",
-      "name": "Ryan Hamilton: This Just Hit Me",
-      "poster": "https://image.tmdb.org/t/p/w500/e69aIyhBLJE1RcYT61K3cHv6UKt.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

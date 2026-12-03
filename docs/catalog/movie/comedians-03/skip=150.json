@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0251724",
+      "type": "movie",
+      "name": "Harry Anderson's \"Hello, Sucker!\"",
+      "poster": "https://image.tmdb.org/t/p/w500/6F945kJFq1KPwCYOEunLby1FhIc.jpg",
+      "releaseInfo": "1986"
+    },
+    {
       "id": "tt6900644",
       "type": "movie",
       "name": "Hasan Minhaj: Homecoming King",
@@ -85,6 +92,15 @@
       "name": "Ian Fidance: Wild, Happy & Free",
       "poster": "https://image.tmdb.org/t/p/w500/exObFDcr86r5KtnsozV0ed70SCB.jpg",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_w0tNYGlIEFg",
+      "type": "movie",
+      "name": "Ian Fidance | Wild, Happy & Free (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/w0tNYGlIEFg/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/w0tNYGlIEFg/hqdefault.jpg",
+      "description": "Ian Fidance · 49 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt33209759",

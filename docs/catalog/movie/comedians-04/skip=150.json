@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt36436543",
+      "type": "movie",
+      "name": "Joe List: Small Ball",
+      "poster": "https://image.tmdb.org/t/p/w500/9J608KbfkQ22tNhbXDRZSHwTbNy.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_odtAJ2kPdqc",
       "type": "movie",
       "name": "Joe List: I Hate Myself - Full Special [YouTube]",
@@ -315,6 +322,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_SgXSWbF02WE",
+      "type": "movie",
+      "name": "Josh Wolf - The Campfire Special | Stand-Up Comedy Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/SgXSWbF02WE/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/SgXSWbF02WE/hqdefault.jpg",
+      "description": "Josh Wolf · 72 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_kavT9qcWybQ",
       "type": "movie",
       "name": "Josh Wolf | Four Stories (Full Comedy Special) [YouTube]",
@@ -345,20 +361,6 @@
       "name": "Judd Apatow: The Return",
       "poster": "https://image.tmdb.org/t/p/w500/h83KVdM6UMJplVA8jgXWk60Kk1Y.jpg",
       "releaseInfo": "2017"
-    },
-    {
-      "id": "tt0119207",
-      "type": "movie",
-      "name": "God Said, 'Ha!'",
-      "poster": "https://image.tmdb.org/t/p/w500/urlVr0D7fCEVK4RU0BiMs7PB5eF.jpg",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "tt38641367",
-      "type": "movie",
-      "name": "Color Theories by Julio Torres. A Guide to Seeing the World",
-      "poster": "https://image.tmdb.org/t/p/w500/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

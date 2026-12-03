@@ -182,20 +182,20 @@
       "background": "https://image.tmdb.org/t/p/w780/aF3FJASLyFc9bzipjtountIufm2.jpg"
     },
     {
-      "id": "tmdb:92379",
-      "type": "series",
-      "name": "Tiffany Haddish Presents: They Ready",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
-    },
-    {
       "id": "tmdb:42",
       "type": "series",
       "name": "ComicView",
       "releaseInfo": "1992",
       "poster": "https://image.tmdb.org/t/p/w500/iQQ5hsyJzfQGn7nyllQaegpMxnO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
+    },
+    {
+      "id": "tmdb:92379",
+      "type": "series",
+      "name": "Tiffany Haddish Presents: They Ready",
+      "releaseInfo": "2019",
+      "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
     },
     {
       "id": "tmdb:233598",
