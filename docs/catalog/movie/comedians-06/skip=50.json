@@ -258,6 +258,15 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_TpVYJFsCTWU",
+      "type": "movie",
+      "name": "Pete Holmes: Nice Try, The Devil - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/TpVYJFsCTWU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/TpVYJFsCTWU/hqdefault.jpg",
+      "description": "Pete Holmes · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "standupyt_qzsHolR05hg",
       "type": "movie",
       "name": "Pete Holmes | Silly Silly Fun Boy (Full Comedy Special) [YouTube]",
@@ -343,13 +352,6 @@
       "name": "Rajiv Satyal: All Over the Place",
       "poster": "https://image.tmdb.org/t/p/w500/hGT9mgv47qjYFjqcLJG1BH1jExf.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tt29231774",
-      "type": "movie",
-      "name": "Ralph Barbosa: Cowabunga",
-      "poster": "https://image.tmdb.org/t/p/w500/hh5gZVUQgbfpCOi658M3EnrwuZM.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

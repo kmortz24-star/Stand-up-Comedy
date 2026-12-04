@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:1156608",
+      "type": "movie",
+      "name": "Zoltan Kaszas: Average Intelligence",
+      "poster": "https://image.tmdb.org/t/p/w500/xk0wiSt5rGNDXTplslc17GQLncA.jpg",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:1304647",
       "type": "movie",
       "name": "Zoltan Kaszas: Honorary Jones",

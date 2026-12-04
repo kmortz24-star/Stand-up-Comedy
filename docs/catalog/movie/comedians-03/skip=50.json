@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:1202765",
+      "type": "movie",
+      "name": "Felipe Esparza: Bad Decisions",
+      "poster": "https://image.tmdb.org/t/p/w500/8StJcppu0n8iqG9aFTZQIcK6GvN.jpg",
+      "releaseInfo": "2020"
+    },
+    {
       "id": "tt9721832",
       "type": "movie",
       "name": "Fern Brady: Male Comedienne",
@@ -20,6 +27,15 @@
       "name": "Fern Brady: Autistic Bikini Queen",
       "poster": "https://image.tmdb.org/t/p/w500/k1FPFt4m645GqhA1p5NzE6SH3si.jpg",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_IZ8mtIs2jvA",
+      "type": "movie",
+      "name": "Finesse Mitchell | Slightly Offensive (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/IZ8mtIs2jvA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/IZ8mtIs2jvA/hqdefault.jpg",
+      "description": "Finesse Mitchell · 43 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt3777282",
@@ -340,22 +356,6 @@
       "type": "movie",
       "name": "Gavin Matts: Progression",
       "poster": "https://image.tmdb.org/t/p/w500/cDfziEM8moEeAWfNU1lKVT0i7Xm.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "standupyt_8MjDcvrSkN8",
-      "type": "movie",
-      "name": "Gavin Matts: present (a Just for Laughs original) | Stand Up Comedy Special [YouTube]",
-      "poster": "https://i.ytimg.com/vi/8MjDcvrSkN8/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/8MjDcvrSkN8/hqdefault.jpg",
-      "description": "Gavin Matts · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1155064",
-      "type": "movie",
-      "name": "Geoffrey Asmus: The Only Funny White Man",
-      "poster": "https://image.tmdb.org/t/p/w500/fAVa0fYWurce5TUQ6hKjHx6VrpE.jpg",
       "releaseInfo": "2023"
     }
   ]

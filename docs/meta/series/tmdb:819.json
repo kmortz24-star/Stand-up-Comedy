@@ -1031,6 +1031,13 @@
         "episode": 7,
         "released": "2026-02-03T00:00:00.000Z",
         "thumbnail": "https://image.tmdb.org/t/p/w780/aBFMJPxJ9uQWng1ZXWEDAFe6009.jpg"
+      },
+      {
+        "id": "tmdb:819:21:1",
+        "title": "Christmas Special",
+        "season": 21,
+        "episode": 1,
+        "released": "2026-12-23T00:00:00.000Z"
       }
     ]
   }

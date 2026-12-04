@@ -220,6 +220,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_o7zmTSSZwb0",
+      "type": "movie",
+      "name": "Matt McCusker // The Speed of Light // Full Comedy Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/o7zmTSSZwb0/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/o7zmTSSZwb0/hqdefault.jpg",
+      "description": "Matt McCusker · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "standupyt_z0SsuCwWT2E",
       "type": "movie",
       "name": "Matt McCusker | The Speed of Light (Full Comedy Special) [YouTube]",
@@ -356,13 +365,6 @@
       "name": "Maz Jobrani: I'm Not a Terrorist But I've Played One on TV",
       "poster": "https://image.tmdb.org/t/p/w500/hK5idd2Lt12mh7c2keDjlXeuXeR.jpg",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tt14468340",
-      "type": "movie",
-      "name": "Maz Jobrani: Pandemic Warrior",
-      "poster": "https://image.tmdb.org/t/p/w500/pQTnJCuTzd3ygHDv2pWRNFGYTpF.jpg",
-      "releaseInfo": "2021"
     }
   ]
 }

@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3059,
-    "tv_review_leads": 3296,
-    "youtube_review_candidates": 670
+    "catalog_movie_records": 3060,
+    "tv_review_leads": 3297,
+    "youtube_review_candidates": 706
   },
   "comedians": [
     {
@@ -131,7 +131,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 4,
       "independent_unmatched_works": [
         {
           "title": "I Have a Pony",
@@ -730,7 +730,7 @@
       "priority": "established",
       "movie_special_records": 14,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [
         {
           "title": "Live in Houston",
@@ -1130,7 +1130,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 9,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1170,7 +1170,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 15,
+      "youtube_review_candidates": 14,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2110,7 +2110,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 28,
+      "youtube_review_candidates": 26,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

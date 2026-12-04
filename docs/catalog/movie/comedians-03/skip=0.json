@@ -312,6 +312,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_uGwS2r7ICRA",
+      "type": "movie",
+      "name": "Fabrizio Copano | From The Future (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/uGwS2r7ICRA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/uGwS2r7ICRA/hqdefault.jpg",
+      "description": "Fabrizio Copano · 46 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt31577290",
       "type": "movie",
       "name": "Fahim Anwar: House Money",
@@ -344,13 +353,6 @@
       "name": "Felipe Esparza: Translate This",
       "poster": "https://image.tmdb.org/t/p/w500/cbXsSLxmAk0XbEDmMafVO9hl90Q.jpg",
       "releaseInfo": "2017"
-    },
-    {
-      "id": "tmdb:1202765",
-      "type": "movie",
-      "name": "Felipe Esparza: Bad Decisions",
-      "poster": "https://image.tmdb.org/t/p/w500/8StJcppu0n8iqG9aFTZQIcK6GvN.jpg",
-      "releaseInfo": "2020"
     }
   ]
 }
