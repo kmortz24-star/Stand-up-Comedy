@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt1407949",
+      "type": "movie",
+      "name": "Bill Maher: Stuff That Struck Me Funny",
+      "poster": "https://image.tmdb.org/t/p/w500/ebpdmXoJaOB5IKo0jBW4ZgKXJop.jpg",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0459643",
+      "type": "movie",
+      "name": "Bill Maher: The Golden Goose Special",
+      "releaseInfo": "1997"
+    },
+    {
       "id": "tt0473006",
       "type": "movie",
       "name": "Bill Maher: I'm Swiss",
@@ -332,20 +345,6 @@
       "name": "Brad Williams: Daddy Issues",
       "poster": "https://image.tmdb.org/t/p/w500/3effo96Gh4vwpnbnmTZWEMAkiEC.jpg",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tt29730611",
-      "type": "movie",
-      "name": "Brad Williams: Starfish",
-      "poster": "https://image.tmdb.org/t/p/w500/mxFqWgw3q7pReQAr9JUXjI12EPc.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tt41743373",
-      "type": "movie",
-      "name": "Brad Williams: Live on Short Street",
-      "poster": "https://image.tmdb.org/t/p/w500/xZRidUmyQQRtc63RlhzSTLfHFly.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

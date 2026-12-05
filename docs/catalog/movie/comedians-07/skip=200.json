@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt8046706",
+      "type": "movie",
+      "name": "Zoltan Kaszas: Cat Jokes",
+      "poster": "https://image.tmdb.org/t/p/w500/duF5LvLBIl1dcy9vKPigNQXCZYc.jpg",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:692340",
+      "type": "movie",
+      "name": "Zoltan Kaszas: Modern Male",
+      "poster": "https://image.tmdb.org/t/p/w500/30dSxBU6gAlvaGQntYmR43oPiGl.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:892768",
+      "type": "movie",
+      "name": "Zoltan Kaszas: Dancin' With Drunks",
+      "poster": "https://image.tmdb.org/t/p/w500/4IKrBJevfZ3mbEJLxu3nNlsCAhv.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:1030622",
+      "type": "movie",
+      "name": "Zoltan Kaszas: White Lies",
+      "poster": "https://image.tmdb.org/t/p/w500/98VGIL7JJP8UQrUnaageQv3SM7I.jpg",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:1156608",
       "type": "movie",
       "name": "Zoltan Kaszas: Average Intelligence",

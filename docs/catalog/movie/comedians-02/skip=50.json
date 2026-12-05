@@ -36,6 +36,15 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_P2cTrG8hScc",
+      "type": "movie",
+      "name": "Chris Ryan | Busy (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/P2cTrG8hScc/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/P2cTrG8hScc/hqdefault.jpg",
+      "description": "Chris Ryan · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_neaxEWkrWL8",
       "type": "movie",
       "name": "Christopher MacArthur-Boyd | Scary Times (Full Comedy Special) [YouTube]",
@@ -356,13 +365,6 @@
       "name": "Daniel Sloss: Can't",
       "poster": "https://image.tmdb.org/t/p/w500/gea21k4O07TUoHzgHfNr1RMJtxg.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt1054478",
-      "type": "movie",
-      "name": "Daniel Tosh: Completely Serious",
-      "poster": "https://image.tmdb.org/t/p/w500/mD1uqbeD8dQcqFOyFZiXGyGhLmr.jpg",
-      "releaseInfo": "2007"
     }
   ]
 }

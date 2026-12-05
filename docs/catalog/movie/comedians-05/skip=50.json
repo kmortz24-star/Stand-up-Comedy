@@ -1,6 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt10009796",
+      "type": "movie",
+      "name": "Kevin Hart: Irresponsible",
+      "poster": "https://image.tmdb.org/t/p/w500/fpFsj2IQekSi9cjOlRyBiIoLBY4.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt13433082",
+      "type": "movie",
+      "name": "Kevin Hart: Zero F**ks Given",
+      "poster": "https://image.tmdb.org/t/p/w500/mGQBQTyVqbGWiAMLPNdRuyyjQKO.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt28227488",
+      "type": "movie",
+      "name": "Kevin Hart: Reality Check",
+      "poster": "https://image.tmdb.org/t/p/w500/bTiBP0zTDMO9UyrJvKoBScjEmxQ.jpg",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tt38948229",
       "type": "movie",
       "name": "Kevin Hart: Acting My Age",
@@ -330,27 +351,6 @@
       "name": "Leo Reich: Literally Who Cares?!",
       "poster": "https://image.tmdb.org/t/p/w500/uCC3eReaVc1euK2DrR5xZo5QJK5.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tt2450366",
-      "type": "movie",
-      "name": "Leslie Jones: Problem Child",
-      "poster": "https://image.tmdb.org/t/p/w500/54uMzBNel01YeSwSsMk258Zmr4a.jpg",
-      "releaseInfo": "2010"
-    },
-    {
-      "id": "tt10795784",
-      "type": "movie",
-      "name": "Leslie Jones: Time Machine",
-      "poster": "https://image.tmdb.org/t/p/w500/noa1dWmlMX6WZfDugo6xPimwAOq.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt38800573",
-      "type": "movie",
-      "name": "Leslie Jones: Life Part 2",
-      "poster": "https://image.tmdb.org/t/p/w500/q1Ct4IgmHRn5gkV0U7bZq6zZuyW.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

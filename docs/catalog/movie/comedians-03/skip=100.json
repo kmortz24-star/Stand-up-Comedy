@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt29626865",
+      "type": "movie",
+      "name": "Gavin Matts: Progression",
+      "poster": "https://image.tmdb.org/t/p/w500/cDfziEM8moEeAWfNU1lKVT0i7Xm.jpg",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "standupyt_8MjDcvrSkN8",
       "type": "movie",
       "name": "Gavin Matts: present (a Just for Laughs original) | Stand Up Comedy Special [YouTube]",
@@ -350,13 +357,6 @@
       "background": "https://i.ytimg.com/vi/Zy2PNTE2td4/hqdefault.jpg",
       "description": "Hannibal Buress · 66 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1304331",
-      "type": "movie",
-      "name": "Harland Williams: Harland's Hilarious Hour",
-      "poster": "https://image.tmdb.org/t/p/w500/u5wDXqgdHh9tmFKH0RPYJWWnHh2.jpg",
-      "releaseInfo": "1999"
     }
   ]
 }

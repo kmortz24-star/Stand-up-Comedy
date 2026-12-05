@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 134,
+    "Hidden Gems": 140,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 102,
+    "Viral & Rising Comedians": 111,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 223,
-    "CD": 215,
-    "EFGHI": 176,
-    "J": 202,
-    "KLM": 259,
-    "NOPQR": 204,
-    "STUVWXYZ": 203,
+    "Comedians AB": 225,
+    "CD": 217,
+    "EFGHI": 177,
+    "J": 206,
+    "KLM": 263,
+    "NOPQR": 205,
+    "STUVWXYZ": 207,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3060,
+  "total_unique_records": 3064,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 97,
-      "hidden_gems_added": 104,
-      "alphabetical_full_specials_added": 141
+      "viral_and_rising_added": 106,
+      "hidden_gems_added": 110,
+      "alphabetical_full_specials_added": 159
     }
   },
   "rankings": {
@@ -1220,7 +1220,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 797,
+    "known_non_english_source_records": 801,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

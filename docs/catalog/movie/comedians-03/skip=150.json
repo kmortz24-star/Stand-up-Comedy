@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:1304331",
+      "type": "movie",
+      "name": "Harland Williams: Harland's Hilarious Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/u5wDXqgdHh9tmFKH0RPYJWWnHh2.jpg",
+      "releaseInfo": "1999"
+    },
+    {
       "id": "tt0848612",
       "type": "movie",
       "name": "Harland Williams: What a Treat",

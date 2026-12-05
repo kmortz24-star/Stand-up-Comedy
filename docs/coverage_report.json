@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3060,
+    "catalog_movie_records": 3064,
     "tv_review_leads": 3297,
-    "youtube_review_candidates": 706
+    "youtube_review_candidates": 781
   },
   "comedians": [
     {
@@ -636,7 +636,7 @@
       "priority": "established",
       "movie_special_records": 11,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 8,
+      "youtube_review_candidates": 14,
       "independent_unmatched_works": [
         {
           "title": "Beer Hall Putsch",
@@ -1130,7 +1130,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 9,
+      "youtube_review_candidates": 7,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1860,7 +1860,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2520,7 +2520,7 @@
       "priority": "established",
       "movie_special_records": 12,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 21,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

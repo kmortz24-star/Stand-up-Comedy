@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1054478",
+      "type": "movie",
+      "name": "Daniel Tosh: Completely Serious",
+      "poster": "https://image.tmdb.org/t/p/w500/mD1uqbeD8dQcqFOyFZiXGyGhLmr.jpg",
+      "releaseInfo": "2007"
+    },
+    {
       "id": "tt1853533",
       "type": "movie",
       "name": "Daniel Tosh: Happy Thoughts",
@@ -363,15 +370,6 @@
       "poster": "https://i.ytimg.com/vi/rAXTLu2Woio/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/rAXTLu2Woio/hqdefault.jpg",
       "description": "David Cross · 63 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_bTt78jzKTsg",
-      "type": "movie",
-      "name": "I'd Have Been a Very Different Slave Owner | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
-      "description": "David Cross · 70 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     }
   ]

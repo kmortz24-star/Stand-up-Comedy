@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "standupyt_bTt78jzKTsg",
+      "type": "movie",
+      "name": "I'd Have Been a Very Different Slave Owner | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
+      "description": "David Cross · 70 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_snLUNa7YhYU",
       "type": "movie",
       "name": "David Gborie | Gbirth Of A Nation (Full Comedy Special) [YouTube]",
@@ -142,6 +151,15 @@
       "poster": "https://i.ytimg.com/vi/MARRK5MWxbo/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/MARRK5MWxbo/hqdefault.jpg",
       "description": "Des Bishop · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_nHCpB2BYeoI",
+      "type": "movie",
+      "name": "Django Gold | Bag Of Tricks (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/nHCpB2BYeoI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/nHCpB2BYeoI/hqdefault.jpg",
+      "description": "Django Gold · 57 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
     },
     {
@@ -338,20 +356,6 @@
       "name": "Drew Lynch: Concussed",
       "poster": "https://image.tmdb.org/t/p/w500/mzSdqindHRh7E9luSiIB8OAyIh1.jpg",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:1091531",
-      "type": "movie",
-      "name": "Drew Lynch: And These Are Jokes",
-      "poster": "https://image.tmdb.org/t/p/w500/zp86HnAOm4T24TyLivNI3GvgYk9.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tt33030514",
-      "type": "movie",
-      "name": "Drew Lynch: Short King",
-      "poster": "https://image.tmdb.org/t/p/w500/gdKzcG2RIBMgLrVQjWWq6eRx0ex.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

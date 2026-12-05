@@ -11762,12 +11762,12 @@
     "Q142345509": "2026-12-02",
     "Q142345522": "2026-12-02"
   },
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-05",
   "last_discovery": {
     "wikidata_people": 1526,
     "wikidata_works": 430,
     "performers_searched": 0,
-    "total_tmdb_candidates": 1658,
+    "total_tmdb_candidates": 1662,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11803,15 +11803,17 @@
     "nate bargatze": "2026-12-03",
     "bert kreischer": "2026-12-03",
     "kurt metzger": "2026-12-04",
-    "matt mccusker": "2026-12-04"
+    "matt mccusker": "2026-12-04",
+    "jimmy carr": "2026-12-05",
+    "ari shaffir": "2026-12-05"
   },
-  "youtube_last_run": "2026-12-04",
+  "youtube_last_run": "2026-12-05",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 857,
-    "new_candidates": 36,
+    "videos_checked": 866,
+    "new_candidates": 75,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12041,7 +12043,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 55,
-  "youtube_daily_date": "2026-12-04",
+  "youtube_daily_date": "2026-12-05",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12062,7 +12064,9 @@
     "nate bargatze": "2026-12-03",
     "bert kreischer": "2026-12-03",
     "kurt metzger": "2026-12-04",
-    "matt mccusker": "2026-12-04"
+    "matt mccusker": "2026-12-04",
+    "jimmy carr": "2026-12-05",
+    "ari shaffir": "2026-12-05"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12085,34 +12089,36 @@
     "Q18209197": "2026-12-03",
     "Q5336339": "2026-12-03",
     "Q7953953": "2026-12-04",
-    "Q5977562": "2026-12-04"
+    "Q5977562": "2026-12-04",
+    "Q56275314": "2026-12-05",
+    "Q5979061": "2026-12-05"
   },
   "youtube_general_searched": "2026-11-24",
   "youtube_general_rotation": 1,
   "youtube_channel_cursors": {
     "UC7MgijK9WL_EqCo1juUERwg": {
-      "page": "EAAaH1BUOkNLWUVJaEJFUlVOQk5ESTRPVFpCUmtWRE5VTTQ",
-      "checked": "2026-12-04"
+      "page": "EAAaH1BUOkNOZ0VJaEF6UkRKQ05rUTROamxCTUVZek16STM",
+      "checked": "2026-12-05"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
-      "page": "EAAaH1BUOkNLWUVJaEExUlRsR01EVTJRVFEwT0RRd01FTTE",
-      "checked": "2026-12-04"
+      "page": "EAAaH1BUOkNOZ0VJaEF4TlRneVF6UXpRa1E1UmtGRU16VTE",
+      "checked": "2026-12-05"
     },
     "UCMpmSyI1e_6tf5ctDY547xw": {
-      "page": "EAAaH1BUOkNNSURJaEE1TkVWRE5VWXhPVEk1TURZd1JqQTI",
-      "checked": "2026-12-03"
+      "page": "EAAaH1BUOkNQUURJaEJFUmpsQk1UUkRPVUV5TjBRNVJEWTA",
+      "checked": "2026-12-05"
     },
     "UCObk_g1hQBy0RKKriVX_zOQ": {
-      "page": "EAAaH1BUOkNKQURJaEF5TWtGRlEwWkNNREU1UlRFNE1rTkc",
-      "checked": "2026-12-03"
+      "page": "EAAaH1BUOkNNSURJaEExUWtRNE1FTkJSVVpEUVRaQlJUTXk",
+      "checked": "2026-12-05"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
       "page": "EAAaH1BUOkNONENJaEExUWtNMU1VUkZOell3T1RRelFVWkQ",
       "checked": "2026-12-04"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
-      "page": "EAAaH1BUOkNLd0NJaEEwUWpFNU9UUTJOVFF6UlVJd01FUTA",
-      "checked": "2026-12-03"
+      "page": "EAAaH1BUOkNONENJaEJHUlRnMVJUUkRSVFV5T1VJelFqZ3g",
+      "checked": "2026-12-05"
     },
     "UCWHZt1zsnWz3ksHg-YND7PQ": {
       "page": "EAAaH1BUOkNLd0NJaEJHUkRWQ05ETTBNREV4TWtRek4wSkI",
@@ -12120,7 +12126,7 @@
     },
     "UCyQ3OZzpD5Vh6YBUfejR4eA": {
       "page": "",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     "UCXe71uKL96wbG-OZbDrQU2Q": {
       "page": "EAAaH1BUOkNNZ0JJaEEwTmpjNE9EUTRNalF3UlRrNU5UTkc",
@@ -12131,7 +12137,7 @@
       "checked": "2026-12-04"
     }
   },
-  "youtube_channel_scan_date": "2026-12-04",
+  "youtube_channel_scan_date": "2026-12-05",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",
