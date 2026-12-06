@@ -1,12 +1,39 @@
 {
   "metas": [
     {
+      "id": "standupyt_rAXTLu2Woio",
+      "type": "movie",
+      "name": "The Drummer Who Never Gives Up | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/rAXTLu2Woio/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/rAXTLu2Woio/hqdefault.jpg",
+      "description": "David Cross · 63 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_bTt78jzKTsg",
       "type": "movie",
       "name": "I'd Have Been a Very Different Slave Owner | David Cross | Stand-up Comedy [YouTube]",
       "poster": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/bTt78jzKTsg/hqdefault.jpg",
       "description": "David Cross · 70 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_r3XQ38kgw7U",
+      "type": "movie",
+      "name": "You Won't Believe What NYC Gives Away | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/r3XQ38kgw7U/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/r3XQ38kgw7U/hqdefault.jpg",
+      "description": "David Cross · 67 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_PQOVo99hHkY",
+      "type": "movie",
+      "name": "What Was Really in That Vaccine? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/PQOVo99hHkY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/PQOVo99hHkY/hqdefault.jpg",
+      "description": "David Cross · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     },
     {
@@ -334,28 +361,6 @@
       "name": "Doug Stanhope: The Dying of a Last Breed",
       "poster": "https://image.tmdb.org/t/p/w500/kCwz99uX70JrjsTS80IclJpu5dZ.jpg",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "standupyt_tEJQO-1DADI",
-      "type": "movie",
-      "name": "Doug Stanhope (2024) - DISCOUNT MEAT [Full Special 18+] [YouTube]",
-      "poster": "https://i.ytimg.com/vi/tEJQO-1DADI/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/tEJQO-1DADI/hqdefault.jpg",
-      "description": "Doug Stanhope · 78 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt0294542",
-      "type": "movie",
-      "name": "Drew Carey: Human Cartoon",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "tt15287352",
-      "type": "movie",
-      "name": "Drew Lynch: Concussed",
-      "poster": "https://image.tmdb.org/t/p/w500/mzSdqindHRh7E9luSiIB8OAyIh1.jpg",
-      "releaseInfo": "2021"
     }
   ]
 }

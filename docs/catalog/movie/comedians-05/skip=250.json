@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:804339",
+      "type": "movie",
+      "name": "California Roll",
+      "poster": "https://image.tmdb.org/t/p/w500/imXMaY5m6MMmwicmPXwuyn6FjY1.jpg",
+      "releaseInfo": "1995"
+    },
+    {
       "id": "tt0454803",
       "type": "movie",
       "name": "Comedy Central Presents: Mitch Hedberg",

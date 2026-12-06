@@ -4,16 +4,16 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 140,
+    "Hidden Gems": 158,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 111,
+    "Viral & Rising Comedians": 120,
     "Roasts & Comedy Events": 68,
     "Comedians AB": 225,
-    "CD": 217,
+    "CD": 220,
     "EFGHI": 177,
     "J": 206,
-    "KLM": 263,
-    "NOPQR": 205,
+    "KLM": 264,
+    "NOPQR": 206,
     "STUVWXYZ": 207,
     "Stand-Up TV Shows": 37
   },
@@ -1091,15 +1091,15 @@
       "Gabriel Iglesias Presents Stand-Up Revolution": 19,
       "ComicView": 12,
       "Tiffany Haddish Presents: They Ready": 13,
-      "Gotham Comedy Live": 135,
       "The Comedy Lineup": 16,
+      "Gotham Comedy Live": 135,
       "Premium Blend": 97,
       "John Oliver's New York Stand-Up Show": 26,
       "Comedy Now!": 6,
       "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
-      "The Degenerates": 12,
       "Just for Laughs: All Access": 28,
+      "The Degenerates": 12,
       "The New Negroes": 1,
       "Live at Gotham": 30,
       "Live from the BBC": 18
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 106,
-      "hidden_gems_added": 110,
-      "alphabetical_full_specials_added": 159
+      "viral_and_rising_added": 115,
+      "hidden_gems_added": 128,
+      "alphabetical_full_specials_added": 164
     }
   },
   "rankings": {

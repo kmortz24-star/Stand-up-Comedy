@@ -198,19 +198,19 @@
       "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
     },
     {
-      "id": "tmdb:233598",
-      "type": "series",
-      "name": "Gotham Comedy Live",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/hZpMmD7hWIDG3cwYZEDrZo7L037.jpg"
-    },
-    {
       "id": "tmdb:80366",
       "type": "series",
       "name": "The Comedy Lineup",
       "releaseInfo": "2018",
       "poster": "https://image.tmdb.org/t/p/w500/uEzTdhK3sy2QYUGMvC4gyWqgX7Y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xaKq6YbCNWC32alQJvvX6gxuGN6.jpg"
+    },
+    {
+      "id": "tmdb:233598",
+      "type": "series",
+      "name": "Gotham Comedy Live",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/hZpMmD7hWIDG3cwYZEDrZo7L037.jpg"
     },
     {
       "id": "tmdb:12343",
@@ -251,19 +251,19 @@
       "background": "https://image.tmdb.org/t/p/w780/nezBxy2R43H5fxM1UAiBhkS6sjN.jpg"
     },
     {
+      "id": "tmdb:78226",
+      "type": "series",
+      "name": "Just for Laughs: All Access",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
+    },
+    {
       "id": "tmdb:83591",
       "type": "series",
       "name": "The Degenerates",
       "releaseInfo": "2018",
       "poster": "https://image.tmdb.org/t/p/w500/5HZYXXaylpVLnFAc5fzHciM5b2c.jpg",
       "background": "https://image.tmdb.org/t/p/w780/akxBNc1210ju44qt0PKk3xKqYjS.jpg"
-    },
-    {
-      "id": "tmdb:78226",
-      "type": "series",
-      "name": "Just for Laughs: All Access",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
     },
     {
       "id": "tmdb:88511",
