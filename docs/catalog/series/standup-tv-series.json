@@ -48,19 +48,19 @@
       "background": "https://image.tmdb.org/t/p/w780/335mm6FMA2O8rBMmEwrE5q1e0CK.jpg"
     },
     {
-      "id": "tmdb:57324",
-      "type": "series",
-      "name": "HBO Comedy Half Hour",
-      "releaseInfo": "1994",
-      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
-    },
-    {
       "id": "tmdb:72671",
       "type": "series",
       "name": "The Standups",
       "releaseInfo": "2017",
       "poster": "https://image.tmdb.org/t/p/w500/abXFOhCuAJVzpmTwYbC3IKaWTX1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/55MvUksSH1kfAxex26i9KeWXQLV.jpg"
+    },
+    {
+      "id": "tmdb:57324",
+      "type": "series",
+      "name": "HBO Comedy Half Hour",
+      "releaseInfo": "1994",
+      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
     },
     {
       "id": "tmdb:1667",
@@ -251,19 +251,19 @@
       "background": "https://image.tmdb.org/t/p/w780/nezBxy2R43H5fxM1UAiBhkS6sjN.jpg"
     },
     {
-      "id": "tmdb:78226",
-      "type": "series",
-      "name": "Just for Laughs: All Access",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
-    },
-    {
       "id": "tmdb:83591",
       "type": "series",
       "name": "The Degenerates",
       "releaseInfo": "2018",
       "poster": "https://image.tmdb.org/t/p/w500/5HZYXXaylpVLnFAc5fzHciM5b2c.jpg",
       "background": "https://image.tmdb.org/t/p/w780/akxBNc1210ju44qt0PKk3xKqYjS.jpg"
+    },
+    {
+      "id": "tmdb:78226",
+      "type": "series",
+      "name": "Just for Laughs: All Access",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
     },
     {
       "id": "tmdb:88511",

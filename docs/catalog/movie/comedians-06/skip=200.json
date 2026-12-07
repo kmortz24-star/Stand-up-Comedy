@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt1426486",
+      "type": "movie",
+      "name": "Russell Peters: Show Me the Funny",
+      "poster": "https://image.tmdb.org/t/p/w500/e5lJVysCTmsz4rnRPHPiCh4nUbV.jpg",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tmdb:87307",
+      "type": "movie",
+      "name": "Russell Peters: Live In New York",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt0823187",
+      "type": "movie",
+      "name": "Russell Peters: Outsourced",
+      "poster": "https://image.tmdb.org/t/p/w500/2uIS6bXgFlzUUdCsDX7jMVw3zBK.jpg",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt1369567",
+      "type": "movie",
+      "name": "Russell Peters: Red, White and Brown",
+      "poster": "https://image.tmdb.org/t/p/w500/845vKEUjyXZdYO6JhCBiWwZ6D83.jpg",
+      "releaseInfo": "2008"
+    },
+    {
       "id": "tt1954794",
       "type": "movie",
       "name": "Russell Peters: The Green Card Tour",

@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt3596842",
+      "type": "movie",
+      "name": "Hannibal Buress: Live From Chicago",
+      "poster": "https://image.tmdb.org/t/p/w500/hBzr738c6RZMLErQnobfThKOj8i.jpg",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt5352432",
+      "type": "movie",
+      "name": "Hannibal Buress: Comedy Camisado",
+      "poster": "https://image.tmdb.org/t/p/w500/hUuUA4eA3aAwKOrP6JL3vcna6fg.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt11393666",
+      "type": "movie",
+      "name": "Hannibal Buress: Miami Nights",
+      "poster": "https://image.tmdb.org/t/p/w500/9Hn3ejGvYu19SQidxLMOWPCO57z.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "standupyt_Zy2PNTE2td4",
+      "type": "movie",
+      "name": "Hannibal Buress: Live from Chicago - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Zy2PNTE2td4/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Zy2PNTE2td4/hqdefault.jpg",
+      "description": "Hannibal Buress · 66 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:1304331",
       "type": "movie",
       "name": "Harland Williams: Harland's Hilarious Hour",
@@ -121,6 +151,33 @@
       "poster": "https://i.ytimg.com/vi/w0tNYGlIEFg/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/w0tNYGlIEFg/hqdefault.jpg",
       "description": "Ian Fidance · 49 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_1L9lgLJrNJk",
+      "type": "movie",
+      "name": "Ian Karmel | Comfort Beyond God's Foresight (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/1L9lgLJrNJk/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/1L9lgLJrNJk/hqdefault.jpg",
+      "description": "Ian Karmel · 65 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_XBEhy_taD_o",
+      "type": "movie",
+      "name": "Ian Smith | Crushing (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/XBEhy_taD_o/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/XBEhy_taD_o/hqdefault.jpg",
+      "description": "Ian Smith · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_Ns9Bc_I3vPY",
+      "type": "movie",
+      "name": "Ian Smith | Crushing (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Ns9Bc_I3vPY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Ns9Bc_I3vPY/hqdefault.jpg",
+      "description": "Ian Smith · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
     },
     {

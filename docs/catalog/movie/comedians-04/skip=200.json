@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt37897162",
+      "type": "movie",
+      "name": "Josh Wolf: The Campfire Special",
+      "poster": "https://image.tmdb.org/t/p/w500/nSsBdWfsbfSN5F4T3pr65BF9nGL.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_SgXSWbF02WE",
+      "type": "movie",
+      "name": "Josh Wolf - The Campfire Special | Stand-Up Comedy Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/SgXSWbF02WE/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/SgXSWbF02WE/hqdefault.jpg",
+      "description": "Josh Wolf · 72 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_kavT9qcWybQ",
       "type": "movie",
       "name": "Josh Wolf | Four Stories (Full Comedy Special) [YouTube]",
@@ -17,6 +33,15 @@
       "background": "https://i.ytimg.com/vi/KWMUM_myE38/hqdefault.jpg",
       "description": "Jourdain Fisher · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_6bf_DB0mBss",
+      "type": "movie",
+      "name": "JR De Guzman | I'm Your Son, Papa (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/6bf_DB0mBss/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/6bf_DB0mBss/hqdefault.jpg",
+      "description": "JR De Guzman · 57 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt7582890",

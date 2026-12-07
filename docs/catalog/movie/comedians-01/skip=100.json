@@ -50,6 +50,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "standupyt_v105evuIKrc",
+      "type": "movie",
+      "name": "Becky Lucas | An Evening With Becky Lucas (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/v105evuIKrc/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/v105evuIKrc/hqdefault.jpg",
+      "description": "Becky Lucas · 40 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_3hDNVFWGGXg",
       "type": "movie",
       "name": "Behind the Bit: Sal Vulcano | Terrified (Full Comedy Special) [YouTube]",
@@ -349,13 +358,6 @@
       "name": "Bill Hicks Live: Satirist, Social Critic, Stand-up Comedian",
       "poster": "https://image.tmdb.org/t/p/w500/lz2poVfHSWoEDo4GbAYmOIXKD13.jpg",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tt0666146",
-      "type": "movie",
-      "name": "One-Night Stand: Bill Maher",
-      "poster": "https://image.tmdb.org/t/p/w500/sSQ1aL528wz79sAyJNIl1QohMCN.jpg",
-      "releaseInfo": "1989"
     }
   ]
 }

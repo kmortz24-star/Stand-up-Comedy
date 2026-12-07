@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 158,
+    "Hidden Gems": 162,
     "Comedy Legends": 77,
     "Viral & Rising Comedians": 120,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 225,
-    "CD": 220,
-    "EFGHI": 177,
-    "J": 206,
-    "KLM": 264,
-    "NOPQR": 206,
-    "STUVWXYZ": 207,
+    "Comedians AB": 226,
+    "CD": 224,
+    "EFGHI": 184,
+    "J": 209,
+    "KLM": 268,
+    "NOPQR": 210,
+    "STUVWXYZ": 214,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3064,
+  "total_unique_records": 3065,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -26,12 +26,12 @@
       "performer": null,
       "release_date": "",
       "poster_path": null,
-      "popularity": 0.0132,
+      "popularity": 0.0365,
       "original_language": "en",
       "vote_average": 9.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tt0788010",
@@ -82,12 +82,12 @@
       "performer": null,
       "release_date": "2022-08-08",
       "poster_path": "/mvkOxHKuSd6mPhLwBhP5OgfxTGP.jpg",
-      "popularity": 0.0125,
+      "popularity": 0.0463,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tt27861034",
@@ -124,12 +124,12 @@
       "performer": null,
       "release_date": "2023-08-28",
       "poster_path": null,
-      "popularity": 0.0246,
+      "popularity": 0.0,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tmdb:1171683",
@@ -143,7 +143,7 @@
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tmdb:1177331",
@@ -194,12 +194,12 @@
       "performer": null,
       "release_date": "2023-12-07",
       "poster_path": "/pFAAb18LpI0sDEAc9TTnIk0UHmV.jpg",
-      "popularity": 0.0091,
+      "popularity": 0.0702,
       "original_language": "en",
       "vote_average": 6.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tmdb:1238006",
@@ -432,12 +432,12 @@
       "performer": null,
       "release_date": "2025-04-01",
       "poster_path": "/cJImk3FrRKdAMZ6jhbyKOsdng5m.jpg",
-      "popularity": 0.3637,
+      "popularity": 0.5245,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tmdb:1562039",
@@ -474,12 +474,12 @@
       "performer": null,
       "release_date": "",
       "poster_path": null,
-      "popularity": 0.0957,
+      "popularity": 0.0506,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tmdb:1644642",
@@ -754,12 +754,12 @@
       "performer": null,
       "release_date": "2006-06-06",
       "poster_path": "/qktbZnfIVr744stggNMdlyiK8mm.jpg",
-      "popularity": 0.0077,
+      "popularity": 0.0941,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tt2949984",
@@ -838,12 +838,12 @@
       "performer": null,
       "release_date": "2010-05-21",
       "poster_path": "/nqOAP5dE8iXMuTra7YsMCClzNek.jpg",
-      "popularity": 0.7053,
+      "popularity": 0.7647,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     {
       "id": "tt6760518",
@@ -1046,8 +1046,8 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1672,
-    "remaining_alphabetical_movies": 1341,
+    "original_alphabetical_movies": 1673,
+    "remaining_alphabetical_movies": 1342,
     "unrated_movies_hidden": 331,
     "unrated_established_movies_kept": 147
   },
@@ -1072,8 +1072,8 @@
       "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
       "Roast Battle": 21,
-      "HBO Comedy Half Hour": 32,
       "The Standups": 18,
+      "HBO Comedy Half Hour": 32,
       "Saturday Night Live": 1029,
       "Chappelle's Show": 28,
       "In Living Color": 128,
@@ -1098,8 +1098,8 @@
       "Comedy Now!": 6,
       "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
-      "Just for Laughs: All Access": 28,
       "The Degenerates": 12,
+      "Just for Laughs: All Access": 28,
       "The New Negroes": 1,
       "Live at Gotham": 30,
       "Live from the BBC": 18
@@ -1112,8 +1112,8 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 115,
-      "hidden_gems_added": 128,
-      "alphabetical_full_specials_added": 164
+      "hidden_gems_added": 132,
+      "alphabetical_full_specials_added": 193
     }
   },
   "rankings": {
@@ -1129,21 +1129,21 @@
       "selected": 15,
       "available_comedians": 32,
       "selected_comedians": [
+        "Trevor Noah",
+        "Chris Rock",
+        "Bill Burr",
         "Jerry Seinfeld",
-        "Sarah Silverman",
-        "Kevin Hart",
-        "Dave Chappelle",
-        "Ali Wong",
-        "Russell Peters",
-        "Shane Gillis",
-        "Chelsea Handler",
-        "Katt Williams",
+        "Bert Kreischer",
+        "Seth Meyers",
+        "John Mulaney",
+        "Tom Segura",
+        "Taylor Tomlinson",
+        "Nate Bargatze",
         "Steve Harvey",
         "Whitney Cummings",
-        "Adam Sandler",
-        "Ricky Gervais",
-        "Taylor Tomlinson",
-        "Aziz Ansari"
+        "Shane Gillis",
+        "Russell Peters",
+        "Ricky Gervais"
       ],
       "not_yet_indexed": []
     },
@@ -1152,21 +1152,21 @@
       "selected": 15,
       "available_comedians": 48,
       "selected_comedians": [
-        "Michael Che",
-        "Nick Kroll",
-        "Big Jay Oakerson",
-        "Gary Owen",
-        "Ronny Chieng",
-        "Iliza Shlesinger",
-        "Ari Shaffir",
+        "Hasan Minhaj",
+        "Matt Rife",
         "Neal Brennan",
-        "Jeff Ross",
-        "Judah Friedlander",
+        "Mark Normand",
         "Hannibal Buress",
+        "Jeff Ross",
+        "Big Jay Oakerson",
+        "Fortune Feimster",
+        "Ari Shaffir",
         "Chad Daniels",
-        "Hannah Gadsby",
-        "Kyle Kinane",
-        "Moshe Kasher"
+        "Tony Hinchcliffe",
+        "Moshe Kasher",
+        "Bobby Lee",
+        "Theo Von",
+        "Chelsea Peretti"
       ],
       "not_yet_indexed": []
     },
@@ -1175,20 +1175,20 @@
       "selected": 15,
       "available_comedians": 50,
       "selected_comedians": [
-        "Sean Lock",
-        "Martin Lawrence",
-        "Mitch Hedberg",
-        "Jim Jefferies",
-        "Craig Ferguson",
-        "Andrew Dice Clay",
-        "Dane Cook",
-        "Patton Oswalt",
-        "George Lopez",
-        "Norm Macdonald",
         "Robert Kelly",
+        "David Cross",
+        "Ron White",
+        "Patton Oswalt",
+        "Joe Rogan",
+        "Mitch Fatel",
+        "Bobcat Goldthwait",
+        "Patrice O'Neal",
         "Tracy Morgan",
-        "Jake Johannsen",
-        "Robert Schimmel",
+        "Robin Williams",
+        "Craig Ferguson",
+        "Dom Irrera",
+        "Dane Cook",
+        "Lee Mack",
         "Paul Reiser"
       ],
       "not_yet_indexed": [
@@ -1198,23 +1198,23 @@
     "discovery": {
       "target": 15,
       "selected": 15,
-      "available_comedians": 116,
+      "available_comedians": 117,
       "selected_comedians": [
-        "Tig Notaro",
-        "Nick Offerman",
-        "Bill Maher",
-        "Tim Minchin",
+        "Josh Johnson",
+        "Micky Flanagan",
         "Paul Chowdhry",
-        "Ricky Gervais Live 3",
+        "Stephen Lynch",
+        "Henry Cho",
         "Ralphie May",
-        "Eugene Mirman",
-        "Kevin Smith",
-        "Romesh Ranganathan",
+        "Daniel Sloss",
+        "Stewart Lee",
+        "Leslie Jones",
+        "Sinbad",
+        "Ellen DeGeneres",
         "Dwayne Perkins",
-        "Pete Davidson",
-        "Ed Gamble",
-        "Billy Connolly",
-        "Zach Galifianakis"
+        "Atsuko Okatsuka",
+        "Ricky Gervais Live",
+        "Jim Carrey"
       ]
     }
   },

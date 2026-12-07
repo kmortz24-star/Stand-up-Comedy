@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt3496860",
+      "type": "movie",
+      "name": "Jeff Foxworthy's Comedy Classics",
+      "poster": "https://image.tmdb.org/t/p/w500/gUGzGRknnNcBSijxRjGAuPEIHWd.jpg",
+      "releaseInfo": "2000"
+    },
+    {
       "id": "tt18314220",
       "type": "movie",
       "name": "Jeff Foxworthy: The Good Old Days",
@@ -346,13 +353,6 @@
       "name": "Jim Gaffigan: The Skinny",
       "poster": "https://image.tmdb.org/t/p/w500/iHNuwWwhLq1CKwecEI4LL0pkQDY.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tt37092405",
-      "type": "movie",
-      "name": "Jim Gaffigan: Live from Old Forester — The Bourbon Set",
-      "poster": "https://image.tmdb.org/t/p/w500/aasVgHmFRui2IcsgQoovK1ljBx8.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

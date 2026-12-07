@@ -1,6 +1,42 @@
 {
   "metas": [
     {
+      "id": "standupyt_HgV9PYLSizQ",
+      "type": "movie",
+      "name": "The Unexpected Joy of Colon Cleansing | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
+      "description": "David Cross · 62 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_i-Pprzch0aA",
+      "type": "movie",
+      "name": "Buying Things Won’t Make You Happy | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
+      "description": "David Cross · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_Hv6rBTzGcHY",
+      "type": "movie",
+      "name": "Auschwitz and Vaccine Mandates? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
+      "description": "David Cross · 82 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_kHzQp56_VGo",
+      "type": "movie",
+      "name": "Every Comedian Is a Narcissist? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
+      "description": "David Cross · 68 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_rAXTLu2Woio",
       "type": "movie",
       "name": "The Drummer Who Never Gives Up | David Cross | Stand-up Comedy [YouTube]",
@@ -333,34 +369,6 @@
       "name": "Doug Stanhope: Beer Hall Putsch",
       "poster": "https://image.tmdb.org/t/p/w500/anOxh3XYLBmeZyzaYheeSg4uUWi.jpg",
       "releaseInfo": "2013"
-    },
-    {
-      "id": "tt5841088",
-      "type": "movie",
-      "name": "Doug Stanhope: No Place Like Home",
-      "poster": "https://image.tmdb.org/t/p/w500/eAgCMsjh45Ln7IqLh8sjjbv7jh1.jpg",
-      "releaseInfo": "2016"
-    },
-    {
-      "id": "tt6678722",
-      "type": "movie",
-      "name": "Doug Stanhope: The Comedians' Comedian's Comedians",
-      "poster": "https://image.tmdb.org/t/p/w500/bGJG2kcpE0D3Zxwot5MauUfArdp.jpg",
-      "releaseInfo": "2017"
-    },
-    {
-      "id": "tmdb:537132",
-      "type": "movie",
-      "name": "Popov Vodka Presents: An Evening with Doug Stanhope",
-      "poster": "https://image.tmdb.org/t/p/w500/jf7HJYC4jLLNqKBnfuHTTlJagpl.jpg",
-      "releaseInfo": "2017"
-    },
-    {
-      "id": "tt12466128",
-      "type": "movie",
-      "name": "Doug Stanhope: The Dying of a Last Breed",
-      "poster": "https://image.tmdb.org/t/p/w500/kCwz99uX70JrjsTS80IclJpu5dZ.jpg",
-      "releaseInfo": "2020"
     }
   ]
 }

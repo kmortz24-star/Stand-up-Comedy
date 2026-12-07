@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt6787668",
+      "type": "movie",
+      "name": "Daniel Sloss Live",
+      "poster": "https://image.tmdb.org/t/p/w500/iB3hfLTAHLcgVcrZNH20iKnphVj.jpg",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt11081044",
+      "type": "movie",
+      "name": "Daniel Sloss: X",
+      "poster": "https://image.tmdb.org/t/p/w500/fFYAqewU7dmInRGU8yXbQ3rPPya.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt11178728",
+      "type": "movie",
+      "name": "Daniel Sloss: Socio",
+      "poster": "https://image.tmdb.org/t/p/w500/cyDP3cstfopC7C3lPeStxlEBQlh.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt39115106",
+      "type": "movie",
+      "name": "Daniel Sloss: Can't",
+      "poster": "https://image.tmdb.org/t/p/w500/gea21k4O07TUoHzgHfNr1RMJtxg.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt1054478",
       "type": "movie",
       "name": "Daniel Tosh: Completely Serious",
@@ -334,42 +362,6 @@
       "poster": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
       "description": "David Cross · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_HgV9PYLSizQ",
-      "type": "movie",
-      "name": "The Unexpected Joy of Colon Cleansing | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/HgV9PYLSizQ/hqdefault.jpg",
-      "description": "David Cross · 62 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_i-Pprzch0aA",
-      "type": "movie",
-      "name": "Buying Things Won’t Make You Happy | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/i-Pprzch0aA/hqdefault.jpg",
-      "description": "David Cross · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_Hv6rBTzGcHY",
-      "type": "movie",
-      "name": "Auschwitz and Vaccine Mandates? | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/Hv6rBTzGcHY/hqdefault.jpg",
-      "description": "David Cross · 82 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_kHzQp56_VGo",
-      "type": "movie",
-      "name": "Every Comedian Is a Narcissist? | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/kHzQp56_VGo/hqdefault.jpg",
-      "description": "David Cross · 68 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     }
   ]

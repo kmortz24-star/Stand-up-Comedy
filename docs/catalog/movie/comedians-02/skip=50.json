@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0206636",
+      "type": "movie",
+      "name": "Chris Rock: Bigger & Blacker",
+      "poster": "https://image.tmdb.org/t/p/w500/b5T4xRePE7VckU5xAFZh6jUEgD0.jpg",
+      "releaseInfo": "1999"
+    },
+    {
       "id": "tt0405832",
       "type": "movie",
       "name": "Chris Rock: Never Scared",
@@ -112,6 +119,13 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tt10403090",
+      "type": "movie",
+      "name": "Colin Quinn: Red State, Blue State",
+      "poster": "https://image.tmdb.org/t/p/w500/jrDUTzpxgrTcuVI0t4zTGuRf62k.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "standupyt_FEnEutR31B4",
       "type": "movie",
       "name": "Colum Tyrrell: BELLS AND WHISTLES - FULL STAND UP COMEDY SPECIAL [YouTube]",
@@ -119,6 +133,15 @@
       "background": "https://i.ytimg.com/vi/FEnEutR31B4/hqdefault.jpg",
       "description": "Colum Tyrrell · 49 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_K4YPV7mu4fo",
+      "type": "movie",
+      "name": "Connor Burns | Vertigo (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/K4YPV7mu4fo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/K4YPV7mu4fo/hqdefault.jpg",
+      "description": "Connor Burns · 54 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tt1395034",
@@ -287,6 +310,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_Z9O2KG8d9WY",
+      "type": "movie",
+      "name": "Dana Gould | Perfectly Normal (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Z9O2KG8d9WY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Z9O2KG8d9WY/hqdefault.jpg",
+      "description": "Dana Gould · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt0867149",
       "type": "movie",
       "name": "Dane Cook: Vicious Circle",
@@ -337,34 +369,6 @@
       "name": "Daniel Kitson: Something",
       "poster": "https://image.tmdb.org/t/p/w500/dry6Ud3oi6sBFTs1hoF3ZLHJdiM.jpg",
       "releaseInfo": "2002"
-    },
-    {
-      "id": "tt6787668",
-      "type": "movie",
-      "name": "Daniel Sloss Live",
-      "poster": "https://image.tmdb.org/t/p/w500/iB3hfLTAHLcgVcrZNH20iKnphVj.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt11081044",
-      "type": "movie",
-      "name": "Daniel Sloss: X",
-      "poster": "https://image.tmdb.org/t/p/w500/fFYAqewU7dmInRGU8yXbQ3rPPya.jpg",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tt11178728",
-      "type": "movie",
-      "name": "Daniel Sloss: Socio",
-      "poster": "https://image.tmdb.org/t/p/w500/cyDP3cstfopC7C3lPeStxlEBQlh.jpg",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tt39115106",
-      "type": "movie",
-      "name": "Daniel Sloss: Can't",
-      "poster": "https://image.tmdb.org/t/p/w500/gea21k4O07TUoHzgHfNr1RMJtxg.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

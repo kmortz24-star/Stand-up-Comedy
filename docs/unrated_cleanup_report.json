@@ -3,8 +3,8 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1672,
-    "remaining_alphabetical_movies": 1341,
+    "original_alphabetical_movies": 1673,
+    "remaining_alphabetical_movies": 1342,
     "unrated_movies_hidden": 331,
     "unrated_established_movies_kept": 147
   },
@@ -269,13 +269,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -599,13 +599,13 @@
     },
     {
       "id": "tmdb:1354467",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael: 41 Minutes of Stand-Up",
       "release_date": ""
     },
     {
       "id": "tmdb:1097047",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael: Lovely",
       "release_date": "2013-05-17"
     },
@@ -2544,7 +2544,7 @@
     },
     {
       "id": "tmdb:1089015",
-      "performer": "Patrice O'Neal",
+      "performer": "Patrice O'neal",
       "title": "Patrice O'neal: Live at the Comedy Store in Hollywood"
     },
     {
