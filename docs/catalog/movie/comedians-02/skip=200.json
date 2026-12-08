@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt2150006",
+      "type": "movie",
+      "name": "Doug Stanhope: Before Turning the Gun on Himself",
+      "poster": "https://image.tmdb.org/t/p/w500/uGCIYLnI6ViZaCYlTkqQ7Y9AbC0.jpg",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt2833398",
+      "type": "movie",
+      "name": "Doug Stanhope: Beer Hall Putsch",
+      "poster": "https://image.tmdb.org/t/p/w500/anOxh3XYLBmeZyzaYheeSg4uUWi.jpg",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tt5841088",
       "type": "movie",
       "name": "Doug Stanhope: No Place Like Home",

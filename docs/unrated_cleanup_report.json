@@ -3,9 +3,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1673,
+    "original_alphabetical_movies": 1675,
     "remaining_alphabetical_movies": 1342,
-    "unrated_movies_hidden": 331,
+    "unrated_movies_hidden": 333,
     "unrated_established_movies_kept": 147
   },
   "hidden": [
@@ -269,13 +269,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob The Drag Queen",
+      "performer": "Bob the Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob The Drag Queen",
+      "performer": "Bob the Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -302,6 +302,12 @@
       "performer": "Brad Wenzel",
       "title": "Brad Wenzel: Desperate Times",
       "release_date": "2026-04-15"
+    },
+    {
+      "id": "tt39018656",
+      "performer": "Brandon T. Jackson",
+      "title": "Chest Out",
+      "release_date": "2025-11-23"
     },
     {
       "id": "tmdb:1299762",
@@ -836,6 +842,12 @@
       "performer": "Ian Lara",
       "title": "Ian Lara: Material Boy",
       "release_date": "2025-11-07"
+    },
+    {
+      "id": "tmdb:1870436",
+      "performer": "Inder Sahani",
+      "title": "Inder Sahani: Sorry Papa",
+      "release_date": ""
     },
     {
       "id": "tmdb:1466072",
@@ -1709,7 +1721,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy 'Chubby' Brown",
+      "performer": "Roy Chubby Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },

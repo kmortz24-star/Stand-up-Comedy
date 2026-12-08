@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 162,
+    "Hidden Gems": 166,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 120,
+    "Viral & Rising Comedians": 126,
     "Roasts & Comedy Events": 68,
     "Comedians AB": 226,
-    "CD": 224,
+    "CD": 226,
     "EFGHI": 184,
     "J": 209,
     "KLM": 268,
-    "NOPQR": 210,
+    "NOPQR": 211,
     "STUVWXYZ": 214,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3065,
+  "total_unique_records": 3068,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1046,18 +1046,18 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1673,
+    "original_alphabetical_movies": 1675,
     "remaining_alphabetical_movies": 1342,
-    "unrated_movies_hidden": 331,
+    "unrated_movies_hidden": 333,
     "unrated_established_movies_kept": 147
   },
   "quality_cleanup": {
     "policy": "Hide weakly reviewed movies by non-established performers",
     "min_votes": 1,
     "rating_below": 6.5,
-    "low_rated_movies_hidden": 52,
+    "low_rated_movies_hidden": 53,
     "hidden_low_sample_1_to_4_votes": 48,
-    "hidden_5_plus_votes": 4,
+    "hidden_5_plus_votes": 5,
     "low_rated_established_movies_kept": 457,
     "reversible": true,
     "tv_series_untouched": true
@@ -1072,8 +1072,8 @@
       "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
       "Roast Battle": 21,
-      "The Standups": 18,
       "HBO Comedy Half Hour": 32,
+      "The Standups": 18,
       "Saturday Night Live": 1029,
       "Chappelle's Show": 28,
       "In Living Color": 128,
@@ -1095,11 +1095,11 @@
       "Gotham Comedy Live": 135,
       "Premium Blend": 97,
       "John Oliver's New York Stand-Up Show": 26,
-      "Comedy Now!": 6,
       "The Half Hour": 74,
+      "Comedy Now!": 6,
       "Comedy Central Stand-Up Presents": 34,
-      "The Degenerates": 12,
       "Just for Laughs: All Access": 28,
+      "The Degenerates": 12,
       "The New Negroes": 1,
       "Live at Gotham": 30,
       "Live from the BBC": 18
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 115,
-      "hidden_gems_added": 132,
-      "alphabetical_full_specials_added": 193
+      "viral_and_rising_added": 121,
+      "hidden_gems_added": 136,
+      "alphabetical_full_specials_added": 196
     }
   },
   "rankings": {

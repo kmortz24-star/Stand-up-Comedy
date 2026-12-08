@@ -11491,7 +11491,8 @@
     "amjad": "2026-12-02",
     "thomas ngijol": "2026-12-02",
     "colum tyrrell": "2026-12-02",
-    "carolin kebekus": "2026-12-03"
+    "carolin kebekus": "2026-12-03",
+    "colin quinn": "2026-12-08"
   },
   "checked_works": {
     "Q101552469": "2026-11-23",
@@ -11762,12 +11763,12 @@
     "Q142345509": "2026-12-02",
     "Q142345522": "2026-12-02"
   },
-  "last_run": "2026-12-07",
+  "last_run": "2026-12-08",
   "last_discovery": {
     "wikidata_people": 1526,
     "wikidata_works": 430,
-    "performers_searched": 0,
-    "total_tmdb_candidates": 1665,
+    "performers_searched": 1,
+    "total_tmdb_candidates": 1668,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11809,15 +11810,17 @@
     "peter kay": "2026-12-06",
     "jerrod carmichael": "2026-12-06",
     "dusty slay": "2026-12-07",
-    "gary owen": "2026-12-07"
+    "gary owen": "2026-12-07",
+    "michelle wolf": "2026-12-08",
+    "jessica kirson": "2026-12-08"
   },
-  "youtube_last_run": "2026-12-07",
+  "youtube_last_run": "2026-12-08",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 834,
-    "new_candidates": 86,
+    "videos_checked": 862,
+    "new_candidates": 40,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12047,7 +12050,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 55,
-  "youtube_daily_date": "2026-12-07",
+  "youtube_daily_date": "2026-12-08",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12074,7 +12077,9 @@
     "peter kay": "2026-12-06",
     "jerrod carmichael": "2026-12-06",
     "dusty slay": "2026-12-07",
-    "gary owen": "2026-12-07"
+    "gary owen": "2026-12-07",
+    "michelle wolf": "2026-12-08",
+    "jessica kirson": "2026-12-08"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12103,14 +12108,16 @@
     "Q6880788": "2026-12-06",
     "Q5041305": "2026-12-06",
     "Q6802950": "2026-12-07",
-    "Q109305388": "2026-12-07"
+    "Q109305388": "2026-12-07",
+    "Q16968857": "2026-12-08",
+    "Q6456219": "2026-12-08"
   },
   "youtube_general_searched": "2026-11-24",
   "youtube_general_rotation": 1,
   "youtube_channel_cursors": {
     "UC7MgijK9WL_EqCo1juUERwg": {
-      "page": "EAAaH1BUOkNJb0ZJaEF6UTBVeFF6QXlPRGxCTkRNNVFUSXc",
-      "checked": "2026-12-06"
+      "page": "EAAaH1BUOkNMd0ZJaEEwTlVRNE1ERkJORVZHTXpVMU1qVkc",
+      "checked": "2026-12-08"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
       "page": "EAAaH1BUOkNJb0ZJaEExTWpreVFrUXhORGN6UmpCRk1FWXg",
@@ -12125,39 +12132,39 @@
       "checked": "2026-12-07"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
-      "page": "EAAaH1BUOkNKQURJaEEzTjBSRFFqSkZOekpHTkRoRVFUbEY",
-      "checked": "2026-12-06"
+      "page": "EAAaH1BUOkNNSURJaEF6TkRNNU1EWXlOak00TTBVeU9UZEQ",
+      "checked": "2026-12-08"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
       "page": "EAAaH1BUOkNKQURJaEF4TVRrMlEwUkZRakV4UlRoRVEwSTE",
       "checked": "2026-12-07"
     },
     "UCWHZt1zsnWz3ksHg-YND7PQ": {
-      "page": "EAAaH1BUOkNONENJaEF4UXprNFJERTVOamsxTnpnNVFqRXc",
-      "checked": "2026-12-06"
+      "page": "EAAaH1BUOkNKQURJaEJHTmpNNE1rWkdNMEV5UVRneFJFUkY",
+      "checked": "2026-12-08"
     },
     "UCyQ3OZzpD5Vh6YBUfejR4eA": {
       "page": "",
       "checked": "2026-12-07"
     },
     "UCXe71uKL96wbG-OZbDrQU2Q": {
-      "page": "EAAaH1BUOkNQb0JJaEJHTWpNeVFqRTFPRVV4TVRRek5rWTA",
-      "checked": "2026-12-06"
+      "page": "EAAaH1BUOkNLd0NJaEJEUXpZNVJUUTNPREZET0RJME5rWXg",
+      "checked": "2026-12-08"
     },
     "UCcpMdFH7yRMkcfzJrJg1v3w": {
-      "page": "EAAaHlBUOkNHUWlFRVZGUlRaRU5EVkJOREpHT1RjMk16QQ",
-      "checked": "2026-12-06"
+      "page": "",
+      "checked": "2026-12-08"
     },
     "UCxyCzPY2pjAjrxoSYclpuLg": {
-      "page": "EAAaHlBUOkNHUWlFRVF3TkRnMlJrWkdOakV3UlRSQ01ERQ",
-      "checked": "2026-12-06"
+      "page": "EAAaH1BUOkNKWUJJaEF4TWpFd00wWkJRekEyTUVaQ01VVkY",
+      "checked": "2026-12-08"
     },
     "UCEBzHKX-rcyfAzAwftOWMMA": {
       "page": "EAAaHlBUOkNHUWlFRVJCTVRJMVFqRXlPRGxCUXpBME1qRQ",
       "checked": "2026-12-07"
     }
   },
-  "youtube_channel_scan_date": "2026-12-07",
+  "youtube_channel_scan_date": "2026-12-08",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",
