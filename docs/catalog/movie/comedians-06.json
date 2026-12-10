@@ -287,6 +287,15 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_O5aFttGuGBc",
+      "type": "movie",
+      "name": "Tell Me I'm a Good Boy | Stand Up Comedy Special | Nishant Suri [YouTube]",
+      "poster": "https://i.ytimg.com/vi/O5aFttGuGBc/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/O5aFttGuGBc/hqdefault.jpg",
+      "description": "Nishant Suri · 71 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1487586",
       "type": "movie",
       "name": "Norm MacDonald - One Night Stand",
@@ -349,13 +358,6 @@
       "name": "Patrice O'Neal: Live!",
       "poster": "https://image.tmdb.org/t/p/w500/7cpUhkqm7ir1LnbKdOxbllSwqye.jpg",
       "releaseInfo": "2002"
-    },
-    {
-      "id": "tmdb:1089015",
-      "type": "movie",
-      "name": "Patrice O'neal: Live at the Comedy Store in Hollywood",
-      "poster": "https://image.tmdb.org/t/p/w500/cl7xCeNZDEYex4s2GXu79gMpgqF.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

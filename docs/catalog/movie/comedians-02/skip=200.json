@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt1047610",
+      "type": "movie",
+      "name": "Doug Stanhope: No Refunds",
+      "poster": "https://image.tmdb.org/t/p/w500/leh2zShssPQ3M8wlIt1SPaFIFkW.jpg",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt1935193",
+      "type": "movie",
+      "name": "Doug Stanhope: Oslo - Burning the Bridge to Nowhere",
+      "poster": "https://image.tmdb.org/t/p/w500/iTozlSb4eYv0XcwWVdBGZp5Yk9s.jpg",
+      "releaseInfo": "2011"
+    },
+    {
       "id": "tt2150006",
       "type": "movie",
       "name": "Doug Stanhope: Before Turning the Gun on Himself",

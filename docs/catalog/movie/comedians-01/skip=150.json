@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt0152183",
+      "type": "movie",
+      "name": "Bill Hicks: Revelations",
+      "poster": "https://image.tmdb.org/t/p/w500/1xcuMgFbvWZBoTKS46Xbo5kOMj.jpg",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt0836636",
+      "type": "movie",
+      "name": "Bill Hicks Live: Satirist, Social Critic, Stand-up Comedian",
+      "poster": "https://image.tmdb.org/t/p/w500/lz2poVfHSWoEDo4GbAYmOIXKD13.jpg",
+      "releaseInfo": "2004"
+    },
+    {
       "id": "tt0666146",
       "type": "movie",
       "name": "One-Night Stand: Bill Maher",
@@ -331,20 +345,6 @@
       "name": "Bobcat Goldthwait: You Don't Look the Same Either",
       "poster": "https://image.tmdb.org/t/p/w500/tI0uQJuJYXwrCKifw4lVWbhO7Ek.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:821738",
-      "type": "movie",
-      "name": "One Night Stand: Bonnie McFarlane",
-      "poster": "https://image.tmdb.org/t/p/w500/aj9tFWuv0OjDJv78W7BrPPiUTls.jpg",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tt4552412",
-      "type": "movie",
-      "name": "Brad Williams: Fun Size",
-      "poster": "https://image.tmdb.org/t/p/w500/rYmWwVII6JMnJMxJXHyXWBrhqpH.jpg",
-      "releaseInfo": "2015"
     }
   ]
 }

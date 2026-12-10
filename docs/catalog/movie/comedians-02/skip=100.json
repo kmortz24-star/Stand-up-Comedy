@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "standupyt_eD5zuiu2VGI",
+      "type": "movie",
+      "name": "DANE COOK - GRITTY IN PINK (FULL SPECIAL) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/eD5zuiu2VGI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/eD5zuiu2VGI/hqdefault.jpg",
+      "description": "Dane Cook · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1578089",
+      "type": "movie",
+      "name": "Daniel Kitson: Something",
+      "poster": "https://image.tmdb.org/t/p/w500/dry6Ud3oi6sBFTs1hoF3ZLHJdiM.jpg",
+      "releaseInfo": "2002"
+    },
+    {
       "id": "tt6787668",
       "type": "movie",
       "name": "Daniel Sloss Live",
@@ -344,24 +360,6 @@
       "poster": "https://i.ytimg.com/vi/NG7hOhoAMI0/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/NG7hOhoAMI0/hqdefault.jpg",
       "description": "David Cross · 66 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_z61sH6otsWQ",
-      "type": "movie",
-      "name": "Couples Who Colon Cleanse Together | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/z61sH6otsWQ/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/z61sH6otsWQ/hqdefault.jpg",
-      "description": "David Cross · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_tmMAip2P8AY",
-      "type": "movie",
-      "name": "Romance Without the Commitment | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
-      "description": "David Cross · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     }
   ]

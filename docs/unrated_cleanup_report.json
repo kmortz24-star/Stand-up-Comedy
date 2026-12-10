@@ -3,9 +3,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1675,
+    "original_alphabetical_movies": 1677,
     "remaining_alphabetical_movies": 1342,
-    "unrated_movies_hidden": 333,
+    "unrated_movies_hidden": 335,
     "unrated_established_movies_kept": 147
   },
   "hidden": [
@@ -95,13 +95,13 @@
     },
     {
       "id": "tt29134283",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok",
       "release_date": "2024-01-18"
     },
     {
       "id": "tt35052947",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok: Biology!",
       "release_date": "2024-12-18"
     },
@@ -269,13 +269,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -1384,6 +1384,12 @@
       "release_date": "2026-03-27"
     },
     {
+      "id": "tmdb:1855913",
+      "performer": "Michael Glatzmaier",
+      "title": "Michael Glatzmaier: Live at the Blue Door Theater",
+      "release_date": "2026-12-01"
+    },
+    {
       "id": "tt8380924",
       "performer": "Michael Issac",
       "title": "Chicago's One Night Stand Up",
@@ -1624,6 +1630,12 @@
       "release_date": "2025-08-07"
     },
     {
+      "id": "tmdb:1870700",
+      "performer": "Punkie Johnson",
+      "title": "Long Tiddie Short Story",
+      "release_date": "2026-10-21"
+    },
+    {
       "id": "tt41554611",
       "performer": "Pushing Boulder",
       "title": "Pushing Boulder: A Mark-umentary",
@@ -1721,7 +1733,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy Chubby Brown",
+      "performer": "Roy 'Chubby' Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },

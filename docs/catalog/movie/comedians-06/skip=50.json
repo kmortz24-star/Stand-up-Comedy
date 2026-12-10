@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:1089015",
+      "type": "movie",
+      "name": "Patrice O'neal: Live at the Comedy Store in Hollywood",
+      "poster": "https://image.tmdb.org/t/p/w500/cl7xCeNZDEYex4s2GXu79gMpgqF.jpg",
+      "releaseInfo": "2004"
+    },
+    {
       "id": "tt0666202",
       "type": "movie",
       "name": "Patrice O'Neal: One-Night Stand",
@@ -347,13 +354,6 @@
       "type": "movie",
       "name": "Phoebe Robinson: I Don't Wanna Work Anymore",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt22475344",
-      "type": "movie",
-      "name": "Raanan Hershberg: Jokes from the Underground",
-      "poster": "https://image.tmdb.org/t/p/w500/TWua7MbJ2VnpCLa5Qt529y80c6.jpg",
-      "releaseInfo": "2022"
     }
   ]
 }

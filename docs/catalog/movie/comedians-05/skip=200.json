@@ -1,6 +1,77 @@
 {
   "metas": [
     {
+      "id": "tt27428075",
+      "type": "movie",
+      "name": "Matthew Steven Rife",
+      "poster": "https://image.tmdb.org/t/p/w500/9UoQp2sPmNspsbEKXPCUAzvmhB3.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt29650142",
+      "type": "movie",
+      "name": "Matt Rife: Natural Selection",
+      "poster": "https://image.tmdb.org/t/p/w500/hnSCLaB4phSI2B4I3ErUlQ1IGLN.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt32986357",
+      "type": "movie",
+      "name": "Matt Rife: Lucid - A Crowd Work Special",
+      "poster": "https://image.tmdb.org/t/p/w500/5ObrP6RumYHRRoIiiyY5IaWs9dV.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt38873883",
+      "type": "movie",
+      "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
+      "poster": "https://image.tmdb.org/t/p/w500/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_2m2520TuUdk",
+      "type": "movie",
+      "name": "Matt Rife | Only Fans (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/2m2520TuUdk/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/2m2520TuUdk/hqdefault.jpg",
+      "description": "Matt Rife · 63 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_mBUqOhWLT7k",
+      "type": "movie",
+      "name": "Matt Rife | Matthew Steven Rife (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/mBUqOhWLT7k/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/mBUqOhWLT7k/hqdefault.jpg",
+      "description": "Matt Rife · 68 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_OaP3yYfT3Gk",
+      "type": "movie",
+      "name": "Matt Rife & Paul Elia | Low Key Comedy Special (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/OaP3yYfT3Gk/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/OaP3yYfT3Gk/hqdefault.jpg",
+      "description": "Matt Rife · 51 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_odpFP43HOHA",
+      "type": "movie",
+      "name": "Matt Rife | Walking Red Flag (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/odpFP43HOHA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/odpFP43HOHA/hqdefault.jpg",
+      "description": "Matt Rife · 49 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt23843036",
+      "type": "movie",
+      "name": "Matteo Lane: The Advice Special",
+      "poster": "https://image.tmdb.org/t/p/w500/rE5YUufool0izsw0ecL55TzVqxD.jpg",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tt28033159",
       "type": "movie",
       "name": "Matteo Lane: Hair Plugs & Heartache",
@@ -295,73 +366,6 @@
       "name": "Mike Epps: Ready to Sell Out",
       "poster": "https://image.tmdb.org/t/p/w500/pyyl6QtYhZIc6Rs3tnN1M6c4Bjs.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tt39151076",
-      "type": "movie",
-      "name": "Mike Epps: Delusional",
-      "poster": "https://image.tmdb.org/t/p/w500/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt31864115",
-      "type": "movie",
-      "name": "Mike Recine: I’m Normal",
-      "poster": "https://image.tmdb.org/t/p/w500/4Z5CsEAHmJocRWxaxhmkdYtEdmk.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_AyV6npURIFc",
-      "type": "movie",
-      "name": "Mike Rice | An Irish Disgrace (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/AyV6npURIFc/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/AyV6npURIFc/hqdefault.jpg",
-      "description": "Mike Rice · 51 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt46068179",
-      "type": "movie",
-      "name": "Mike Tyson: Return of the Mike",
-      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt27241591",
-      "type": "movie",
-      "name": "Mike Vecchione: The Attractives",
-      "poster": "https://image.tmdb.org/t/p/w500/bLsSEMSWbFHAjV5PaxyKNa2nu0l.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tt37357426",
-      "type": "movie",
-      "name": "Mike Vecchione: Low Income White",
-      "poster": "https://image.tmdb.org/t/p/w500/a3WkZynxYnZ5Ac3L0cNnCkjplhT.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1641904",
-      "type": "movie",
-      "name": "Mike Vecchione: Live from the Stress Factory",
-      "poster": "https://image.tmdb.org/t/p/w500/yfO0GthfkM0koCPMYSLW17Yjnrl.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_sFGKv-kQzSs",
-      "type": "movie",
-      "name": "Mike Vecchione | Low Income White (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/sFGKv-kQzSs/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/sFGKv-kQzSs/hqdefault.jpg",
-      "description": "Mike Vecchione · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt9129474",
-      "type": "movie",
-      "name": "Mike Ward: Infamous",
-      "poster": "https://image.tmdb.org/t/p/w500/rRsBuAxyXzhX8ZnPDzNQdKAr05U.jpg",
-      "releaseInfo": "2018"
     }
   ]
 }

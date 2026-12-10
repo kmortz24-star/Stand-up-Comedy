@@ -1,6 +1,73 @@
 {
   "metas": [
     {
+      "id": "tt39151076",
+      "type": "movie",
+      "name": "Mike Epps: Delusional",
+      "poster": "https://image.tmdb.org/t/p/w500/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31864115",
+      "type": "movie",
+      "name": "Mike Recine: I’m Normal",
+      "poster": "https://image.tmdb.org/t/p/w500/4Z5CsEAHmJocRWxaxhmkdYtEdmk.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_AyV6npURIFc",
+      "type": "movie",
+      "name": "Mike Rice | An Irish Disgrace (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/AyV6npURIFc/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/AyV6npURIFc/hqdefault.jpg",
+      "description": "Mike Rice · 51 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt46068179",
+      "type": "movie",
+      "name": "Mike Tyson: Return of the Mike",
+      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt27241591",
+      "type": "movie",
+      "name": "Mike Vecchione: The Attractives",
+      "poster": "https://image.tmdb.org/t/p/w500/bLsSEMSWbFHAjV5PaxyKNa2nu0l.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt37357426",
+      "type": "movie",
+      "name": "Mike Vecchione: Low Income White",
+      "poster": "https://image.tmdb.org/t/p/w500/a3WkZynxYnZ5Ac3L0cNnCkjplhT.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1641904",
+      "type": "movie",
+      "name": "Mike Vecchione: Live from the Stress Factory",
+      "poster": "https://image.tmdb.org/t/p/w500/yfO0GthfkM0koCPMYSLW17Yjnrl.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_sFGKv-kQzSs",
+      "type": "movie",
+      "name": "Mike Vecchione | Low Income White (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/sFGKv-kQzSs/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/sFGKv-kQzSs/hqdefault.jpg",
+      "description": "Mike Vecchione · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt9129474",
+      "type": "movie",
+      "name": "Mike Ward: Infamous",
+      "poster": "https://image.tmdb.org/t/p/w500/rRsBuAxyXzhX8ZnPDzNQdKAr05U.jpg",
+      "releaseInfo": "2018"
+    },
+    {
       "id": "tt27451273",
       "type": "movie",
       "name": "Milton Jones: Milton Impossible",

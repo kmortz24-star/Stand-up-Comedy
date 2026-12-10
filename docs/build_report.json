@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 166,
+    "Hidden Gems": 167,
     "Comedy Legends": 77,
     "Viral & Rising Comedians": 126,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 226,
-    "CD": 226,
+    "Comedians AB": 229,
+    "CD": 228,
     "EFGHI": 184,
-    "J": 209,
-    "KLM": 268,
-    "NOPQR": 211,
-    "STUVWXYZ": 214,
+    "J": 210,
+    "KLM": 277,
+    "NOPQR": 215,
+    "STUVWXYZ": 217,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3068,
+  "total_unique_records": 3072,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -40,11 +40,11 @@
       "performer": null,
       "release_date": "1990-12-27",
       "poster_path": "/gYr6mRZJe9yzoHx7YKBoorLRPaQ.jpg",
-      "popularity": 0.6473,
+      "popularity": 0.8792,
       "vote_average": 7.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -68,11 +68,11 @@
       "performer": null,
       "release_date": "2024-05-31",
       "poster_path": "/xrvoIuqqJtsvPbMu0vle16mxtFW.jpg",
-      "popularity": 0.1984,
+      "popularity": 0.4192,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -110,11 +110,11 @@
       "performer": null,
       "release_date": "2022-04-03",
       "poster_path": "/gh0fYFq6v2GDXdgwRWxPXLWhR6f.jpg",
-      "popularity": 0.2529,
+      "popularity": 0.4358,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -152,11 +152,11 @@
       "performer": null,
       "release_date": "1998-01-01",
       "poster_path": null,
-      "popularity": 0.0118,
+      "popularity": 0.2978,
       "vote_average": 6.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -166,11 +166,11 @@
       "performer": null,
       "release_date": "2023-11-05",
       "poster_path": "/bzMUxVtkGVvoV93JZMd7b1FaKkp.jpg",
-      "popularity": 0.2314,
+      "popularity": 0.3044,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -208,11 +208,11 @@
       "performer": null,
       "release_date": "2022-11-25",
       "poster_path": "/c2I6f9VkoTZEcgUblm0vRzAt2Jj.jpg",
-      "popularity": 0.1005,
+      "popularity": 0.1946,
       "vote_average": 10.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -222,11 +222,11 @@
       "performer": null,
       "release_date": "2024-04-25",
       "poster_path": "/uA2Hg5tVoHoszzmHQm6QqRacSIS.jpg",
-      "popularity": 0.4404,
+      "popularity": 0.4164,
       "vote_average": 10.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -236,11 +236,11 @@
       "performer": null,
       "release_date": "2015-10-24",
       "poster_path": "/sWZYXPLtsyxCH443GH2E419h1m1.jpg",
-      "popularity": 0.1338,
+      "popularity": 0.157,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -250,11 +250,11 @@
       "performer": null,
       "release_date": "2013-06-23",
       "poster_path": "/kPjEl9QYavDI8znpmRgXDYkXYP.jpg",
-      "popularity": 0.0623,
+      "popularity": 0.0879,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -264,11 +264,11 @@
       "performer": null,
       "release_date": "2011-11-20",
       "poster_path": null,
-      "popularity": 0.1124,
+      "popularity": 0.208,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -306,11 +306,11 @@
       "performer": null,
       "release_date": "2025-10-15",
       "poster_path": "/bWY0HMxkN5k9uMTgerZI13eml43.jpg",
-      "popularity": 0.2304,
+      "popularity": 0.3172,
       "vote_average": 10.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -348,11 +348,11 @@
       "performer": null,
       "release_date": "2025-09-09",
       "poster_path": "/1FWgWfkmIQsQOqv2YTHfn0XtXSW.jpg",
-      "popularity": 0.2481,
+      "popularity": 0.6644,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -362,11 +362,11 @@
       "performer": null,
       "release_date": "2010-02-10",
       "poster_path": "/vsLzerjZK1VrU8rvBr9PcjmAiwE.jpg",
-      "popularity": 0.1948,
+      "popularity": 0.3704,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -376,11 +376,11 @@
       "performer": null,
       "release_date": "2025-07-11",
       "poster_path": "/z45jM75pTI2p1pUNMmzBrzQOXGQ.jpg",
-      "popularity": 0.3016,
+      "popularity": 0.436,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -390,11 +390,11 @@
       "performer": null,
       "release_date": "2024-05-04",
       "poster_path": "/bv3ib8jQBBBdKA9oSOhjbk5T7g9.jpg",
-      "popularity": 0.0158,
+      "popularity": 0.1751,
       "vote_average": 7.0,
       "vote_count": 2,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -404,11 +404,11 @@
       "performer": null,
       "release_date": "2025-08-15",
       "poster_path": "/vbOfqUdhfZoWc2Aoo7gaRVjWnz7.jpg",
-      "popularity": 0.3814,
+      "popularity": 0.5006,
       "vote_average": 10.0,
       "vote_count": 2,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -418,11 +418,11 @@
       "performer": null,
       "release_date": "2025-08-15",
       "poster_path": "/iFTK0DAFIJvTi9AnD5lbPmWLWeG.jpg",
-      "popularity": 0.1109,
+      "popularity": 0.1779,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -446,11 +446,11 @@
       "performer": null,
       "release_date": "2025-09-12",
       "poster_path": "/aW3sYqGOXuF9YqWrZEXPbwR4Ful.jpg",
-      "popularity": 0.0645,
+      "popularity": 0.0695,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -460,11 +460,11 @@
       "performer": null,
       "release_date": "2023-04-03",
       "poster_path": "/xEC6nTlvAPoaDlUAxxOQpdB6R3u.jpg",
-      "popularity": 0.2343,
+      "popularity": 0.4672,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -488,11 +488,11 @@
       "performer": null,
       "release_date": "2025-05-08",
       "poster_path": "/eyEfED2wAmGofC42FrprNDyGtbE.jpg",
-      "popularity": 0.1696,
+      "popularity": 0.268,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -502,11 +502,11 @@
       "performer": null,
       "release_date": "2026-05-10",
       "poster_path": "/bPZ1ZGMkP1baTD75JckjdJpoRzJ.jpg",
-      "popularity": 0.4834,
+      "popularity": 0.4517,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -516,11 +516,11 @@
       "performer": null,
       "release_date": "2026-04-13",
       "poster_path": "/nDXD6J02WNOb8s9Nour0Rw7G3DT.jpg",
-      "popularity": 0.2365,
+      "popularity": 0.2704,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -530,11 +530,11 @@
       "performer": null,
       "release_date": "2026-05-07",
       "poster_path": "/lyGizECSWpnVrkHRIPTfBSuThQs.jpg",
-      "popularity": 0.2559,
+      "popularity": 0.2502,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -544,11 +544,11 @@
       "performer": null,
       "release_date": "2026-06-11",
       "poster_path": "/u3Ktyyw14gqVXjAZSahVXeexW7g.jpg",
-      "popularity": 0.4547,
+      "popularity": 0.5861,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -558,11 +558,11 @@
       "performer": null,
       "release_date": "2025-12-18",
       "poster_path": "/h7EZzJZJoI0NAKZvDyOOhaSXRkJ.jpg",
-      "popularity": 0.7531,
+      "popularity": 0.6201,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -572,11 +572,11 @@
       "performer": null,
       "release_date": "2026-04-28",
       "poster_path": "/5908Nz2mcN2WgGfsTi5tET8kUUP.jpg",
-      "popularity": 0.143,
+      "popularity": 0.3553,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -614,25 +614,25 @@
       "performer": null,
       "release_date": "2026-10-22",
       "poster_path": "/1LAqn3lgmG9csTnmKz1jFjQIpGw.jpg",
-      "popularity": 0.1861,
+      "popularity": 0.2639,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
-      "id": "tmdb:1814100",
+      "id": "tt52900445",
       "tmdb_id": 1814100,
       "title": "Craig Simons Is James Acaster",
       "performer": null,
       "release_date": "2026-11-09",
       "poster_path": "/2rfHv4lMczVOdMj3BXDd2sTmsEe.jpg",
-      "popularity": 2.7858,
-      "vote_average": 8.75,
-      "vote_count": 4,
+      "popularity": 2.2158,
+      "vote_average": 8.3,
+      "vote_count": 7,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -642,11 +642,11 @@
       "performer": null,
       "release_date": "2015-04-19",
       "poster_path": "/loEyd0OYw8MOiJS6J7moWiWkLgm.jpg",
-      "popularity": 0.2735,
+      "popularity": 0.2708,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -656,12 +656,12 @@
       "performer": null,
       "release_date": "2024-06-30",
       "poster_path": "/k0WgiUgHX1BU1EuFRvfoAnciGmF.jpg",
-      "popularity": 0.0423,
+      "popularity": 0.1816,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "tmdb:1841954",
@@ -670,12 +670,12 @@
       "performer": null,
       "release_date": "2023-11-24",
       "poster_path": "/uAOyXmbAReOzwzd3FVWdfZshlPq.jpg",
-      "popularity": 0.0323,
+      "popularity": 0.2423,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "tmdb:1841983",
@@ -684,12 +684,12 @@
       "performer": null,
       "release_date": "2024-12-22",
       "poster_path": "/5J4BCmcd8ZVfg2L3yyDKlOgoJs.jpg",
-      "popularity": 0.0995,
+      "popularity": 0.1719,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "tmdb:1842037",
@@ -698,12 +698,12 @@
       "performer": null,
       "release_date": "2025-12-21",
       "poster_path": "/mpnjnBShQwTYDRJCcZBhIicQod1.jpg",
-      "popularity": 0.086,
+      "popularity": 0.2337,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "tt1092633",
@@ -810,11 +810,11 @@
       "performer": null,
       "release_date": "1992-02-21",
       "poster_path": "/5cAUlDEAjHCx9Tr1VH8iUro4VXv.jpg",
-      "popularity": 1.4428,
+      "popularity": 1.7107,
       "vote_average": 6.0,
       "vote_count": 21,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -852,11 +852,11 @@
       "performer": null,
       "release_date": "2017-01-15",
       "poster_path": "/3MzlpJR8GlqMxeCIxvvXB7HIqYl.jpg",
-      "popularity": 0.4959,
+      "popularity": 0.9779,
       "vote_average": 5.625,
       "vote_count": 8,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -922,11 +922,11 @@
       "performer": null,
       "release_date": "2011-11-28",
       "poster_path": "/cgH2MIzwhlxLyYXuhJjbd0sD6po.jpg",
-      "popularity": 0.4134,
+      "popularity": 0.576,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -936,11 +936,11 @@
       "performer": null,
       "release_date": "2017-10-08",
       "poster_path": "/14P6MWqwCoofDhL2KqCg3IT1lnt.jpg",
-      "popularity": 0.0232,
+      "popularity": 0.1535,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -950,11 +950,11 @@
       "performer": null,
       "release_date": "2017-11-24",
       "poster_path": "/arX71PS19u1rQ7XpC32KzfJARdx.jpg",
-      "popularity": 0.1572,
+      "popularity": 0.121,
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -964,12 +964,12 @@
       "performer": null,
       "release_date": "2009-11-13",
       "poster_path": "/87YjNbf7BtJntH1YRVJM64ZiHuM.jpg",
-      "popularity": 0.241,
+      "popularity": 0.4637,
       "original_language": "en",
-      "vote_average": 0.0,
-      "vote_count": 0,
+      "vote_average": 7.0,
+      "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "tt2580170",
@@ -992,11 +992,11 @@
       "performer": null,
       "release_date": "2000-11-06",
       "poster_path": "/43PBwTAF7RfWaHP8x2xAXHgx2xc.jpg",
-      "popularity": 0.108,
+      "popularity": 0.1171,
       "vote_average": 7.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -1006,11 +1006,11 @@
       "performer": null,
       "release_date": "2009-03-06",
       "poster_path": null,
-      "popularity": 0.0692,
+      "popularity": 0.2361,
       "vote_average": 10.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -1020,11 +1020,11 @@
       "performer": null,
       "release_date": "2022-01-25",
       "poster_path": "/x9WiPRMb8VzpLh73yzt8pTvlcx.jpg",
-      "popularity": 0.3945,
+      "popularity": 0.8175,
       "vote_average": 9.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-10",
       "original_language": "en"
     },
     {
@@ -1046,9 +1046,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1675,
+    "original_alphabetical_movies": 1677,
     "remaining_alphabetical_movies": 1342,
-    "unrated_movies_hidden": 333,
+    "unrated_movies_hidden": 335,
     "unrated_established_movies_kept": 147
   },
   "quality_cleanup": {
@@ -1072,8 +1072,8 @@
       "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
       "Roast Battle": 21,
-      "HBO Comedy Half Hour": 32,
       "The Standups": 18,
+      "HBO Comedy Half Hour": 32,
       "Saturday Night Live": 1029,
       "Chappelle's Show": 28,
       "In Living Color": 128,
@@ -1088,20 +1088,20 @@
       "Tim and Eric Awesome Show, Great Job!": 50,
       "Comedy Underground with Dave Attell": 8,
       "This Is Not Happening": 26,
-      "Gabriel Iglesias Presents Stand-Up Revolution": 19,
       "ComicView": 12,
-      "Tiffany Haddish Presents: They Ready": 13,
+      "Gabriel Iglesias Presents Stand-Up Revolution": 19,
       "The Comedy Lineup": 16,
+      "Tiffany Haddish Presents: They Ready": 13,
       "Gotham Comedy Live": 135,
       "Premium Blend": 97,
       "John Oliver's New York Stand-Up Show": 26,
       "The Half Hour": 74,
       "Comedy Now!": 6,
       "Comedy Central Stand-Up Presents": 34,
-      "Just for Laughs: All Access": 28,
       "The Degenerates": 12,
-      "The New Negroes": 1,
+      "Just for Laughs: All Access": 28,
       "Live at Gotham": 30,
+      "The New Negroes": 1,
       "Live from the BBC": 18
     },
     "playback_verified": false,
@@ -1112,8 +1112,8 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 121,
-      "hidden_gems_added": 136,
-      "alphabetical_full_specials_added": 196
+      "hidden_gems_added": 137,
+      "alphabetical_full_specials_added": 218
     }
   },
   "rankings": {
@@ -1182,7 +1182,7 @@
         "Joe Rogan",
         "Mitch Fatel",
         "Bobcat Goldthwait",
-        "Patrice O'Neal",
+        "Patrice O'neal",
         "Tracy Morgan",
         "Robin Williams",
         "Craig Ferguson",
@@ -1220,7 +1220,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 801,
+    "known_non_english_source_records": 802,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

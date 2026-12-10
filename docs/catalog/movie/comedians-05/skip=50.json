@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt9818218",
+      "type": "movie",
+      "name": "Kevin Hart: Live Comedy from the Laff House",
+      "poster": "https://image.tmdb.org/t/p/w500/x8k1u0VsWo4zPdnFc5CaOJsCIf0.jpg",
+      "releaseInfo": "2014"
+    },
+    {
       "id": "tt4669186",
       "type": "movie",
       "name": "Kevin Hart: What Now?",
@@ -241,6 +248,69 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_OIBg8L2yxJA",
+      "type": "movie",
+      "name": "Kyle Kinane | Trampoline In A Ditch (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/OIBg8L2yxJA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/OIBg8L2yxJA/hqdefault.jpg",
+      "description": "Kyle Kinane · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "standupyt_2ajI2xmDGhI",
+      "type": "movie",
+      "name": "Kyle Kinane: Whiskey Icarus - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/2ajI2xmDGhI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/2ajI2xmDGhI/hqdefault.jpg",
+      "description": "Kyle Kinane · 63 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "standupyt_-8m3MFGE7hI",
+      "type": "movie",
+      "name": "Kyle Kinane: “I Liked His Old Stuff Better” - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/-8m3MFGE7hI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/-8m3MFGE7hI/hqdefault.jpg",
+      "description": "Kyle Kinane · 65 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "standupyt_UILL3Qcxos8",
+      "type": "movie",
+      "name": "Kyle Kinane: Loose in Chicago - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/UILL3Qcxos8/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/UILL3Qcxos8/hqdefault.jpg",
+      "description": "Kyle Kinane · 77 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "standupyt_iWR4AMqfTNA",
+      "type": "movie",
+      "name": "Kyle Kinane | Shocks & Struts (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/iWR4AMqfTNA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/iWR4AMqfTNA/hqdefault.jpg",
+      "description": "Kyle Kinane · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_6o6ZFZ2yuqU",
+      "type": "movie",
+      "name": "Kyle Kinane | Shocks and Struts [Unabridged] (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/6o6ZFZ2yuqU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/6o6ZFZ2yuqU/hqdefault.jpg",
+      "description": "Kyle Kinane · 76 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_czchKlwI85w",
+      "type": "movie",
+      "name": "Kyle Kinane | Dirt Nap (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/czchKlwI85w/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/czchKlwI85w/hqdefault.jpg",
+      "description": "Kyle Kinane · 72 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_Lz20sdbrn-E",
       "type": "movie",
       "name": "Kyle Kinane | Dirt Nap (Full Comedy Special) [YouTube]",
@@ -297,62 +367,6 @@
       "name": "Larry the Cable Guy: It's a Gift",
       "poster": "https://image.tmdb.org/t/p/w500/AiXQPYHufzbiWptGR4VhejLHMk.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt2084872",
-      "type": "movie",
-      "name": "Lavell Crawford: Can a Brother Get Some Love?",
-      "poster": "https://image.tmdb.org/t/p/w500/chZizAIOZYuME9E4rnrzBRHOFXI.jpg",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tt14301914",
-      "type": "movie",
-      "name": "Lavell Crawford: The Comedy Vaccine",
-      "poster": "https://image.tmdb.org/t/p/w500/7fC4yn11CjgRFaTLcGcS27AK2bC.jpg",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tt38061951",
-      "type": "movie",
-      "name": "Leanne Morgan: Unspeakable Things",
-      "poster": "https://image.tmdb.org/t/p/w500/bWlwHhTKyp8hB5OhReV9rCmUSFg.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt0186298",
-      "type": "movie",
-      "name": "Lee Evans: Live in Scotland",
-      "poster": "https://image.tmdb.org/t/p/w500/3W8HqVswcqNuCdK2KVtl0m5DGGC.jpg",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "tt0759926",
-      "type": "movie",
-      "name": "Lee Evans: XL Tour Live 2005",
-      "poster": "https://image.tmdb.org/t/p/w500/58BaCecVt6l8pqYkuem2vV84mi3.jpg",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tt1388779",
-      "type": "movie",
-      "name": "Lee Evans: Big",
-      "poster": "https://image.tmdb.org/t/p/w500/yrbQf98j3kPTnCHBMr5XkeM3vQG.jpg",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tt4220474",
-      "type": "movie",
-      "name": "Lee Evans: Monsters",
-      "poster": "https://image.tmdb.org/t/p/w500/qIy35O2UoRTrDINV3xw9ImamnJ7.jpg",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tt1334016",
-      "type": "movie",
-      "name": "Lee Mack: Live",
-      "poster": "https://image.tmdb.org/t/p/w500/qX9I9YmfwDqf6gXKgZ7c8TDAF4E.jpg",
-      "releaseInfo": "2007"
     }
   ]
 }

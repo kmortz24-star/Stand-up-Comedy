@@ -48,19 +48,19 @@
       "background": "https://image.tmdb.org/t/p/w780/335mm6FMA2O8rBMmEwrE5q1e0CK.jpg"
     },
     {
-      "id": "tmdb:57324",
-      "type": "series",
-      "name": "HBO Comedy Half Hour",
-      "releaseInfo": "1994",
-      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
-    },
-    {
       "id": "tmdb:72671",
       "type": "series",
       "name": "The Standups",
       "releaseInfo": "2017",
       "poster": "https://image.tmdb.org/t/p/w500/abXFOhCuAJVzpmTwYbC3IKaWTX1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/55MvUksSH1kfAxex26i9KeWXQLV.jpg"
+    },
+    {
+      "id": "tmdb:57324",
+      "type": "series",
+      "name": "HBO Comedy Half Hour",
+      "releaseInfo": "1994",
+      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
     },
     {
       "id": "tmdb:1667",
@@ -174,14 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/q8A42aOldJ2TLRLKcKKAgGIWQoF.jpg"
     },
     {
-      "id": "tmdb:59746",
-      "type": "series",
-      "name": "Gabriel Iglesias Presents Stand-Up Revolution",
-      "releaseInfo": "2011",
-      "poster": "https://image.tmdb.org/t/p/w500/vXLkA9fOd7rRx1hsqX5xdrQHeNq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aF3FJASLyFc9bzipjtountIufm2.jpg"
-    },
-    {
       "id": "tmdb:42",
       "type": "series",
       "name": "ComicView",
@@ -190,12 +182,12 @@
       "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
     },
     {
-      "id": "tmdb:92379",
+      "id": "tmdb:59746",
       "type": "series",
-      "name": "Tiffany Haddish Presents: They Ready",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
+      "name": "Gabriel Iglesias Presents Stand-Up Revolution",
+      "releaseInfo": "2011",
+      "poster": "https://image.tmdb.org/t/p/w500/vXLkA9fOd7rRx1hsqX5xdrQHeNq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aF3FJASLyFc9bzipjtountIufm2.jpg"
     },
     {
       "id": "tmdb:80366",
@@ -204,6 +196,14 @@
       "releaseInfo": "2018",
       "poster": "https://image.tmdb.org/t/p/w500/uEzTdhK3sy2QYUGMvC4gyWqgX7Y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xaKq6YbCNWC32alQJvvX6gxuGN6.jpg"
+    },
+    {
+      "id": "tmdb:92379",
+      "type": "series",
+      "name": "Tiffany Haddish Presents: They Ready",
+      "releaseInfo": "2019",
+      "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
     },
     {
       "id": "tmdb:233598",
@@ -251,13 +251,6 @@
       "background": "https://image.tmdb.org/t/p/w780/nezBxy2R43H5fxM1UAiBhkS6sjN.jpg"
     },
     {
-      "id": "tmdb:78226",
-      "type": "series",
-      "name": "Just for Laughs: All Access",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
-    },
-    {
       "id": "tmdb:83591",
       "type": "series",
       "name": "The Degenerates",
@@ -266,11 +259,11 @@
       "background": "https://image.tmdb.org/t/p/w780/akxBNc1210ju44qt0PKk3xKqYjS.jpg"
     },
     {
-      "id": "tmdb:88511",
+      "id": "tmdb:78226",
       "type": "series",
-      "name": "The New Negroes",
-      "releaseInfo": "2019",
-      "poster": "https://image.tmdb.org/t/p/w500/8HEpxEXjSCOdJPGBI2OmvlbQWCj.jpg"
+      "name": "Just for Laughs: All Access",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
     },
     {
       "id": "tmdb:16903",
@@ -278,6 +271,13 @@
       "name": "Live at Gotham",
       "releaseInfo": "2006",
       "poster": "https://image.tmdb.org/t/p/w500/j0sJCd8Qo6g6rX8Hvy7EzVNbpZf.jpg"
+    },
+    {
+      "id": "tmdb:88511",
+      "type": "series",
+      "name": "The New Negroes",
+      "releaseInfo": "2019",
+      "poster": "https://image.tmdb.org/t/p/w500/8HEpxEXjSCOdJPGBI2OmvlbQWCj.jpg"
     },
     {
       "id": "tmdb:133818",
