@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3072,
-    "tv_review_leads": 3297,
-    "youtube_review_candidates": 1044
+    "catalog_movie_records": 3074,
+    "tv_review_leads": 3298,
+    "youtube_review_candidates": 1086
   },
   "comedians": [
     {
@@ -66,7 +66,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 6,
       "independent_unmatched_works": [
         {
           "title": "Historical Roasts",
@@ -800,7 +800,7 @@
       "priority": "established",
       "movie_special_records": 1,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1630,7 +1630,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 16,
+      "youtube_review_candidates": 19,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

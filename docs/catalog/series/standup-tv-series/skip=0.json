@@ -174,20 +174,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/q8A42aOldJ2TLRLKcKKAgGIWQoF.jpg"
     },
     {
-      "id": "tmdb:42",
-      "type": "series",
-      "name": "ComicView",
-      "releaseInfo": "1992",
-      "poster": "https://image.tmdb.org/t/p/w500/iQQ5hsyJzfQGn7nyllQaegpMxnO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
-    },
-    {
       "id": "tmdb:59746",
       "type": "series",
       "name": "Gabriel Iglesias Presents Stand-Up Revolution",
       "releaseInfo": "2011",
       "poster": "https://image.tmdb.org/t/p/w500/vXLkA9fOd7rRx1hsqX5xdrQHeNq.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aF3FJASLyFc9bzipjtountIufm2.jpg"
+    },
+    {
+      "id": "tmdb:42",
+      "type": "series",
+      "name": "ComicView",
+      "releaseInfo": "1992",
+      "poster": "https://image.tmdb.org/t/p/w500/iQQ5hsyJzfQGn7nyllQaegpMxnO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
     },
     {
       "id": "tmdb:80366",

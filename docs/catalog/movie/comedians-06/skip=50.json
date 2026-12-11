@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt32981860",
+      "type": "movie",
+      "name": "Patrice O'Neal: Live!",
+      "poster": "https://image.tmdb.org/t/p/w500/7cpUhkqm7ir1LnbKdOxbllSwqye.jpg",
+      "releaseInfo": "2002"
+    },
+    {
       "id": "tmdb:1089015",
       "type": "movie",
       "name": "Patrice O'neal: Live at the Comedy Store in Hollywood",
@@ -348,12 +355,6 @@
       "name": "Phoebe Robinson: Sorry, Harriet Tubman",
       "poster": "https://image.tmdb.org/t/p/w500/4gjNeKFg5RiJ6E26LLgw9CGpks.jpg",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:1572049",
-      "type": "movie",
-      "name": "Phoebe Robinson: I Don't Wanna Work Anymore",
-      "releaseInfo": "2025"
     }
   ]
 }

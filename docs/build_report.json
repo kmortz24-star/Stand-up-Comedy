@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 167,
+    "Hidden Gems": 173,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 126,
+    "Viral & Rising Comedians": 134,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 229,
+    "Comedians AB": 233,
     "CD": 228,
     "EFGHI": 184,
     "J": 210,
-    "KLM": 277,
-    "NOPQR": 215,
+    "KLM": 278,
+    "NOPQR": 216,
     "STUVWXYZ": 217,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3072,
+  "total_unique_records": 3074,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1064,11 +1064,11 @@
   },
   "tv_series": {
     "series_count": 37,
-    "episode_count": 3250,
+    "episode_count": 3251,
     "episodes_by_show": {
       "Comedy Central Presents": 286,
       "One Night Stand": 65,
-      "Live at the Apollo": 134,
+      "Live at the Apollo": 135,
       "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
       "Roast Battle": 21,
@@ -1088,8 +1088,8 @@
       "Tim and Eric Awesome Show, Great Job!": 50,
       "Comedy Underground with Dave Attell": 8,
       "This Is Not Happening": 26,
-      "ComicView": 12,
       "Gabriel Iglesias Presents Stand-Up Revolution": 19,
+      "ComicView": 12,
       "The Comedy Lineup": 16,
       "Tiffany Haddish Presents: They Ready": 13,
       "Gotham Comedy Live": 135,
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 121,
-      "hidden_gems_added": 137,
-      "alphabetical_full_specials_added": 218
+      "viral_and_rising_added": 129,
+      "hidden_gems_added": 143,
+      "alphabetical_full_specials_added": 224
     }
   },
   "rankings": {
@@ -1182,7 +1182,7 @@
         "Joe Rogan",
         "Mitch Fatel",
         "Bobcat Goldthwait",
-        "Patrice O'neal",
+        "Patrice O'Neal",
         "Tracy Morgan",
         "Robin Williams",
         "Craig Ferguson",
@@ -1220,7 +1220,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 802,
+    "known_non_english_source_records": 804,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

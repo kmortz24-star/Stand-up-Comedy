@@ -11528,7 +11528,9 @@
     "muman reyes": "2026-12-10",
     "dan krassner": "2026-12-10",
     "inder sahani": "2026-12-10",
-    "brandon t jackson": "2026-12-10"
+    "brandon t jackson": "2026-12-10",
+    "punkie johnson": "2026-12-11",
+    "michael glatzmaier": "2026-12-11"
   },
   "checked_works": {
     "Q101552469": "2026-11-23",
@@ -11801,13 +11803,13 @@
     "Q111941952": "2026-12-10",
     "Q142387467": "2026-12-10"
   },
-  "last_run": "2026-12-10",
+  "last_run": "2026-12-11",
   "last_discovery": {
     "wikidata_people": 1530,
     "wikidata_works": 432,
-    "performers_searched": 6,
-    "total_tmdb_candidates": 1671,
-    "exact_title_searches": 1,
+    "performers_searched": 2,
+    "total_tmdb_candidates": 1673,
+    "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
   },
@@ -11852,15 +11854,17 @@
     "michelle wolf": "2026-12-08",
     "jessica kirson": "2026-12-08",
     "kyle kinane": "2026-12-10",
-    "anthony jeselnik": "2026-12-10"
+    "anthony jeselnik": "2026-12-10",
+    "jeff ross": "2026-12-11",
+    "anjelah johnson": "2026-12-11"
   },
-  "youtube_last_run": "2026-12-10",
+  "youtube_last_run": "2026-12-11",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 869,
-    "new_candidates": 78,
+    "videos_checked": 901,
+    "new_candidates": 42,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12089,9 +12093,9 @@
     "Q142280263": "2026-12-02",
     "Q111941952": "2026-12-10"
   },
-  "last_discovery_title_searches": 1,
+  "last_discovery_title_searches": 0,
   "credited_works_count": 55,
-  "youtube_daily_date": "2026-12-10",
+  "youtube_daily_date": "2026-12-11",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12121,7 +12125,9 @@
     "gary owen": "2026-12-07",
     "michelle wolf": "2026-12-08",
     "jessica kirson": "2026-12-08",
-    "kyle kinane": "2026-12-10"
+    "kyle kinane": "2026-12-10",
+    "anthony jeselnik": "2026-12-11",
+    "jeff ross": "2026-12-11"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12154,14 +12160,16 @@
     "Q16968857": "2026-12-08",
     "Q6456219": "2026-12-08",
     "Q7720822": "2026-12-10",
-    "Q7303415": "2026-12-10"
+    "Q7303415": "2026-12-10",
+    "Q7502998": "2026-12-11",
+    "Q7757037": "2026-12-11"
   },
   "youtube_general_searched": "2026-12-10",
   "youtube_general_rotation": 2,
   "youtube_channel_cursors": {
     "UC7MgijK9WL_EqCo1juUERwg": {
-      "page": "EAAaH1BUOkNMd0ZJaEEwTlVRNE1ERkJORVZHTXpVMU1qVkc",
-      "checked": "2026-12-08"
+      "page": "EAAaH1BUOkNPNEZJaEEwUlVSRlFUSkVSVVV6T1VNeE1qWTM",
+      "checked": "2026-12-11"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
       "page": "EAAaH1BUOkNMd0ZJaEE0TkRSRk5UWXlNRU14UkRsR016UTU",
@@ -12176,28 +12184,28 @@
       "checked": "2026-12-10"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
-      "page": "EAAaH1BUOkNNSURJaEF6TkRNNU1EWXlOak00TTBVeU9UZEQ",
-      "checked": "2026-12-08"
+      "page": "EAAaH1BUOkNQUURJaEF5TmtNd1F6ZENPRFJFT0VWR09FSTI",
+      "checked": "2026-12-11"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
       "page": "EAAaH1BUOkNNSURJaEEwTUVORlFqa3dOemhGTkRZME5UYzU",
       "checked": "2026-12-10"
     },
     "UCWHZt1zsnWz3ksHg-YND7PQ": {
-      "page": "EAAaH1BUOkNKQURJaEJHTmpNNE1rWkdNMEV5UVRneFJFUkY",
-      "checked": "2026-12-08"
+      "page": "EAAaH1BUOkNNSURJaEE1Umpjd1F6WkNORUZCTVRVd05VWTE",
+      "checked": "2026-12-11"
     },
     "UCyQ3OZzpD5Vh6YBUfejR4eA": {
       "page": "",
       "checked": "2026-12-10"
     },
     "UCXe71uKL96wbG-OZbDrQU2Q": {
-      "page": "EAAaH1BUOkNLd0NJaEJEUXpZNVJUUTNPREZET0RJME5rWXg",
-      "checked": "2026-12-08"
+      "page": "EAAaH1BUOkNONENJaEEyUVRZeFJUSTFSalV5UkRsRU5rSXg",
+      "checked": "2026-12-11"
     },
     "UCcpMdFH7yRMkcfzJrJg1v3w": {
-      "page": "",
-      "checked": "2026-12-08"
+      "page": "EAAaHlBUOkNHUWlFRE5DTVVJeE4wUTJOVFEwTVVGRE5qSQ",
+      "checked": "2026-12-11"
     },
     "UCxyCzPY2pjAjrxoSYclpuLg": {
       "page": "EAAaH1BUOkNKWUJJaEF4TWpFd00wWkJRekEyTUVaQ01VVkY",
@@ -12206,9 +12214,13 @@
     "UCEBzHKX-rcyfAzAwftOWMMA": {
       "page": "EAAaH1BUOkNKWUJJaEJFUVRReU1qbEZNVUkwUkVRMFJFWTE",
       "checked": "2026-12-10"
+    },
+    "UCBZo4bO6K7JKnIv6HBWhkzg": {
+      "page": "EAAaHlBUOkNHUWlFRGswT0VRM1FUSTFNMFF6UVVSR1JETQ",
+      "checked": "2026-12-11"
     }
   },
-  "youtube_channel_scan_date": "2026-12-10",
+  "youtube_channel_scan_date": "2026-12-11",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",

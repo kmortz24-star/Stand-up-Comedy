@@ -141,6 +141,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "standupyt_kd-K-9faVfM",
+      "type": "movie",
+      "name": "Nick Kroll: Thank You Very Cool - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/kd-K-9faVfM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/kd-K-9faVfM/hqdefault.jpg",
+      "description": "Nick Kroll · 42 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tt30291042",
       "type": "movie",
       "name": "Nick Mullen: The Year of the Dragon",
@@ -351,13 +360,6 @@
       "name": "Owen Benjamin: Must Be Nice",
       "poster": "https://image.tmdb.org/t/p/w500/xKEJ2ldJNTacwNMU0hdIG6JIv9X.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tt32981860",
-      "type": "movie",
-      "name": "Patrice O'Neal: Live!",
-      "poster": "https://image.tmdb.org/t/p/w500/7cpUhkqm7ir1LnbKdOxbllSwqye.jpg",
-      "releaseInfo": "2002"
     }
   ]
 }
