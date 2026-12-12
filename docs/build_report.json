@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 173,
+    "Hidden Gems": 180,
     "Comedy Legends": 77,
     "Viral & Rising Comedians": 134,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 233,
-    "CD": 228,
-    "EFGHI": 184,
-    "J": 210,
-    "KLM": 278,
-    "NOPQR": 216,
-    "STUVWXYZ": 217,
+    "Comedians AB": 237,
+    "CD": 231,
+    "EFGHI": 187,
+    "J": 213,
+    "KLM": 280,
+    "NOPQR": 217,
+    "STUVWXYZ": 218,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3074,
+  "total_unique_records": 3075,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1088,8 +1088,8 @@
       "Tim and Eric Awesome Show, Great Job!": 50,
       "Comedy Underground with Dave Attell": 8,
       "This Is Not Happening": 26,
-      "Gabriel Iglesias Presents Stand-Up Revolution": 19,
       "ComicView": 12,
+      "Gabriel Iglesias Presents Stand-Up Revolution": 19,
       "The Comedy Lineup": 16,
       "Tiffany Haddish Presents: They Ready": 13,
       "Gotham Comedy Live": 135,
@@ -1100,8 +1100,8 @@
       "Comedy Central Stand-Up Presents": 34,
       "The Degenerates": 12,
       "Just for Laughs: All Access": 28,
-      "Live at Gotham": 30,
       "The New Negroes": 1,
+      "Live at Gotham": 30,
       "Live from the BBC": 18
     },
     "playback_verified": false,
@@ -1112,8 +1112,8 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 129,
-      "hidden_gems_added": 143,
-      "alphabetical_full_specials_added": 224
+      "hidden_gems_added": 150,
+      "alphabetical_full_specials_added": 241
     }
   },
   "rankings": {
@@ -1220,7 +1220,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 804,
+    "known_non_english_source_records": 805,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "standupyt_nTbsq1XRVGU",
+      "type": "movie",
+      "name": "Masks Are Nothing Compared to This | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/nTbsq1XRVGU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/nTbsq1XRVGU/hqdefault.jpg",
+      "description": "David Cross · 69 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_NG7hOhoAMI0",
+      "type": "movie",
+      "name": "Trump Gets Schooled on Live TV | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/NG7hOhoAMI0/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/NG7hOhoAMI0/hqdefault.jpg",
+      "description": "David Cross · 66 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_z61sH6otsWQ",
       "type": "movie",
       "name": "Couples Who Colon Cleanse Together | David Cross | Stand-up Comedy [YouTube]",
@@ -244,6 +262,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "standupyt_JdlYHOmSpaM",
+      "type": "movie",
+      "name": "Des Bishop | Of All People (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/JdlYHOmSpaM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/JdlYHOmSpaM/hqdefault.jpg",
+      "description": "Des Bishop · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_MARRK5MWxbo",
       "type": "movie",
       "name": "Des Bishop | Of All People (Full Comedy Special) [YouTube]",
@@ -358,25 +385,6 @@
       "name": "Donald Glover: Weirdo",
       "poster": "https://image.tmdb.org/t/p/w500/yWNAh2aJ4pgXXrC926gtOoeWam.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:1007161",
-      "type": "movie",
-      "name": "Doug Stanhope: From Across The Street"
-    },
-    {
-      "id": "tt0354522",
-      "type": "movie",
-      "name": "Doug Stanhope: Word of Mouth",
-      "poster": "https://image.tmdb.org/t/p/w500/dSa2s4UJG9hOPzYeIHskyE1yq4a.jpg",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "tt0814086",
-      "type": "movie",
-      "name": "Doug Stanhope: Deadbeat Hero",
-      "poster": "https://image.tmdb.org/t/p/w500/z4fWyhl3A6AtNygPMoAdifGXkHv.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

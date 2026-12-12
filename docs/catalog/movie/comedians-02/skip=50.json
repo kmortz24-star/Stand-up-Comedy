@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0200529",
+      "type": "movie",
+      "name": "Chris Rock: Bring the Pain",
+      "poster": "https://image.tmdb.org/t/p/w500/iKBOkpJY53iCc5Ur3DjxVnlbd26.jpg",
+      "releaseInfo": "1996"
+    },
+    {
       "id": "tt0206636",
       "type": "movie",
       "name": "Chris Rock: Bigger & Blacker",
@@ -236,6 +243,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_kmi2u4Jhjpo",
+      "type": "movie",
+      "name": "Damien Power | Not So Funny Now Is It? (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/kmi2u4Jhjpo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/kmi2u4Jhjpo/hqdefault.jpg",
+      "description": "Damien Power · 40 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt0331981",
       "type": "movie",
       "name": "Damon Wayans: The Last Stand",
@@ -352,24 +368,6 @@
       "id": "tmdb:1849321",
       "type": "movie",
       "name": "Dane Cook: Gritty in Pink",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_JoqvzOZcQZk",
-      "type": "movie",
-      "name": "DANE COOK - ABOVE IT ALL (FULL SPECIAL) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/JoqvzOZcQZk/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/JoqvzOZcQZk/hqdefault.jpg",
-      "description": "Dane Cook · 57 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_iQLmVm7f5aI",
-      "type": "movie",
-      "name": "DANE COOK - TROUBLEMAKER (FULL SPECIAL) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/iQLmVm7f5aI/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/iQLmVm7f5aI/hqdefault.jpg",
-      "description": "Dane Cook · 78 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     }
   ]

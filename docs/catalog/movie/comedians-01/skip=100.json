@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1534394",
+      "type": "movie",
+      "name": "Artie Lange: Jack and Coke",
+      "poster": "https://image.tmdb.org/t/p/w500/sxn2PKBp98ku1kvZ6fZpoH6iILI.jpg",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tt4139598",
       "type": "movie",
       "name": "Artie Lange: The Stench of Failure",
@@ -242,6 +249,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_b21DdX6d7TY",
+      "type": "movie",
+      "name": "Big Jay Oakerson | Dog Belly (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/b21DdX6d7TY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/b21DdX6d7TY/hqdefault.jpg",
+      "description": "Big Jay Oakerson · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt0395474",
       "type": "movie",
       "name": "Bill Bailey: Part Troll",
@@ -346,20 +362,6 @@
       "type": "movie",
       "name": "Cutting Edge Comedians of the '60s & '70s",
       "releaseInfo": "2007"
-    },
-    {
-      "id": "tt3053202",
-      "type": "movie",
-      "name": "Bill Cosby: Far From Finished",
-      "poster": "https://image.tmdb.org/t/p/w500/49Z6MXy7zfzLfxE8oqzQeoDBPwu.jpg",
-      "releaseInfo": "2013"
-    },
-    {
-      "id": "tt8245444",
-      "type": "movie",
-      "name": "Bill Engvall's New All Stars of Country Comedy: Volume 1",
-      "poster": "https://image.tmdb.org/t/p/w500/cd2OR7LBinI5qdQoVfTYH55B3tC.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

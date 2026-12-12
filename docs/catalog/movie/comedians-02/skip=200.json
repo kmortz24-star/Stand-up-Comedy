@@ -1,6 +1,25 @@
 {
   "metas": [
     {
+      "id": "tmdb:1007161",
+      "type": "movie",
+      "name": "Doug Stanhope: From Across The Street"
+    },
+    {
+      "id": "tt0354522",
+      "type": "movie",
+      "name": "Doug Stanhope: Word of Mouth",
+      "poster": "https://image.tmdb.org/t/p/w500/dSa2s4UJG9hOPzYeIHskyE1yq4a.jpg",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0814086",
+      "type": "movie",
+      "name": "Doug Stanhope: Deadbeat Hero",
+      "poster": "https://image.tmdb.org/t/p/w500/z4fWyhl3A6AtNygPMoAdifGXkHv.jpg",
+      "releaseInfo": "2004"
+    },
+    {
       "id": "tt1047610",
       "type": "movie",
       "name": "Doug Stanhope: No Refunds",

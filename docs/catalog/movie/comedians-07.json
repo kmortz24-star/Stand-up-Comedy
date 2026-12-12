@@ -64,6 +64,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_OUN_f7xKnpM",
+      "type": "movie",
+      "name": "Sam Morril: Positive Influence - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/OUN_f7xKnpM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/OUN_f7xKnpM/hqdefault.jpg",
+      "description": "Sam Morril · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "standupyt_ijFQCbulaWs",
       "type": "movie",
       "name": "Sam Morril - \"You've Changed\" Full Special (2024) [YouTube]",
@@ -358,13 +367,6 @@
       "name": "Shayne Smith: The Animal",
       "poster": "https://image.tmdb.org/t/p/w500/swyIBicLGMKfQREDGpDMcxQE3Az.jpg",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tt33722086",
-      "type": "movie",
-      "name": "Shayne Smith: Banned From Karate",
-      "poster": "https://image.tmdb.org/t/p/w500/ve6JLR8lCpQGpt0Aq6XKDe5mTP9.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

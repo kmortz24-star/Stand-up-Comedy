@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
-    "catalog_movie_records": 3074,
+    "catalog_movie_records": 3075,
     "tv_review_leads": 3298,
-    "youtube_review_candidates": 1086
+    "youtube_review_candidates": 1145
   },
   "comedians": [
     {
@@ -158,7 +158,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 7,
+      "youtube_review_candidates": 10,
       "independent_unmatched_works": [
         {
           "title": "Flying Saucer Tour Vol. 1",
@@ -266,7 +266,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 3,
+      "youtube_review_candidates": 2,
       "independent_unmatched_works": [
         {
           "title": "Lock 'n Load",
@@ -501,7 +501,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 6,
+      "youtube_review_candidates": 9,
       "independent_unmatched_works": [
         {
           "title": "Outsourced",
@@ -757,7 +757,7 @@
       "priority": "established",
       "movie_special_records": 20,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 1,
       "independent_unmatched_works": [
         {
           "title": "Billy Connolly Live 1994",
@@ -800,7 +800,7 @@
       "priority": "established",
       "movie_special_records": 1,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 16,
+      "youtube_review_candidates": 17,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1190,7 +1190,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

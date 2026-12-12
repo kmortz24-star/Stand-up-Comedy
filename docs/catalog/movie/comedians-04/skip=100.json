@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt27054481",
+      "type": "movie",
+      "name": "Jim Gaffigan: Dark Pale",
+      "poster": "https://image.tmdb.org/t/p/w500/kh2vIdw1Lwvx6zxmNgU3JA2VpNa.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt34530166",
+      "type": "movie",
+      "name": "Jim Gaffigan: The Skinny",
+      "poster": "https://image.tmdb.org/t/p/w500/iHNuwWwhLq1CKwecEI4LL0pkQDY.jpg",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt37092405",
       "type": "movie",
       "name": "Jim Gaffigan: Live from Old Forester — The Bourbon Set",
@@ -344,22 +358,6 @@
       "name": "Joan Rivers: Don't Start with Me",
       "poster": "https://image.tmdb.org/t/p/w500/rRoaJow1NCKsxGycS78YccNybrf.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tt7331748",
-      "type": "movie",
-      "name": "Joe DeRosa: You Let Me Down",
-      "poster": "https://image.tmdb.org/t/p/w500/l3SwuB2KhXjQTcJ1pAy9c2yaPUp.jpg",
-      "releaseInfo": "2017"
-    },
-    {
-      "id": "standupyt_qXQR_eqfFUg",
-      "type": "movie",
-      "name": "I Never Promised You A Rose Garden | 2025 Comedy Special of the Year | Joe DeRosa Stand Up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/qXQR_eqfFUg/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/qXQR_eqfFUg/hqdefault.jpg",
-      "description": "Joe DeRosa · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
     }
   ]
 }

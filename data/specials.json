@@ -22373,12 +22373,12 @@
     "performer": null,
     "release_date": "2026-11-15",
     "poster_path": "/yZpVf4YBx9wCwuJibaIcFdXiEjf.jpg",
-    "popularity": 0.0582,
+    "popularity": 0.0643,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "tmdb:1860737",
@@ -22387,12 +22387,12 @@
     "performer": null,
     "release_date": "2025-10-30",
     "poster_path": null,
-    "popularity": 0.0194,
+    "popularity": 0.039,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "tmdb:1860745",
@@ -22401,12 +22401,12 @@
     "performer": null,
     "release_date": "2026-11-21",
     "poster_path": "/lBHpeEdKvG6p0OBT2hlFZWlPWsu.jpg",
-    "popularity": 0.0582,
+    "popularity": 0.1075,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "tmdb:1860748",
@@ -22415,12 +22415,12 @@
     "performer": null,
     "release_date": "2026-11-20",
     "poster_path": "/xFOtnQyPvffKwZJTuTY27szgNBn.jpg",
-    "popularity": 0.0582,
+    "popularity": 0.1787,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "tmdb:1870436",
@@ -22477,6 +22477,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tmdb:1875868",
+    "tmdb_id": 1875868,
+    "title": "Ваня Колесников: Попугай",
+    "performer": "Ваня Колесников",
+    "release_date": "2026-12-01",
+    "poster_path": "/v8pNpOaDzm9NR5CELfLdBJY2dvB.jpg",
+    "popularity": 0.0,
+    "original_language": "ru",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-12"
   },
   {
     "id": "tt2317255",
