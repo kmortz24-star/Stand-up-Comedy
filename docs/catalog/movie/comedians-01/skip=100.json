@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0432719",
+      "type": "movie",
+      "name": "Artie Lange: It's the Whiskey Talkin'",
+      "poster": "https://image.tmdb.org/t/p/w500/6CM9ltYaEr2Th4EDUcClqm84jzA.jpg",
+      "releaseInfo": "2004"
+    },
+    {
       "id": "tt1534394",
       "type": "movie",
       "name": "Artie Lange: Jack and Coke",
@@ -356,12 +363,6 @@
       "name": "Bill Cosby: Himself",
       "poster": "https://image.tmdb.org/t/p/w500/t685Vbw4q2PxgnrlBFpgZO607D0.jpg",
       "releaseInfo": "1983"
-    },
-    {
-      "id": "tt1002564",
-      "type": "movie",
-      "name": "Cutting Edge Comedians of the '60s & '70s",
-      "releaseInfo": "2007"
     }
   ]
 }

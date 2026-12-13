@@ -1,6 +1,29 @@
 {
   "metas": [
     {
+      "id": "tmdb:1734155",
+      "type": "movie",
+      "name": "Jeff Dunham: 250th Red, White, and Blue Birthday Special",
+      "poster": "https://image.tmdb.org/t/p/w500/g9J7up2TMdiXFMfNvfP3bMywqRh.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt34611113",
+      "type": "movie",
+      "name": "Jeff Dye: Last Cowboy in LA",
+      "poster": "https://image.tmdb.org/t/p/w500/cBMRIY5nsknFpUlvekULKlZpU9q.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_lwRz8rvGizI",
+      "type": "movie",
+      "name": "Jeff Dye | Last Cowboy in LA (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/lwRz8rvGizI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/lwRz8rvGizI/hqdefault.jpg",
+      "description": "Jeff Dye · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt0233973",
       "type": "movie",
       "name": "Jeff Foxworthy: Totally Committed",
@@ -334,27 +357,6 @@
       "name": "Jim Gaffigan: Asian American",
       "poster": "https://image.tmdb.org/t/p/w500/k3Htnysozbnqgrca2HYPBPGQ01q.jpg",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tt12764122",
-      "type": "movie",
-      "name": "Jim Gaffigan: The Pale Tourist 1 - Canadian American",
-      "poster": "https://image.tmdb.org/t/p/w500/dugRw3F8zzQCuf6o2iNnnXwpN9N.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt12764124",
-      "type": "movie",
-      "name": "Jim Gaffigan: The Pale Tourist 2 - Spanish American",
-      "poster": "https://image.tmdb.org/t/p/w500/eRQksJDgDEpvrdW4n9xOFLJ42tZ.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt15907298",
-      "type": "movie",
-      "name": "Jim Gaffigan: Comedy Monster",
-      "poster": "https://image.tmdb.org/t/p/w500/hWeCGk21qWMYyFYVMRPlx4VjPks.jpg",
-      "releaseInfo": "2021"
     }
   ]
 }

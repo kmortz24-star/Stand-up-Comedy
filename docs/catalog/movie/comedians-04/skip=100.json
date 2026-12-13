@@ -1,6 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt12764122",
+      "type": "movie",
+      "name": "Jim Gaffigan: The Pale Tourist 1 - Canadian American",
+      "poster": "https://image.tmdb.org/t/p/w500/dugRw3F8zzQCuf6o2iNnnXwpN9N.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt12764124",
+      "type": "movie",
+      "name": "Jim Gaffigan: The Pale Tourist 2 - Spanish American",
+      "poster": "https://image.tmdb.org/t/p/w500/eRQksJDgDEpvrdW4n9xOFLJ42tZ.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt15907298",
+      "type": "movie",
+      "name": "Jim Gaffigan: Comedy Monster",
+      "poster": "https://image.tmdb.org/t/p/w500/hWeCGk21qWMYyFYVMRPlx4VjPks.jpg",
+      "releaseInfo": "2021"
+    },
+    {
       "id": "tt27054481",
       "type": "movie",
       "name": "Jim Gaffigan: Dark Pale",
@@ -338,26 +359,6 @@
       "name": "Joan Rivers Live at the Apollo",
       "poster": "https://image.tmdb.org/t/p/w500/eJaDmWuX40keZCeKi63XDBWoMdO.jpg",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tt2043891",
-      "type": "movie",
-      "name": "Joan Rivers: (Still A) Live at the London Palladium",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tt0788012",
-      "type": "movie",
-      "name": "An Audience with Joan Rivers",
-      "poster": "https://image.tmdb.org/t/p/w500/gbywys9oQ3IQJ4Tz7EjUS818ySI.jpg",
-      "releaseInfo": "2006"
-    },
-    {
-      "id": "tt2519318",
-      "type": "movie",
-      "name": "Joan Rivers: Don't Start with Me",
-      "poster": "https://image.tmdb.org/t/p/w500/rRoaJow1NCKsxGycS78YccNybrf.jpg",
-      "releaseInfo": "2012"
     }
   ]
 }

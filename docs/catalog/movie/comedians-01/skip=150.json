@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "tt1002564",
+      "type": "movie",
+      "name": "Cutting Edge Comedians of the '60s & '70s",
+      "releaseInfo": "2007"
+    },
+    {
       "id": "tt3053202",
       "type": "movie",
       "name": "Bill Cosby: Far From Finished",
@@ -338,13 +344,6 @@
       "name": "Bob Saget: That Ain't Right",
       "poster": "https://image.tmdb.org/t/p/w500/bp62HVtzMI4thOncLYv77sP5WcM.jpg",
       "releaseInfo": "2007"
-    },
-    {
-      "id": "tt2292148",
-      "type": "movie",
-      "name": "Bob Saget: That's What I'm Talking About",
-      "poster": "https://image.tmdb.org/t/p/w500/3tS8wxChA2v1cC8vOBP85HFJPCk.jpg",
-      "releaseInfo": "2013"
     }
   ]
 }

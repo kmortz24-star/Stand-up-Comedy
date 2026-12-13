@@ -29,6 +29,15 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_k-_tc5PLUpM",
+      "type": "movie",
+      "name": "Amy Schumer Newest 2016 - Amy Schumer Stand Up Comedian 2016 [YouTube]",
+      "poster": "https://i.ytimg.com/vi/k-_tc5PLUpM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/k-_tc5PLUpM/hqdefault.jpg",
+      "description": "Amy Schumer · 52 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tt0168459",
       "type": "movie",
       "name": "Andrew Dice Clay: The Diceman Cometh",
@@ -165,15 +174,6 @@
       "releaseInfo": "2017"
     },
     {
-      "id": "standupyt_78LHf7YP2c0",
-      "type": "movie",
-      "name": "Anjelah Johnson-Reyes | Say I Won't (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/78LHf7YP2c0/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/78LHf7YP2c0/hqdefault.jpg",
-      "description": "Anjelah Johnson · 74 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "standupyt_oQtFFwfvbMM",
       "type": "movie",
       "name": "Anjelah Johnson-Reyes | Technically Not Stalking (Full Comedy Special) [YouTube]",
@@ -238,6 +238,15 @@
       "name": "Anjelah Johnson-Reyes: Ugly Baby",
       "poster": "https://image.tmdb.org/t/p/w500/ux1fYlc6rtnBLc2GBpZ6efMWjRW.jpg",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_78LHf7YP2c0",
+      "type": "movie",
+      "name": "Anjelah Johnson-Reyes | Say I Won't (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/78LHf7YP2c0/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/78LHf7YP2c0/hqdefault.jpg",
+      "description": "Anjelah Johnson-Reyes · 74 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tt2624662",
@@ -366,13 +375,6 @@
       "name": "Arnez J: Racially Motivated",
       "poster": "https://image.tmdb.org/t/p/w500/sVuXC9CF8y2psLgkerzBB6Gh6tW.jpg",
       "releaseInfo": "2013"
-    },
-    {
-      "id": "tt0432719",
-      "type": "movie",
-      "name": "Artie Lange: It's the Whiskey Talkin'",
-      "poster": "https://image.tmdb.org/t/p/w500/6CM9ltYaEr2Th4EDUcClqm84jzA.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

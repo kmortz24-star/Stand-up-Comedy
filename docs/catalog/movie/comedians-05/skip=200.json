@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt28546549",
+      "type": "movie",
+      "name": "Matt McCusker: The Speed of Light",
+      "poster": "https://image.tmdb.org/t/p/w500/g58DSee944mWwPWmJWdQtT5osHe.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt38347318",
+      "type": "movie",
+      "name": "Matt McCusker: A Humble Offering",
+      "poster": "https://image.tmdb.org/t/p/w500/aj5H3NXD83lGfUWPgeuuyMOpuRj.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_o7zmTSSZwb0",
       "type": "movie",
       "name": "Matt McCusker // The Speed of Light // Full Comedy Special [YouTube]",
@@ -356,20 +370,6 @@
       "id": "tmdb:158677",
       "type": "movie",
       "name": "Mike Epps: I'm Still Standing Tour"
-    },
-    {
-      "id": "tt1636817",
-      "type": "movie",
-      "name": "Mike Epps: Under Rated & Never Faded",
-      "poster": "https://image.tmdb.org/t/p/w500/5EfMJZD91Sp56j0mQmLxkxUwrEg.jpg",
-      "releaseInfo": "2009"
-    },
-    {
-      "id": "tt5339586",
-      "type": "movie",
-      "name": "Mike Epps: Don't Take It Personal",
-      "poster": "https://image.tmdb.org/t/p/w500/vcf8EmLvEhzDKkgaDcBktrgCs8x.jpg",
-      "releaseInfo": "2015"
     }
   ]
 }
