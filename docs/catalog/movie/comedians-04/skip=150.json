@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt0788011",
+      "type": "movie",
+      "name": "An Audience with Joan Rivers",
+      "poster": "https://image.tmdb.org/t/p/w500/wnRwtOXsDJ2ZSxRR0FVXjoBJ6mJ.jpg",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "tmdb:1491602",
+      "type": "movie",
+      "name": "Joan Rivers Live at the Apollo",
+      "poster": "https://image.tmdb.org/t/p/w500/eJaDmWuX40keZCeKi63XDBWoMdO.jpg",
+      "releaseInfo": "2004"
+    },
+    {
       "id": "tt2043891",
       "type": "movie",
       "name": "Joan Rivers: (Still A) Live at the London Palladium",
@@ -80,6 +94,60 @@
       "background": "https://i.ytimg.com/vi/odtAJ2kPdqc/hqdefault.jpg",
       "description": "Joe List · 56 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2020"
+    },
+    {
+      "id": "standupyt_0MOGB0nBHpg",
+      "type": "movie",
+      "name": "Joe List: This Year's Material - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/0MOGB0nBHpg/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/0MOGB0nBHpg/hqdefault.jpg",
+      "description": "Joe List · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "standupyt_fkE8_bHaXiU",
+      "type": "movie",
+      "name": "Joe List: Enough For Everybody - FULL SPECIAL [YouTube]",
+      "poster": "https://i.ytimg.com/vi/fkE8_bHaXiU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/fkE8_bHaXiU/hqdefault.jpg",
+      "description": "Joe List · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_1wkIrnlD98k",
+      "type": "movie",
+      "name": "Joe List Presents: Matt Wayne - Take A Sniff | FULL STAND UP SPECIAL [YouTube]",
+      "poster": "https://i.ytimg.com/vi/1wkIrnlD98k/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/1wkIrnlD98k/hqdefault.jpg",
+      "description": "Joe List · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_WXAEFZ-z_ns",
+      "type": "movie",
+      "name": "Joe List: Small Ball FULL SPECIAL [YouTube]",
+      "poster": "https://i.ytimg.com/vi/WXAEFZ-z_ns/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/WXAEFZ-z_ns/hqdefault.jpg",
+      "description": "Joe List · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_fhPfDuRakpo",
+      "type": "movie",
+      "name": "Why Everything Feels Wrong – Joe List Stand Up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/fhPfDuRakpo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/fhPfDuRakpo/hqdefault.jpg",
+      "description": "Joe List · 47 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_a5t6y15WZSQ",
+      "type": "movie",
+      "name": "When The Crowd Knows Too Much – Joe List Stand Up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/a5t6y15WZSQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/a5t6y15WZSQ/hqdefault.jpg",
+      "description": "Joe List · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt7183876",
@@ -302,66 +370,6 @@
       "type": "movie",
       "name": "Jordan Jensen: Take Me with You",
       "poster": "https://image.tmdb.org/t/p/w500/vQ8T0pK0vfjUe5jUiOj6uZHbypJ.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt0910827",
-      "type": "movie",
-      "name": "Josh Blue: 7 More Days In The Tank",
-      "poster": "https://image.tmdb.org/t/p/w500/uyakr5XpcW2KHb488FtdO5RlSAZ.jpg",
-      "releaseInfo": "2006"
-    },
-    {
-      "id": "tt2016219",
-      "type": "movie",
-      "name": "Josh Blue: Sticky Change",
-      "poster": "https://image.tmdb.org/t/p/w500/luVXNgobYoDNl9CuXrvMamCwRGP.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:1694081",
-      "type": "movie",
-      "name": "Josh Blue: Get In The Pile",
-      "poster": "https://image.tmdb.org/t/p/w500/1jWU9GQ17j62j01q2r7ifAEzbNh.jpg",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tt35653066",
-      "type": "movie",
-      "name": "Josh Blue: Freak Accident",
-      "poster": "https://image.tmdb.org/t/p/w500/g3CtEsmgY5k7H4FanVcEB9B60f2.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_hyOawy9gYbA",
-      "type": "movie",
-      "name": "Josh Blue | Freak Accident (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/hyOawy9gYbA/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/hyOawy9gYbA/hqdefault.jpg",
-      "description": "Josh Blue · 71 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_c-iW-bLBiEU",
-      "type": "movie",
-      "name": "Josh Edelman | The Jew Rogaine Experience (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/c-iW-bLBiEU/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/c-iW-bLBiEU/hqdefault.jpg",
-      "description": "Josh Edelman · 44 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt14972136",
-      "type": "movie",
-      "name": "Josh Gondelman: People Pleaser",
-      "poster": "https://image.tmdb.org/t/p/w500/9Df3zIHq4rw9suXrNCcc5cKRIyf.jpg",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tt37157679",
-      "type": "movie",
-      "name": "Josh Gondelman: Positive Reinforcement",
-      "poster": "https://image.tmdb.org/t/p/w500/qdlyefIxmiRBgytpjobO7xABYLQ.jpg",
       "releaseInfo": "2025"
     }
   ]

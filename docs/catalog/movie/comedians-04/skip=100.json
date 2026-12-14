@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:999414",
+      "type": "movie",
+      "name": "Jim Gaffigan: Asian American",
+      "poster": "https://image.tmdb.org/t/p/w500/k3Htnysozbnqgrca2HYPBPGQ01q.jpg",
+      "releaseInfo": "2020"
+    },
+    {
       "id": "tt12764122",
       "type": "movie",
       "name": "Jim Gaffigan: The Pale Tourist 1 - Canadian American",
@@ -259,6 +266,15 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "standupyt_9OK-2wKyhgA",
+      "type": "movie",
+      "name": "Jimmy Carr - Stand Up (Full Comedy Album) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/9OK-2wKyhgA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/9OK-2wKyhgA/hqdefault.jpg",
+      "description": "Jimmy Carr · 63 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_AKamQgLvb24",
       "type": "movie",
       "name": "Jimmy Carr | Laughing and Joking (Full Comedy Special) [YouTube]",
@@ -345,20 +361,6 @@
       "name": "Jo Koy: Blue in the Face",
       "poster": "https://image.tmdb.org/t/p/w500/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0788011",
-      "type": "movie",
-      "name": "An Audience with Joan Rivers",
-      "poster": "https://image.tmdb.org/t/p/w500/wnRwtOXsDJ2ZSxRR0FVXjoBJ6mJ.jpg",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "tmdb:1491602",
-      "type": "movie",
-      "name": "Joan Rivers Live at the Apollo",
-      "poster": "https://image.tmdb.org/t/p/w500/eJaDmWuX40keZCeKi63XDBWoMdO.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

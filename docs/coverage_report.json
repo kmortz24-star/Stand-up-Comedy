@@ -9,7 +9,7 @@
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3075,
     "tv_review_leads": 3298,
-    "youtube_review_candidates": 1173
+    "youtube_review_candidates": 1241
   },
   "comedians": [
     {
@@ -528,7 +528,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 9,
       "independent_unmatched_works": [
         {
           "title": "Jack and Jeremy's Real Lives",
@@ -1130,7 +1130,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 7,
+      "youtube_review_candidates": 6,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1230,7 +1230,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 1,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1440,7 +1440,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 15,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1630,7 +1630,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 19,
+      "youtube_review_candidates": 18,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

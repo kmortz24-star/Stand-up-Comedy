@@ -108,6 +108,15 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "standupyt_FTCpgkX8neY",
+      "type": "movie",
+      "name": "Becky Lucas | An Evening With... Becky Lucas (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/FTCpgkX8neY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/FTCpgkX8neY/hqdefault.jpg",
+      "description": "Becky Lucas · 40 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_v105evuIKrc",
       "type": "movie",
       "name": "Becky Lucas | An Evening With Becky Lucas (Full Comedy Special) [YouTube]",
@@ -356,13 +365,6 @@
       "background": "https://i.ytimg.com/vi/rZD91nYHjgw/hqdefault.jpg",
       "description": "Bill Burr · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tt0083652",
-      "type": "movie",
-      "name": "Bill Cosby: Himself",
-      "poster": "https://image.tmdb.org/t/p/w500/t685Vbw4q2PxgnrlBFpgZO607D0.jpg",
-      "releaseInfo": "1983"
     }
   ]
 }

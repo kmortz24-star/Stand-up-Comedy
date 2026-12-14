@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt23625326",
+      "type": "movie",
+      "name": "Chris Redd: Why Am I Like This?",
+      "poster": "https://image.tmdb.org/t/p/w500/rbwgSFhbpuMHgmtLId4eaG7Z1tR.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt0236102",
+      "type": "movie",
+      "name": "Chris Rock: Big Ass Jokes",
+      "poster": "https://image.tmdb.org/t/p/w500/MKBivBeYBdo0IHcW1iGJ9KF0lA.jpg",
+      "releaseInfo": "1994"
+    },
+    {
       "id": "tt0200529",
       "type": "movie",
       "name": "Chris Rock: Bring the Pain",
@@ -356,19 +370,6 @@
       "name": "Dane Cook: Rough Around the Edges",
       "poster": "https://image.tmdb.org/t/p/w500/hD1HC6GLmkC0Sen1s3WmZzrWGNc.jpg",
       "releaseInfo": "2007"
-    },
-    {
-      "id": "tt1402207",
-      "type": "movie",
-      "name": "Dane Cook: Isolated Incident",
-      "poster": "https://image.tmdb.org/t/p/w500/zCrNfLflTcXaou9kw6eiFV8yGyy.jpg",
-      "releaseInfo": "2009"
-    },
-    {
-      "id": "tmdb:1849321",
-      "type": "movie",
-      "name": "Dane Cook: Gritty in Pink",
-      "releaseInfo": "2026"
     }
   ]
 }

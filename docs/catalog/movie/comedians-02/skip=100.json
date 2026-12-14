@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt1402207",
+      "type": "movie",
+      "name": "Dane Cook: Isolated Incident",
+      "poster": "https://image.tmdb.org/t/p/w500/zCrNfLflTcXaou9kw6eiFV8yGyy.jpg",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:1849321",
+      "type": "movie",
+      "name": "Dane Cook: Gritty in Pink",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_JoqvzOZcQZk",
       "type": "movie",
       "name": "DANE COOK - ABOVE IT ALL (FULL SPECIAL) [YouTube]",
@@ -343,24 +356,6 @@
       "background": "https://i.ytimg.com/vi/Fnw65BBrlY4/hqdefault.jpg",
       "description": "David Cross · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_sQ2jTEoYaqo",
-      "type": "movie",
-      "name": "David Cross | Worst Daddy In The World (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
-      "description": "David Cross · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_OfqMkJwVgmo",
-      "type": "movie",
-      "name": "David Cross | The End of The Beginning of The End (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/OfqMkJwVgmo/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/OfqMkJwVgmo/hqdefault.jpg",
-      "description": "David Cross · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
     }
   ]
 }

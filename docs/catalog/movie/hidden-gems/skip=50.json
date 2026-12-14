@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "standupyt_QzOxWfLeCR4",
+      "type": "movie",
+      "name": "McDonald’s Minimum Wage Problem | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/QzOxWfLeCR4/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/QzOxWfLeCR4/hqdefault.jpg",
+      "description": "David Cross · 12 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_JDMZbwIF3aE",
       "type": "movie",
       "name": "What Would You Do In A Danger Situation? | David Cross | Stand-up Comedy [YouTube]",
@@ -262,6 +271,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_gJymJwwWgQ4",
+      "type": "movie",
+      "name": "I Love Public Fighting | Amber Autry Stand-Up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/gJymJwwWgQ4/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/gJymJwwWgQ4/hqdefault.jpg",
+      "description": "I Love Public Fighting · 10 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_ov4R_JeVyKU",
       "type": "movie",
       "name": "AWKWARD First Date Stories | Laugh Factory | Stand Up Comedy [YouTube]",
@@ -431,24 +449,6 @@
       "background": "https://i.ytimg.com/vi/je0YjKpfDRE/hqdefault.jpg",
       "description": "Peter Kay · 23 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_9upoNV543OA",
-      "type": "movie",
-      "name": "30 Minutes With Rich Vos (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/9upoNV543OA/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/9upoNV543OA/hqdefault.jpg",
-      "description": "Rich Vos · 32 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_dURw-uLzhec",
-      "type": "movie",
-      "name": "Seaton Smith | Live At Madison Square Garden (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/dURw-uLzhec/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/dURw-uLzhec/hqdefault.jpg",
-      "description": "Seaton Smith · 30 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
     }
   ]
 }

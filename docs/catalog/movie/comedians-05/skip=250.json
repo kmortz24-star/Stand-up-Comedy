@@ -1,6 +1,11 @@
 {
   "metas": [
     {
+      "id": "tmdb:158677",
+      "type": "movie",
+      "name": "Mike Epps: I'm Still Standing Tour"
+    },
+    {
       "id": "tt1636817",
       "type": "movie",
       "name": "Mike Epps: Under Rated & Never Faded",
@@ -168,6 +173,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_u1Vffo0MljM",
+      "type": "movie",
+      "name": "Mo Mandel | Trying To Make It (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/u1Vffo0MljM/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/u1Vffo0MljM/hqdefault.jpg",
+      "description": "Mo Mandel · 49 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_D2a5iQwFw-4",
       "type": "movie",
       "name": "Mo Welch | Hollywood Forever (Full Comedy Special) [YouTube]",
@@ -189,6 +203,15 @@
       "name": "My Name Is Mo'Nique",
       "poster": "https://image.tmdb.org/t/p/w500/tcuP8tq0h0xGXJOWfLiqNZp98Gn.jpg",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_59XvywUr9SI",
+      "type": "movie",
+      "name": "Monty Franklin | Live From Sydney (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/59XvywUr9SI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/59XvywUr9SI/hqdefault.jpg",
+      "description": "Monty Franklin · 35 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:1321616",

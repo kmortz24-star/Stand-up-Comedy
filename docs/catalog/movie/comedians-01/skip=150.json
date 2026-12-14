@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0083652",
+      "type": "movie",
+      "name": "Bill Cosby: Himself",
+      "poster": "https://image.tmdb.org/t/p/w500/t685Vbw4q2PxgnrlBFpgZO607D0.jpg",
+      "releaseInfo": "1983"
+    },
+    {
       "id": "tt1002564",
       "type": "movie",
       "name": "Cutting Edge Comedians of the '60s & '70s",
@@ -337,13 +344,6 @@
       "type": "movie",
       "name": "Bob Saget: In the Dream State",
       "releaseInfo": "1990"
-    },
-    {
-      "id": "tt1091744",
-      "type": "movie",
-      "name": "Bob Saget: That Ain't Right",
-      "poster": "https://image.tmdb.org/t/p/w500/bp62HVtzMI4thOncLYv77sP5WcM.jpg",
-      "releaseInfo": "2007"
     }
   ]
 }

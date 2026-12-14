@@ -124,6 +124,15 @@
       "releaseInfo": "2019"
     },
     {
+      "id": "standupyt_MS5oC3bLN3I",
+      "type": "movie",
+      "name": "Paul Elia | Detroit Player (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/MS5oC3bLN3I/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/MS5oC3bLN3I/hqdefault.jpg",
+      "description": "Paul Elia · 50 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt0263286",
       "type": "movie",
       "name": "Paul F. Tompkins: Driven to Drink",
@@ -350,13 +359,6 @@
       "name": "Phil Wang: Philly Philly Wang Wang",
       "poster": "https://image.tmdb.org/t/p/w500/A4arZmJOFHw8QOjiAlqqRjdoiw4.jpg",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tt33088662",
-      "type": "movie",
-      "name": "Phil Wang: Wang in There, Baby!",
-      "poster": "https://image.tmdb.org/t/p/w500/u9TVKqN0qH4nTNTyUgc2MpgIGBe.jpg",
-      "releaseInfo": "2024"
     }
   ]
 }

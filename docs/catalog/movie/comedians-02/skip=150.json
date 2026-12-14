@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "standupyt_sQ2jTEoYaqo",
+      "type": "movie",
+      "name": "David Cross | Worst Daddy In The World (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/sQ2jTEoYaqo/hqdefault.jpg",
+      "description": "David Cross · 83 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "standupyt_OfqMkJwVgmo",
+      "type": "movie",
+      "name": "David Cross | The End of The Beginning of The End (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/OfqMkJwVgmo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/OfqMkJwVgmo/hqdefault.jpg",
+      "description": "David Cross · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_dC6UlHcVfUU",
       "type": "movie",
       "name": "Nothing Has Made Me Laugh Harder | David Cross | Stand-up Comedy [YouTube]",
@@ -373,20 +391,6 @@
       "name": "Don Rickles Live At Mohegan Sun 2011",
       "poster": "https://image.tmdb.org/t/p/w500/vFsPt0gd43ldBZQ7bIXin8Vi7ud.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tt31630255",
-      "type": "movie",
-      "name": "Don Rickles Live in Pala 2013",
-      "poster": "https://image.tmdb.org/t/p/w500/c9KeDTFfCMy5k6BgnTjHcpWmj2K.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tt34613816",
-      "type": "movie",
-      "name": "Don Rickles Live Mystic Lake",
-      "poster": "https://image.tmdb.org/t/p/w500/nHoBSqffPEQmTEiuKmJeLDPOuyY.jpg",
-      "releaseInfo": "2024"
     }
   ]
 }
