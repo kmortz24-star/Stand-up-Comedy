@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt7379330",
+      "type": "movie",
+      "name": "Tom Segura: Disgraceful",
+      "poster": "https://image.tmdb.org/t/p/w500/ll5QVhDsp6MbNWWZAGXc8vFu6Y9.jpg",
+      "releaseInfo": "2018"
+    },
+    {
       "id": "tt11861072",
       "type": "movie",
       "name": "Tom Segura: Ball Hog",
@@ -350,15 +357,6 @@
       "name": "Chez Whoopi",
       "poster": "https://image.tmdb.org/t/p/w500/8Y1dg84zqFUJoWOx6QsAuDoa2Tq.jpg",
       "releaseInfo": "1991"
-    },
-    {
-      "id": "standupyt_b1eGWdU4LnI",
-      "type": "movie",
-      "name": "Willie Macc | Good Dad, Bad Father (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/b1eGWdU4LnI/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/b1eGWdU4LnI/hqdefault.jpg",
-      "description": "Willie Macc · 46 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
     }
   ]
 }

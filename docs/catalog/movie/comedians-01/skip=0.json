@@ -285,6 +285,13 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1879261",
+      "type": "movie",
+      "name": "ALI SIDDIQ: THE DOG",
+      "poster": "https://image.tmdb.org/t/p/w500/gVusgPtr5owzDrGVk4NZX5EcxuC.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_DybW0Nf5g2g",
       "type": "movie",
       "name": "Don't Judge a Book By Its Cover (Full Comedy Special)  | ALI SIDDIQ - Stand Up Comedy [YouTube]",
@@ -356,13 +363,6 @@
       "name": "Ali Wong: Single Lady",
       "poster": "https://image.tmdb.org/t/p/w500/qnptXWJicqtx36Xdo4e7sK6eV4X.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tt8820178",
-      "type": "movie",
-      "name": "Alice Wetterlund: My Mama Is a Human and So Am I",
-      "poster": "https://image.tmdb.org/t/p/w500/fw3QHYlHuP2RibT7HMp2mJDEqaT.jpg",
-      "releaseInfo": "2019"
     }
   ]
 }

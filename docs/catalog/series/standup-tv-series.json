@@ -190,20 +190,20 @@
       "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
     },
     {
-      "id": "tmdb:80366",
-      "type": "series",
-      "name": "The Comedy Lineup",
-      "releaseInfo": "2018",
-      "poster": "https://image.tmdb.org/t/p/w500/uEzTdhK3sy2QYUGMvC4gyWqgX7Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xaKq6YbCNWC32alQJvvX6gxuGN6.jpg"
-    },
-    {
       "id": "tmdb:92379",
       "type": "series",
       "name": "Tiffany Haddish Presents: They Ready",
       "releaseInfo": "2019",
       "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
+    },
+    {
+      "id": "tmdb:80366",
+      "type": "series",
+      "name": "The Comedy Lineup",
+      "releaseInfo": "2018",
+      "poster": "https://image.tmdb.org/t/p/w500/uEzTdhK3sy2QYUGMvC4gyWqgX7Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xaKq6YbCNWC32alQJvvX6gxuGN6.jpg"
     },
     {
       "id": "tmdb:233598",
@@ -228,19 +228,19 @@
       "poster": "https://image.tmdb.org/t/p/w500/58SLx5YE6mfeqv8KSH3yozEXQzo.jpg"
     },
     {
+      "id": "tmdb:11545",
+      "type": "series",
+      "name": "Comedy Now!",
+      "releaseInfo": "1997",
+      "poster": "https://image.tmdb.org/t/p/w500/pl1VY8Umi9PtWbsqm595KfzUTqd.jpg"
+    },
+    {
       "id": "tmdb:44758",
       "type": "series",
       "name": "The Half Hour",
       "releaseInfo": "2012",
       "poster": "https://image.tmdb.org/t/p/w500/ciZlDJmfIpWTUUcqJDHHHbEYJfa.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nSWMNLDyGEuU948jmzoQe3gFFDU.jpg"
-    },
-    {
-      "id": "tmdb:11545",
-      "type": "series",
-      "name": "Comedy Now!",
-      "releaseInfo": "1997",
-      "poster": "https://image.tmdb.org/t/p/w500/pl1VY8Umi9PtWbsqm595KfzUTqd.jpg"
     },
     {
       "id": "tmdb:73943",
@@ -251,19 +251,19 @@
       "background": "https://image.tmdb.org/t/p/w780/nezBxy2R43H5fxM1UAiBhkS6sjN.jpg"
     },
     {
+      "id": "tmdb:78226",
+      "type": "series",
+      "name": "Just for Laughs: All Access",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
+    },
+    {
       "id": "tmdb:83591",
       "type": "series",
       "name": "The Degenerates",
       "releaseInfo": "2018",
       "poster": "https://image.tmdb.org/t/p/w500/5HZYXXaylpVLnFAc5fzHciM5b2c.jpg",
       "background": "https://image.tmdb.org/t/p/w780/akxBNc1210ju44qt0PKk3xKqYjS.jpg"
-    },
-    {
-      "id": "tmdb:78226",
-      "type": "series",
-      "name": "Just for Laughs: All Access",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/nMNKuiTVh4efJgRc2dRF5dCIT5a.jpg"
     },
     {
       "id": "tmdb:88511",
