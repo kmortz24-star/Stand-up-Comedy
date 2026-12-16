@@ -3,9 +3,9 @@
     "policy": "Hide weakly reviewed movies by non-established performers",
     "min_votes": 1,
     "rating_below": 6.5,
-    "low_rated_movies_hidden": 53,
-    "hidden_low_sample_1_to_4_votes": 48,
-    "hidden_5_plus_votes": 5,
+    "low_rated_movies_hidden": 56,
+    "hidden_low_sample_1_to_4_votes": 49,
+    "hidden_5_plus_votes": 7,
     "low_rated_established_movies_kept": 457,
     "reversible": true,
     "tv_series_untouched": true
@@ -187,6 +187,27 @@
       "rating": 1.0
     },
     {
+      "id": "tt0894111",
+      "performer": "Janeane Garofalo",
+      "title": "HBO Comedy Half-Hour: Janeane Garofalo",
+      "votes": 2,
+      "rating": 6.0
+    },
+    {
+      "id": "tt1735196",
+      "performer": "Janeane Garofalo",
+      "title": "Janeane Garofalo: If You Will",
+      "votes": 7,
+      "rating": 5.8
+    },
+    {
+      "id": "tt6039474",
+      "performer": "Janeane Garofalo",
+      "title": "Janeane Garofalo: If I May",
+      "votes": 6,
+      "rating": 5.5
+    },
+    {
       "id": "tt21327638",
       "performer": "Jesus Sepulveda",
       "title": "Entre Nos Presents: Jesus Sepulveda: Mr. Tough Life",
@@ -307,7 +328,7 @@
     },
     {
       "id": "tmdb:308643",
-      "performer": "Roy 'Chubby' Brown",
+      "performer": "Roy Chubby Brown",
       "title": "Roy Chubby Brown - Don't Get Fit Get Fat",
       "votes": 5,
       "rating": 6.2
@@ -1163,14 +1184,14 @@
     },
     {
       "id": "tt8563704",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael",
       "votes": 11,
       "rating": 5.9
     },
     {
       "id": "tt16153658",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "drew michael: red blue green",
       "votes": 9,
       "rating": 6.4
@@ -2717,14 +2738,14 @@
     },
     {
       "id": "tt32981860",
-      "performer": "Patrice O'Neal",
+      "performer": "Patrice O'neal",
       "title": "Patrice O'Neal: Live!",
       "votes": 3,
       "rating": 6.0
     },
     {
       "id": "tt0666202",
-      "performer": "Patrice O'Neal",
+      "performer": "Patrice O'neal",
       "title": "Patrice O'Neal: One-Night Stand",
       "votes": 1,
       "rating": 6.0
@@ -3004,14 +3025,14 @@
     },
     {
       "id": "tt1692221",
-      "performer": "Russell Brand",
+      "performer": "RUSSELL BRAND",
       "title": "Russell Brand: Scandalous",
       "votes": 14,
       "rating": 5.3
     },
     {
       "id": "tt9349942",
-      "performer": "Russell Brand",
+      "performer": "RUSSELL BRAND",
       "title": "RUSSELL BRAND: RE:BIRTH",
       "votes": 36,
       "rating": 6.4

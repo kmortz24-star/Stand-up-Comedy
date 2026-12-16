@@ -1,6 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt31013184",
+      "type": "movie",
+      "name": "Jeff Dunham: I'm with Cupid",
+      "poster": "https://image.tmdb.org/t/p/w500/orK8fCKLh2RBwmXzAojlPErehD.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:1302725",
+      "type": "movie",
+      "name": "Jeff Dunham - Election 2024 - Biden vs. Trump How Did We Get Here... Again",
+      "poster": "https://image.tmdb.org/t/p/w500/eVQNLZlB0JjrBA3PIadCu1Sy8HS.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt33746385",
+      "type": "movie",
+      "name": "Jeff Dunham's Scrooged-Up Holiday Special",
+      "poster": "https://image.tmdb.org/t/p/w500/oE9faryVTtq78Qbr9izE3lGq1SA.jpg",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:1734155",
       "type": "movie",
       "name": "Jeff Dunham: 250th Red, White, and Blue Birthday Special",
@@ -338,27 +359,6 @@
       "name": "Jim Gaffigan: Cinco",
       "poster": "https://image.tmdb.org/t/p/w500/lQ6wVl0FOBy0aJm0IqPRLiguh44.jpg",
       "releaseInfo": "2017"
-    },
-    {
-      "id": "tt7535580",
-      "type": "movie",
-      "name": "Jim Gaffigan: Noble Ape",
-      "poster": "https://image.tmdb.org/t/p/w500/bKpgemSb72TJTqheccjyWvlTrCv.jpg",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tt9657544",
-      "type": "movie",
-      "name": "Jim Gaffigan: Quality Time",
-      "poster": "https://image.tmdb.org/t/p/w500/1kwLBCaGJ97gp4mcZk25JSNG3eA.jpg",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tmdb:999416",
-      "type": "movie",
-      "name": "Jim Gaffigan: Florida Man",
-      "poster": "https://image.tmdb.org/t/p/w500/lrPnXkSMvCBEJx2Y5KoKgAxQBqm.jpg",
-      "releaseInfo": "2020"
     }
   ]
 }

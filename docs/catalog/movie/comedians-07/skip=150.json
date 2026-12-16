@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt3500822",
+      "type": "movie",
+      "name": "Tom Segura: Completely Normal",
+      "poster": "https://image.tmdb.org/t/p/w500/hguiOqqFzYPwIIm6GZBjTAjiqzH.jpg",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt4970632",
+      "type": "movie",
+      "name": "Tom Segura: Mostly Stories",
+      "poster": "https://image.tmdb.org/t/p/w500/wELcQAA77XLqYL09wZH5FAMkmnU.jpg",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tt7379330",
       "type": "movie",
       "name": "Tom Segura: Disgraceful",
@@ -182,6 +196,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_E_3s92yBiFE",
+      "type": "movie",
+      "name": "Vidura B.R. | Monsoon Season (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/E_3s92yBiFE/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/E_3s92yBiFE/hqdefault.jpg",
+      "description": "Vidura B.R. · 53 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt9315848",
       "type": "movie",
       "name": "Vir Das: Losing It",
@@ -338,25 +361,6 @@
       "name": "Whitney Cummings: Mouthy",
       "poster": "https://image.tmdb.org/t/p/w500/bRcRxcqP1Mp9ibxG3vZN2LM0lIr.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tt0428045",
-      "type": "movie",
-      "name": "Whoopi Goldberg's Fontaine... Why Am I Straight?",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "tt0295031",
-      "type": "movie",
-      "name": "Whoopi Goldberg Presents: Billy Connolly",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "tt1372240",
-      "type": "movie",
-      "name": "Chez Whoopi",
-      "poster": "https://image.tmdb.org/t/p/w500/8Y1dg84zqFUJoWOx6QsAuDoa2Tq.jpg",
-      "releaseInfo": "1991"
     }
   ]
 }

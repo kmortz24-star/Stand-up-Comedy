@@ -357,6 +357,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_nWLoF6vpnvk",
+      "type": "movie",
+      "name": "Larry Dean | Fandan (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/nWLoF6vpnvk/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/nWLoF6vpnvk/hqdefault.jpg",
+      "description": "Larry Dean · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_THKrLSoTmBk",
       "type": "movie",
       "name": "Larry Dean | Fudnut (Full Comedy Special) [YouTube]",
@@ -364,13 +373,6 @@
       "background": "https://i.ytimg.com/vi/THKrLSoTmBk/hqdefault.jpg",
       "description": "Larry Dean · 52 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt0497633",
-      "type": "movie",
-      "name": "Larry the Cable Guy: Git-R-Done",
-      "poster": "https://image.tmdb.org/t/p/w500/xj13KoJX2zVd5R1cfDP8JM4i4cn.jpg",
-      "releaseInfo": "2004"
     }
   ]
 }

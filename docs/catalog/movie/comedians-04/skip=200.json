@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt38783891",
+      "type": "movie",
+      "name": "John Robins: The Darkness of Robins",
+      "poster": "https://image.tmdb.org/t/p/w500/7JpXJG81UVO9WvVhSz5R7m5Xp1v.jpg",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt4294036",
+      "type": "movie",
+      "name": "Jon Richardson Live: Nidiot",
+      "poster": "https://image.tmdb.org/t/p/w500/gbtqq3Wnij9ZWbk7H2hHvhKBSHX.jpg",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt0477021",
+      "type": "movie",
+      "name": "Jon Stewart: Unleavened",
+      "poster": "https://image.tmdb.org/t/p/w500/zDOMgv9JbboclmyTdbzbzJMPG5j.jpg",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "standupyt_Za8b7rZhXwQ",
+      "type": "movie",
+      "name": "Jonny Loquasto | Saudi Stepdad (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/Za8b7rZhXwQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/Za8b7rZhXwQ/hqdefault.jpg",
+      "description": "Jonny Loquasto · 41 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt37961067",
       "type": "movie",
       "name": "Jordan Jensen: Take Me with You",
@@ -52,6 +82,15 @@
       "background": "https://i.ytimg.com/vi/c-iW-bLBiEU/hqdefault.jpg",
       "description": "Josh Edelman · 44 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_tYfwv2HZfr8",
+      "type": "movie",
+      "name": "Josh Glanc | Vrooom Vrooom (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/tYfwv2HZfr8/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/tYfwv2HZfr8/hqdefault.jpg",
+      "description": "Josh Glanc · 48 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tt14972136",
