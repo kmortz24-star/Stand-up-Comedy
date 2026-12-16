@@ -11532,7 +11532,8 @@
     "punkie johnson": "2026-12-11",
     "michael glatzmaier": "2026-12-11",
     "jagan krishnan": "2026-12-12",
-    "janeane garofalo": "2026-12-16"
+    "janeane garofalo": "2026-12-16",
+    "abutaleb": "2026-12-16"
   },
   "checked_works": {
     "Q101552469": "2026-11-23",
@@ -11810,7 +11811,7 @@
     "wikidata_people": 1530,
     "wikidata_works": 432,
     "performers_searched": 1,
-    "total_tmdb_candidates": 1686,
+    "total_tmdb_candidates": 1682,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11872,12 +11873,12 @@
   },
   "youtube_last_run": "2026-12-16",
   "youtube_last_discovery": {
-    "queries_completed": 6,
+    "queries_completed": 0,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 867,
-    "new_candidates": 77,
-    "channels_scanned": 6,
+    "videos_checked": 1,
+    "new_candidates": 0,
+    "channels_scanned": 0,
     "quota_or_connection_blocked": false
   },
   "wikidata_schema": 3,
