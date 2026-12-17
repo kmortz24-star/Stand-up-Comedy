@@ -8,8 +8,8 @@
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3085,
-    "tv_review_leads": 3298,
-    "youtube_review_candidates": 1345
+    "tv_review_leads": 3299,
+    "youtube_review_candidates": 1390
   },
   "comedians": [
     {
@@ -547,7 +547,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 15,
       "independent_unmatched_works": [
         {
           "title": "JRE #1511 - Oliver Stone",
@@ -636,7 +636,7 @@
       "priority": "established",
       "movie_special_records": 11,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 17,
+      "youtube_review_candidates": 18,
       "independent_unmatched_works": [
         {
           "title": "Beer Hall Putsch",
@@ -1380,7 +1380,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 15,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1440,7 +1440,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 13,
+      "youtube_review_candidates": 12,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1660,7 +1660,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 6,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 10,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2070,7 +2070,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 10,
+      "youtube_review_candidates": 8,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2090,7 +2090,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 23,
+      "youtube_review_candidates": 22,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

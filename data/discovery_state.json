@@ -11806,11 +11806,11 @@
     "Q111941952": "2026-12-10",
     "Q142387467": "2026-12-10"
   },
-  "last_run": "2026-12-16",
+  "last_run": "2026-12-17",
   "last_discovery": {
     "wikidata_people": 1530,
     "wikidata_works": 432,
-    "performers_searched": 1,
+    "performers_searched": 0,
     "total_tmdb_candidates": 1682,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
@@ -11869,16 +11869,18 @@
     "bassem youssef": "2026-12-15",
     "ron white": "2026-12-15",
     "tony hinchcliffe": "2026-12-16",
-    "dylan moran": "2026-12-16"
+    "dylan moran": "2026-12-16",
+    "joe rogan": "2026-12-17",
+    "carlos mencia": "2026-12-17"
   },
-  "youtube_last_run": "2026-12-16",
+  "youtube_last_run": "2026-12-17",
   "youtube_last_discovery": {
-    "queries_completed": 0,
+    "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 1,
-    "new_candidates": 0,
-    "channels_scanned": 0,
+    "videos_checked": 853,
+    "new_candidates": 45,
+    "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
   "wikidata_schema": 3,
@@ -12108,7 +12110,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 55,
-  "youtube_daily_date": "2026-12-16",
+  "youtube_daily_date": "2026-12-17",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12150,7 +12152,9 @@
     "jack dee": "2026-12-15",
     "bassem youssef": "2026-12-15",
     "ron white": "2026-12-16",
-    "tony hinchcliffe": "2026-12-16"
+    "tony hinchcliffe": "2026-12-16",
+    "dylan moran": "2026-12-17",
+    "joe rogan": "2026-12-17"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12195,14 +12199,16 @@
     "Q16850475": "2026-12-15",
     "Q96408646": "2026-12-15",
     "Q5286312": "2026-12-16",
-    "Q6657681": "2026-12-16"
+    "Q6657681": "2026-12-16",
+    "Q7621796": "2026-12-17",
+    "Q4880303": "2026-12-17"
   },
   "youtube_general_searched": "2026-12-10",
   "youtube_general_rotation": 2,
   "youtube_channel_cursors": {
     "UC7MgijK9WL_EqCo1juUERwg": {
-      "page": "EAAaH1BUOkNOSUdJaEJCTVRNeFFqaEJSRGMwUlVReU5rWTU",
-      "checked": "2026-12-15"
+      "page": "EAAaH1BUOkNJUUhJaEJGUkRVME1EazNNVVUwUkRnd1JUWTU",
+      "checked": "2026-12-17"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
       "page": "EAAaH1BUOkNOSUdJaEJDTXpRNVFqaERSRGsyUlRRMk56QTQ",
@@ -12221,24 +12227,24 @@
       "checked": "2026-12-16"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
-      "page": "EAAaH1BUOkNLWUVJaEJEUmpGRk1VRTNSVGMyT0VSRU5ESTU",
-      "checked": "2026-12-14"
+      "page": "EAAaH1BUOkNOZ0VJaEJFTVVSRVJFRTBOVGs1UVVFMVFVRkM",
+      "checked": "2026-12-17"
     },
     "UCWHZt1zsnWz3ksHg-YND7PQ": {
-      "page": "EAAaH1BUOkNLWUVJaEEwTmtJek1FWTROelUzTVRnek1ETkI",
-      "checked": "2026-12-15"
+      "page": "EAAaH1BUOkNOZ0VJaEE1TnpjeFJrSTBRVU14UVRoRlJqWXc",
+      "checked": "2026-12-17"
     },
     "UCyQ3OZzpD5Vh6YBUfejR4eA": {
       "page": "",
       "checked": "2026-12-16"
     },
     "UCXe71uKL96wbG-OZbDrQU2Q": {
-      "page": "EAAaH1BUOkNNSURJaEJHUmpBMk1VWkJNVEE0T1VNNFJVSTE",
-      "checked": "2026-12-15"
+      "page": "EAAaH1BUOkNQUURJaEEyUmprelEwSkJOa1l5TjBVeU16TTI",
+      "checked": "2026-12-17"
     },
     "UCcpMdFH7yRMkcfzJrJg1v3w": {
-      "page": "EAAaHlBUOkNHUWlFRE5DTVVJeE4wUTJOVFEwTVVGRE5qSQ",
-      "checked": "2026-12-15"
+      "page": "",
+      "checked": "2026-12-17"
     },
     "UCxyCzPY2pjAjrxoSYclpuLg": {
       "page": "EAAaH1BUOkNQb0JJaEE1TkRrME5qZ3hORGhDTmpCRE56YzE",
@@ -12249,11 +12255,11 @@
       "checked": "2026-12-16"
     },
     "UCBZo4bO6K7JKnIv6HBWhkzg": {
-      "page": "EAAaH1BUOkNNZ0JJaEJDTmtJMk4wTkJPRFEyUlVSRE5EY3g",
-      "checked": "2026-12-15"
+      "page": "EAAaH1BUOkNQb0JJaEJFTWpRMU5UbEZSRVE1UlVRMVJFVTU",
+      "checked": "2026-12-17"
     }
   },
-  "youtube_channel_scan_date": "2026-12-16",
+  "youtube_channel_scan_date": "2026-12-17",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",
