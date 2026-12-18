@@ -5,11 +5,11 @@
     "selected_underrated_comedians": 12,
     "priority_comedians_total": 219,
     "priority_comedians_without_movie_records": 4,
-    "priority_comedians_with_unmatched_works": 27,
-    "unmatched_work_leads": 57,
-    "catalog_movie_records": 3085,
+    "priority_comedians_with_unmatched_works": 28,
+    "unmatched_work_leads": 58,
+    "catalog_movie_records": 3089,
     "tv_review_leads": 3299,
-    "youtube_review_candidates": 1390
+    "youtube_review_candidates": 1456
   },
   "comedians": [
     {
@@ -255,6 +255,25 @@
           "source_id": "Q85806691",
           "imdb_id": "",
           "tmdb_id": "",
+          "status": "independent_metadata_lead_not_catalogued"
+        }
+      ],
+      "needs_attention": true,
+      "coverage_claim": "incomplete_evidence_only"
+    },
+    {
+      "name": "David Spade",
+      "priority": "established",
+      "movie_special_records": 4,
+      "tv_episode_review_leads": 0,
+      "youtube_review_candidates": 0,
+      "independent_unmatched_works": [
+        {
+          "title": "Saturday Night Live 50th Anniversary Special",
+          "source": "wikidata",
+          "source_id": "Q131806449",
+          "imdb_id": "tt35469118",
+          "tmdb_id": "1697420",
           "status": "independent_metadata_lead_not_catalogued"
         }
       ],
@@ -547,7 +566,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 15,
+      "youtube_review_candidates": 14,
       "independent_unmatched_works": [
         {
           "title": "JRE #1511 - Oliver Stone",
@@ -617,7 +636,7 @@
       "priority": "established",
       "movie_special_records": 10,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 34,
+      "youtube_review_candidates": 33,
       "independent_unmatched_works": [
         {
           "title": "All Things Comedy Live",
@@ -1660,7 +1679,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 6,
-      "youtube_review_candidates": 10,
+      "youtube_review_candidates": 13,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1677,16 +1696,6 @@
     },
     {
       "name": "Daniel Sloss",
-      "priority": "established",
-      "movie_special_records": 4,
-      "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
-      "independent_unmatched_works": [],
-      "needs_attention": false,
-      "coverage_claim": "incomplete_evidence_only"
-    },
-    {
-      "name": "David Spade",
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 0,
@@ -2090,7 +2099,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 22,
+      "youtube_review_candidates": 21,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2480,7 +2489,7 @@
       "priority": "established",
       "movie_special_records": 10,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 28,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2580,7 +2589,7 @@
       "priority": "select_underrated",
       "movie_special_records": 1,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 2,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

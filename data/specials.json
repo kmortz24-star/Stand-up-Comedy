@@ -5861,6 +5861,20 @@
     "original_language": "ru"
   },
   {
+    "id": "tt30820561",
+    "tmdb_id": 1229344,
+    "title": "Rachid Badouri: Les fleurs du tapis",
+    "performer": "Rachid Badouri",
+    "release_date": "2024-01-18",
+    "poster_path": "/atQ0uIMPmCBbBsBzzovRY7rFiIe.jpg",
+    "popularity": 0.2177,
+    "original_language": "fr",
+    "vote_average": 5.7,
+    "vote_count": 3,
+    "tags": [],
+    "last_checked": "2026-12-18"
+  },
+  {
     "id": "tt30841122",
     "tmdb_id": 1230147,
     "title": "Jenny Slate: Seasoned Professional",
@@ -22645,6 +22659,48 @@
     "vote_count": 3,
     "tags": [],
     "last_checked": "2026-11-24"
+  },
+  {
+    "id": "tmdb:1884373",
+    "tmdb_id": 1884373,
+    "title": "Ida Thorsted - Alderdommen Nu Til Dags",
+    "performer": null,
+    "release_date": "2026-04-17",
+    "poster_path": null,
+    "popularity": 0.0582,
+    "original_language": "da",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-18"
+  },
+  {
+    "id": "tmdb:1884384",
+    "tmdb_id": 1884384,
+    "title": "Pernille Rosengren - Skilsmissevoksen",
+    "performer": null,
+    "release_date": "2026-12-01",
+    "poster_path": "/ns55ppmQH5EAgFmtU5pdtA084QT.jpg",
+    "popularity": 0.097,
+    "original_language": "da",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-18"
+  },
+  {
+    "id": "tmdb:1885728",
+    "tmdb_id": 1885728,
+    "title": "Hans Teeuwen: De Laffe Verlosser",
+    "performer": "Hans Teeuwen",
+    "release_date": "",
+    "poster_path": null,
+    "popularity": 0.0,
+    "original_language": "nl",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-18"
   },
   {
     "id": "tt0808179",

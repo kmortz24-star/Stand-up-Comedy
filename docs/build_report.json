@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 199,
+    "Hidden Gems": 207,
     "Comedy Legends": 77,
     "Viral & Rising Comedians": 147,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 241,
-    "CD": 237,
-    "EFGHI": 195,
-    "J": 230,
+    "Comedians AB": 243,
+    "CD": 239,
+    "EFGHI": 196,
+    "J": 235,
     "KLM": 290,
-    "NOPQR": 223,
+    "NOPQR": 225,
     "STUVWXYZ": 225,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3085,
+  "total_unique_records": 3089,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1046,9 +1046,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1680,
+    "original_alphabetical_movies": 1681,
     "remaining_alphabetical_movies": 1344,
-    "unrated_movies_hidden": 336,
+    "unrated_movies_hidden": 337,
     "unrated_established_movies_kept": 149
   },
   "quality_cleanup": {
@@ -1069,8 +1069,8 @@
       "Comedy Central Presents": 286,
       "One Night Stand": 65,
       "Live at the Apollo": 136,
-      "Def Comedy Jam": 77,
       "Last Comic Standing": 102,
+      "Def Comedy Jam": 77,
       "Roast Battle": 21,
       "HBO Comedy Half Hour": 32,
       "The Standups": 18,
@@ -1112,8 +1112,8 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 142,
-      "hidden_gems_added": 169,
-      "alphabetical_full_specials_added": 297
+      "hidden_gems_added": 177,
+      "alphabetical_full_specials_added": 309
     }
   },
   "rankings": {
@@ -1220,7 +1220,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 809,
+    "known_non_english_source_records": 813,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,
