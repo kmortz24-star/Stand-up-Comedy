@@ -1,60 +1,60 @@
 {
   "metas": [
     {
-      "id": "tt0477021",
+      "id": "tt2129950",
       "type": "movie",
-      "name": "Jon Stewart: Unleavened",
-      "poster": "https://image.tmdb.org/t/p/w500/zDOMgv9JbboclmyTdbzbzJMPG5j.jpg",
-      "releaseInfo": "1996"
+      "name": "Carlos Mencia: New Territory",
+      "poster": "https://image.tmdb.org/t/p/w500/8fYP9wDNeVyVPgE0VFYGdxko1D6.jpg",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tt28741830",
+      "id": "tt22051744",
       "type": "movie",
-      "name": "Shane Gillis: Beautiful Dogs",
-      "poster": "https://image.tmdb.org/t/p/w500/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
+      "name": "Zarna Garg: One in a Billion",
+      "poster": "https://image.tmdb.org/t/p/w500/kZHF4QsTgoRcRWvEcv2i3tN8hLA.jpg",
       "releaseInfo": "2023"
     },
     {
-      "id": "tt2980086",
+      "id": "tt9618280",
       "type": "movie",
-      "name": "Ron White: A Little Unprofessional",
-      "poster": "https://image.tmdb.org/t/p/w500/9b81DMNNPI4oMiL2d8Up7G8mf0U.jpg",
-      "releaseInfo": "2012"
+      "name": "Ron Funches: Giggle Fit",
+      "poster": "https://image.tmdb.org/t/p/w500/rtXLWt30qgBeiRnRUD1xoWpa2bR.jpg",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tt6665988",
+      "id": "tt2113690",
       "type": "movie",
-      "name": "Roy Wood Jr.: Father Figure",
-      "poster": "https://image.tmdb.org/t/p/w500/lWF796wLTL3Qll9zDKMd6GyErqu.jpg",
-      "releaseInfo": "2017"
+      "name": "Jason Manford: Live",
+      "poster": "https://image.tmdb.org/t/p/w500/trTt5xWafj14lcqwSG3CGpMqzLL.jpg",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tt0180972",
+      "id": "tt27489745",
       "type": "movie",
-      "name": "Sam Kinison: Banned",
-      "poster": "https://image.tmdb.org/t/p/w500/daZjhSfB1BAT88wCEV2Tz5rmxZW.jpg",
-      "releaseInfo": "1990"
+      "name": "Hannah Gadsby: Something Special",
+      "poster": "https://image.tmdb.org/t/p/w500/yuL8xl9XA5RSqTx8RhmDeIin0U1.jpg",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tt8277710",
+      "id": "tt39338773",
       "type": "movie",
-      "name": "Micky Flanagan - An' Another Fing Live",
-      "poster": "https://image.tmdb.org/t/p/w500/lq85euQMEjQPR1c8HtRzoEGBw5Z.jpg",
-      "releaseInfo": "2017"
+      "name": "Mo Gilligan: In the Moment",
+      "poster": "https://image.tmdb.org/t/p/w500/4Q1E0rQlYfxiWByxvespMMk8TJc.jpg",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tt2309170",
+      "id": "tt38687274",
       "type": "movie",
-      "name": "Kathy Griffin: Seaman 1st Class",
-      "poster": "https://image.tmdb.org/t/p/w500/g2zNMsuIg6S4UpLUYNdpuCNzvMR.jpg",
-      "releaseInfo": "2012"
+      "name": "Lisa Ann Walter: It Was an Accident",
+      "poster": "https://image.tmdb.org/t/p/w500/4dtbgdKcKW6ahoKK3fn978TKFKY.jpg",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tt0092948",
+      "id": "tt0439784",
       "type": "movie",
-      "name": "Eddie Murphy Raw",
-      "poster": "https://image.tmdb.org/t/p/w500/irVU3PHIdg36Rh8tSKnKCdmHLEO.jpg",
-      "releaseInfo": "1987"
+      "name": "Ricky Gervais Live 2: Politics",
+      "poster": "https://image.tmdb.org/t/p/w500/lbsiIdFER9HuAhcTsr6MvfwZyvc.jpg",
+      "releaseInfo": "2004"
     },
     {
       "id": "tt32323282",
@@ -64,88 +64,74 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tt0305727",
+      "id": "tt2825716",
       "type": "movie",
-      "name": "Kevin James: Sweat the Small Stuff",
-      "poster": "https://image.tmdb.org/t/p/w500/qZhb6h7kOIpFvFUN0ylI0msmrAj.jpg",
-      "releaseInfo": "2001"
+      "name": "Simon Amstell: Numb - Live at the BBC",
+      "poster": "https://image.tmdb.org/t/p/w500/zARBaztCjtngzG0s8qLmKO5EGKP.jpg",
+      "releaseInfo": "2012"
     },
     {
-      "id": "tt39308444",
+      "id": "tt1511514",
       "type": "movie",
-      "name": "Hannah Berner: None of My Business",
-      "poster": "https://image.tmdb.org/t/p/w500/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg",
-      "releaseInfo": "2026"
+      "name": "Wanda Sykes: I'ma Be Me",
+      "poster": "https://image.tmdb.org/t/p/w500/oUAmhPJjdYvJX2vR2lDVsoCfVCw.jpg",
+      "releaseInfo": "2009"
     },
     {
-      "id": "tt19770866",
+      "id": "tt15456166",
       "type": "movie",
-      "name": "Sheng Wang: Sweet and Juicy",
-      "poster": "https://image.tmdb.org/t/p/w500/2MztxUClBbU3LTkmtmamkBA0nVv.jpg",
+      "name": "Shane Gillis: Live in Austin",
+      "poster": "https://image.tmdb.org/t/p/w500/hfp9MdtDSj8mVwCvEpWGtDLTE9W.jpg",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt2261735",
+      "type": "movie",
+      "name": "Kevin Nealon: Whelmed, But Not Overly",
+      "poster": "https://image.tmdb.org/t/p/w500/8YqscC1BUIi9rKn3muFBodyDWqH.jpg",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt18314220",
+      "type": "movie",
+      "name": "Jeff Foxworthy: The Good Old Days",
+      "poster": "https://image.tmdb.org/t/p/w500/muyYLEUR5cE9kllIguNxBdfgCxp.jpg",
       "releaseInfo": "2022"
     },
     {
-      "id": "tt39131664",
+      "id": "tt3500822",
       "type": "movie",
-      "name": "Kumail Nanjiani: Night Thoughts",
-      "poster": "https://image.tmdb.org/t/p/w500/qOvbKZHzBFQrmjmK9D0Lg7sz8co.jpg",
-      "releaseInfo": "2025"
+      "name": "Tom Segura: Completely Normal",
+      "poster": "https://image.tmdb.org/t/p/w500/hguiOqqFzYPwIIm6GZBjTAjiqzH.jpg",
+      "releaseInfo": "2014"
     },
     {
-      "id": "tt0285131",
+      "id": "tt11269704",
       "type": "movie",
-      "name": "Gallagher: The Maddest",
-      "poster": "https://image.tmdb.org/t/p/w500/frDKuWLEkmBlpPnZLcicYr1uSRP.jpg",
-      "releaseInfo": "1983"
+      "name": "Michelle Wolf: Joke Show",
+      "poster": "https://image.tmdb.org/t/p/w500/ntgpwM8Xnw2PcY3E1g2orqi4x7D.jpg",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tt11860624",
+      "id": "tt1369567",
       "type": "movie",
-      "name": "Michael McIntyre: Showman",
-      "poster": "https://image.tmdb.org/t/p/w500/gbw1UhjNyfQR9DGdXfDC81E6WAN.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt1388779",
-      "type": "movie",
-      "name": "Lee Evans: Big",
-      "poster": "https://image.tmdb.org/t/p/w500/yrbQf98j3kPTnCHBMr5XkeM3vQG.jpg",
+      "name": "Russell Peters: Red, White and Brown",
+      "poster": "https://image.tmdb.org/t/p/w500/845vKEUjyXZdYO6JhCBiWwZ6D83.jpg",
       "releaseInfo": "2008"
     },
     {
-      "id": "tt8880188",
+      "id": "tt6948354",
       "type": "movie",
-      "name": "Chris Porter: A Man From Kansas",
-      "poster": "https://image.tmdb.org/t/p/w500/sEVnH08nVphSB4qUzcV1hEOEdp6.jpg",
-      "releaseInfo": "2019"
+      "name": "Sarah Silverman: A Speck of Dust",
+      "poster": "https://image.tmdb.org/t/p/w500/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
+      "releaseInfo": "2017"
     },
     {
-      "id": "tt3552510",
+      "id": "tt3397430",
       "type": "movie",
-      "name": "Sean Lock: Purple Van Man",
-      "poster": "https://image.tmdb.org/t/p/w500/1AZJFINXgphliybGDrc8Dz6Sp0g.jpg",
+      "name": "Russell Brand: Messiah Complex",
+      "poster": "https://image.tmdb.org/t/p/w500/3vvigE3kZ1bteqOnDCqYJreonzJ.jpg",
       "releaseInfo": "2013"
-    },
-    {
-      "id": "tt7379330",
-      "type": "movie",
-      "name": "Tom Segura: Disgraceful",
-      "poster": "https://image.tmdb.org/t/p/w500/ll5QVhDsp6MbNWWZAGXc8vFu6Y9.jpg",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tt5069564",
-      "type": "movie",
-      "name": "John Mulaney: The Comeback Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/pzM9t33T2YUA7vaCb2GxaDrlTW1.jpg",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tt9861504",
-      "type": "movie",
-      "name": "Nate Bargatze: The Tennessee Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/cGGBMp1VD2LhfKsoQbFAoz4hFmv.jpg",
-      "releaseInfo": "2019"
     },
     {
       "id": "tt3833400",
@@ -155,60 +141,74 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tt0865538",
+      "id": "tt1625345",
       "type": "movie",
-      "name": "Wanda Sykes: Sick and Tired",
-      "poster": "https://image.tmdb.org/t/p/w500/sNigHLDKSE8uFCROA2be6Q1Mcin.jpg",
-      "releaseInfo": "2006"
+      "name": "Patrice O'Neal: Elephant in the Room",
+      "poster": "https://image.tmdb.org/t/p/w500/tSe60nA5St4AVfQqFgllTlw3nOu.jpg",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tt3354900",
+      "id": "tt15287352",
       "type": "movie",
-      "name": "Bill Bailey: Qualmpeddler",
-      "poster": "https://image.tmdb.org/t/p/w500/7ldMn3T6rhHQDs5usXofrOZFa5e.jpg",
-      "releaseInfo": "2013"
+      "name": "Drew Lynch: Concussed",
+      "poster": "https://image.tmdb.org/t/p/w500/mzSdqindHRh7E9luSiIB8OAyIh1.jpg",
+      "releaseInfo": "2021"
     },
     {
-      "id": "tt3596842",
+      "id": "tt0395474",
       "type": "movie",
-      "name": "Hannibal Buress: Live From Chicago",
-      "poster": "https://image.tmdb.org/t/p/w500/hBzr738c6RZMLErQnobfThKOj8i.jpg",
+      "name": "Bill Bailey: Part Troll",
+      "poster": "https://image.tmdb.org/t/p/w500/8uFIMLfqTubGq208haXYJfeTNW2.jpg",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt1002448",
+      "type": "movie",
+      "name": "Gilbert Gottfried: Dirty Jokes",
+      "poster": "https://image.tmdb.org/t/p/w500/eAEN2J13NEuz52uLmRyFdhfeAIu.jpg",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt5222724",
+      "type": "movie",
+      "name": "Jimmy Carr: Funny Business",
+      "poster": "https://image.tmdb.org/t/p/w500/2FIjVbiim46ir5r2PtXebz7d9tH.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt6209400",
+      "type": "movie",
+      "name": "Michael Che Matters",
+      "poster": "https://image.tmdb.org/t/p/w500/pr60Hn5pu5HMiHrj6xxC3ok1DY7.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt3041030",
+      "type": "movie",
+      "name": "Chris Porter: Ugly and Angry",
+      "poster": "https://image.tmdb.org/t/p/w500/8Zlmi9O1uZRWALvGgBAYmo0FYd5.jpg",
       "releaseInfo": "2014"
     },
     {
-      "id": "tt0876707",
+      "id": "tmdb:369133",
       "type": "movie",
-      "name": "Dave Chappelle: HBO Comedy Half-Hour",
-      "poster": "https://image.tmdb.org/t/p/w500/8aXELrq9TPeEbuN0lCk1rMI7Sh6.jpg",
-      "releaseInfo": "1998"
+      "name": "Roy Chubby Brown - Hangs up the Helmet Live",
+      "poster": "https://image.tmdb.org/t/p/w500/pkIcNhuZaEaJDOgYD47yh5iRFsD.jpg",
+      "releaseInfo": "2015"
     },
     {
-      "id": "tt7452682",
+      "id": "tt11168100",
       "type": "movie",
-      "name": "Jack Whitehall: Gets Around",
-      "poster": "https://image.tmdb.org/t/p/w500/l2DRZDqBFGAdSucJRrAsV4dFXfd.jpg",
-      "releaseInfo": "2014"
+      "name": "Seth Meyers: Lobby Baby",
+      "poster": "https://image.tmdb.org/t/p/w500/cOkN2Mfw76HkZRvS3kQqDeTqhrf.jpg",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tt4816108",
+      "id": "tt0399237",
       "type": "movie",
-      "name": "Christopher Titus: Angry Pursuit of Happiness",
-      "poster": "https://image.tmdb.org/t/p/w500/kWz549syT8BjLJmdm2ztHwicE4m.jpg",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tt12588160",
-      "type": "movie",
-      "name": "Jim Jefferies: Intolerant",
-      "poster": "https://image.tmdb.org/t/p/w500/h4lRLoaeISvLncMVwGt8BcecGIM.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt0292690",
-      "type": "movie",
-      "name": "Sinbad: Brain Damaged",
-      "poster": "https://image.tmdb.org/t/p/w500/2hXCWKRHuzox2NQxxylwrhr07vH.jpg",
-      "releaseInfo": "1991"
+      "name": "Ralphie May: Just Correct",
+      "poster": "https://image.tmdb.org/t/p/w500/oWqXdsC7jPUxgFnIzvzkGmiICJ0.jpg",
+      "releaseInfo": "2004"
     },
     {
       "id": "standupyt_o5s2xS1KPe4",
@@ -301,6 +301,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_hLg0gb_cZjw",
+      "type": "movie",
+      "name": "Offending the Audience Beforehand | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/hLg0gb_cZjw/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/hLg0gb_cZjw/hqdefault.jpg",
+      "description": "David Cross · 11 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_xz2S3cOTUPE",
       "type": "movie",
       "name": "Your Shoe Collection Is Ridiculous | David Cross | Stand-up Comedy [YouTube]",
@@ -379,15 +388,6 @@
       "poster": "https://i.ytimg.com/vi/Iya2A3PlsBI/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/Iya2A3PlsBI/hqdefault.jpg",
       "description": "David Cross · 11 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "standupyt_FIB3PLnUKGs",
-      "type": "movie",
-      "name": "Getting High Shouldn’t Get You Arrested | David Cross | Stand-up Comedy [YouTube]",
-      "poster": "https://i.ytimg.com/vi/FIB3PLnUKGs/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/FIB3PLnUKGs/hqdefault.jpg",
-      "description": "David Cross · 10 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     }
   ]

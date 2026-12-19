@@ -11,7 +11,7 @@
       "id": "tt50662545",
       "type": "movie",
       "name": "Gianmarco Soresi: God Forbid",
-      "poster": "https://image.tmdb.org/t/p/w500/347XhDSRu4BbCgRS7wjGHqvrFLM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -38,7 +38,7 @@
       "id": "tt50828463",
       "type": "movie",
       "name": "Nate Bargatze: Good for Nathan",
-      "poster": "https://image.tmdb.org/t/p/w500/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -56,6 +56,13 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1829246",
+      "type": "movie",
+      "name": "Ed Byrne: Tragedy Plus Time",
+      "poster": "https://image.tmdb.org/t/p/w500/yHhLOsubuKun9aQjVnFxH6v90s.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1827977",
       "type": "movie",
       "name": "Rory Scovel: Improvised in Brooklyn",
@@ -70,13 +77,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt49625485",
-      "type": "movie",
-      "name": "Janelle James: How Romantic",
-      "poster": "https://image.tmdb.org/t/p/w500/zjASMxUqsye6BKLbW78FA9d64Yy.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt50202569",
       "type": "movie",
       "name": "Gareth Reynolds: Why Aren't You Bigger?",
@@ -88,13 +88,6 @@
       "type": "movie",
       "name": "Mike Tyson: Return of the Mike",
       "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt46670803",
-      "type": "movie",
-      "name": "Zainab Johnson: Toxically Optimistic",
-      "poster": "https://image.tmdb.org/t/p/w500/45aRvdvuLz2mooiHAe3j1bCFfHL.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -345,6 +338,13 @@
       "type": "movie",
       "name": "Nikki Glaser: Good Girl",
       "poster": "https://image.tmdb.org/t/p/w500/aKPxBMJo1o3NNDetVDkvExbRlMC.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt41378543",
+      "type": "movie",
+      "name": "Ramy Youssef: In Love",
+      "poster": "https://image.tmdb.org/t/p/w500/5d3ZOUrlpTjV1WyH2IPovRVIF3I.jpg",
       "releaseInfo": "2026"
     }
   ]

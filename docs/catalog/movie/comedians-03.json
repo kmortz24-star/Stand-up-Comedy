@@ -28,6 +28,13 @@
       "releaseInfo": "2011"
     },
     {
+      "id": "tmdb:1829246",
+      "type": "movie",
+      "name": "Ed Byrne: Tragedy Plus Time",
+      "poster": "https://image.tmdb.org/t/p/w500/yHhLOsubuKun9aQjVnFxH6v90s.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "standupyt_Dmq-jl1xUU0",
       "type": "movie",
       "name": "Ed Byrne | Tragedy Plus Time (Full Comedy Special) [YouTube]",
@@ -348,13 +355,6 @@
       "type": "movie",
       "name": "Fahim Anwar: Intrusive Thoughts",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tt2153394",
-      "type": "movie",
-      "name": "Felipe Esparza: They're Not Gonna Laugh At You",
-      "poster": "https://image.tmdb.org/t/p/w500/syX4pOgH6CnS0mv5CICcagh52BN.jpg",
-      "releaseInfo": "2012"
     }
   ]
 }

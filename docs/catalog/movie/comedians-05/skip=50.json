@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1999192",
+      "type": "movie",
+      "name": "Kevin Hart: Laugh at My Pain",
+      "poster": "https://image.tmdb.org/t/p/w500/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
+      "releaseInfo": "2011"
+    },
+    {
       "id": "tt2609912",
       "type": "movie",
       "name": "Kevin Hart: Let Me Explain",
@@ -364,15 +371,6 @@
       "background": "https://i.ytimg.com/vi/nWLoF6vpnvk/hqdefault.jpg",
       "description": "Larry Dean · 60 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_THKrLSoTmBk",
-      "type": "movie",
-      "name": "Larry Dean | Fudnut (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/THKrLSoTmBk/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/THKrLSoTmBk/hqdefault.jpg",
-      "description": "Larry Dean · 52 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt11163014",
+      "type": "movie",
+      "name": "Mike Birbiglia: The New One",
+      "poster": "https://image.tmdb.org/t/p/w500/yEeLcZuwm9JDpqxXp4FeRCkVtp9.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tt29729075",
       "type": "movie",
       "name": "Mike Birbiglia: The Old Man and the Pool",
@@ -262,7 +269,7 @@
     {
       "id": "tmdb:1320407",
       "type": "movie",
-      "name": "Morgan Jay - Live at the Village.",
+      "name": "Morgan Jay - Live at the Village",
       "poster": "https://image.tmdb.org/t/p/w500/mfKncvPHnCzivBD9aW6DzcgPEUP.jpg",
       "releaseInfo": "2023"
     },

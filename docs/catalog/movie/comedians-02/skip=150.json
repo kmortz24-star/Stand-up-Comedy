@@ -4,7 +4,7 @@
       "id": "tt40544688",
       "type": "movie",
       "name": "David Cross: The End of the Beginning of the End",
-      "poster": "https://image.tmdb.org/t/p/w500/c666E13zMETRTwd2JAo8Asps9AQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/b4tbx25BsNdWTLMh9GOJLjBeDD6.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -86,6 +86,15 @@
       "poster": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
       "background": "https://i.ytimg.com/vi/tmMAip2P8AY/hqdefault.jpg",
       "description": "David Cross · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_yigLCEspOiA",
+      "type": "movie",
+      "name": "Marriage With an Expiration Date? | David Cross | Stand-up Comedy [YouTube]",
+      "poster": "https://i.ytimg.com/vi/yigLCEspOiA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/yigLCEspOiA/hqdefault.jpg",
+      "description": "David Cross · 64 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
     },
     {
@@ -388,13 +397,6 @@
       "name": "Don Rickles: Alive and Kicking",
       "poster": "https://image.tmdb.org/t/p/w500/bbBuYOQlsbroResbxadgaXqNeXK.jpg",
       "releaseInfo": "1972"
-    },
-    {
-      "id": "tt28267801",
-      "type": "movie",
-      "name": "Don Rickles Live Pine Knob Music Theatre",
-      "poster": "https://image.tmdb.org/t/p/w500/bcMLBkReBTPuJwzZ51SYjOZEECm.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

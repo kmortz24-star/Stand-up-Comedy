@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 207,
+    "Hidden Gems": 208,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 147,
+    "Viral & Rising Comedians": 156,
     "Roasts & Comedy Events": 68,
-    "Comedians AB": 243,
-    "CD": 239,
-    "EFGHI": 196,
+    "Comedians AB": 244,
+    "CD": 240,
+    "EFGHI": 199,
     "J": 235,
-    "KLM": 290,
-    "NOPQR": 225,
+    "KLM": 291,
+    "NOPQR": 226,
     "STUVWXYZ": 225,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3089,
+  "total_unique_records": 3093,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -600,11 +600,11 @@
       "performer": "$$$$$$",
       "release_date": "2026-10-26",
       "poster_path": "/kf634WmwAujFOlg7FZ7u6psmzwi.jpg",
-      "popularity": 1.099,
+      "popularity": 0.9358,
       "vote_average": 9.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-11-19",
+      "last_checked": "2026-12-19",
       "original_language": "en"
     },
     {
@@ -908,11 +908,11 @@
       "performer": "8",
       "release_date": "2020-06-12",
       "poster_path": "/yWlG3YHHwXvnKpGrbRRGk3vB8Ot.jpg",
-      "popularity": 0.4705,
+      "popularity": 0.5327,
       "vote_average": 7.327,
       "vote_count": 84,
       "tags": [],
-      "last_checked": "2026-11-19",
+      "last_checked": "2026-12-19",
       "original_language": "en"
     },
     {
@@ -1047,18 +1047,18 @@
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
     "original_alphabetical_movies": 1681,
-    "remaining_alphabetical_movies": 1344,
-    "unrated_movies_hidden": 337,
-    "unrated_established_movies_kept": 149
+    "remaining_alphabetical_movies": 1347,
+    "unrated_movies_hidden": 334,
+    "unrated_established_movies_kept": 146
   },
   "quality_cleanup": {
     "policy": "Hide weakly reviewed movies by non-established performers",
     "min_votes": 1,
     "rating_below": 6.5,
-    "low_rated_movies_hidden": 56,
-    "hidden_low_sample_1_to_4_votes": 49,
-    "hidden_5_plus_votes": 7,
-    "low_rated_established_movies_kept": 457,
+    "low_rated_movies_hidden": 58,
+    "hidden_low_sample_1_to_4_votes": 50,
+    "hidden_5_plus_votes": 8,
+    "low_rated_established_movies_kept": 463,
     "reversible": true,
     "tv_series_untouched": true
   },
@@ -1069,8 +1069,8 @@
       "Comedy Central Presents": 286,
       "One Night Stand": 65,
       "Live at the Apollo": 136,
-      "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
+      "Last Comic Standing": 102,
       "Roast Battle": 21,
       "HBO Comedy Half Hour": 32,
       "The Standups": 18,
@@ -1111,9 +1111,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 142,
-      "hidden_gems_added": 177,
-      "alphabetical_full_specials_added": 309
+      "viral_and_rising_added": 151,
+      "hidden_gems_added": 178,
+      "alphabetical_full_specials_added": 313
     }
   },
   "rankings": {
@@ -1198,29 +1198,29 @@
     "discovery": {
       "target": 15,
       "selected": 15,
-      "available_comedians": 117,
+      "available_comedians": 118,
       "selected_comedians": [
-        "Jack Whitehall",
-        "Joe Pera",
-        "Micky Flanagan",
+        "Henry Cho",
+        "Joan Rivers",
+        "Michelle Buteau",
         "Hank Green",
-        "Paul Mooney",
-        "Kevin Nealon",
+        "Paul F. Tompkins",
+        "Kevin Bridges",
         "Tiffany Haddish",
         "Adele Givens",
         "Zarna Garg",
-        "Mike Epps",
+        "Micky Flanagan",
+        "Margaret Cho",
         "Matteo Lane",
-        "Maz Jobrani",
         "Bryan Callen",
         "Zach Galifianakis",
-        "Jeff Foxworthy"
+        "Jeff Arcuri"
       ]
     }
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 813,
+    "known_non_english_source_records": 816,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

@@ -4,9 +4,9 @@
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
     "original_alphabetical_movies": 1681,
-    "remaining_alphabetical_movies": 1344,
-    "unrated_movies_hidden": 337,
-    "unrated_established_movies_kept": 149
+    "remaining_alphabetical_movies": 1347,
+    "unrated_movies_hidden": 334,
+    "unrated_established_movies_kept": 146
   },
   "hidden": [
     {
@@ -22,7 +22,7 @@
       "release_date": "2026-05-03"
     },
     {
-      "id": "tmdb:1822496",
+      "id": "tt51959111",
       "performer": "Abby Howells",
       "title": "Abby Howells: Welcome to My Dream",
       "release_date": "2026-11-12"
@@ -104,12 +104,6 @@
       "performer": "ALOK",
       "title": "Alok: Biology!",
       "release_date": "2024-12-18"
-    },
-    {
-      "id": "tmdb:1512768",
-      "performer": "An Evening with Dr. Katz",
-      "title": "An Evening with Dr. Katz: Live from the Comedy Central Stage",
-      "release_date": "2007-11-20"
     },
     {
       "id": "tmdb:1644580",
@@ -269,13 +263,13 @@
     },
     {
       "id": "tmdb:860479",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: Crazy Black Lady",
       "release_date": "2020-02-21"
     },
     {
       "id": "tt28092820",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob The Drag Queen: Woke Man in a Dress",
       "release_date": "2023-06-22"
     },
@@ -406,7 +400,7 @@
       "release_date": "2012-06-23"
     },
     {
-      "id": "tmdb:1769517",
+      "id": "tt51593926",
       "performer": "Charles Haycock",
       "title": "Charles Haycock: Freezer Baby",
       "release_date": "2026-05-21"
@@ -605,21 +599,15 @@
     },
     {
       "id": "tmdb:1354467",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "Drew Michael: 41 Minutes of Stand-Up",
       "release_date": ""
     },
     {
       "id": "tmdb:1097047",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "Drew Michael: Lovely",
       "release_date": "2013-05-17"
-    },
-    {
-      "id": "tmdb:1829246",
-      "performer": "Ed Byrne",
-      "title": "Ed Byrne: Tragedy Plus Time",
-      "release_date": "2026-11-17"
     },
     {
       "id": "tt50546388",
@@ -786,7 +774,7 @@
     {
       "id": "tt38974602",
       "performer": "Hazel Brugger",
-      "title": "Immer noch wach",
+      "title": "Hazel Brugger: Immer noch wach",
       "release_date": "2025-12-21"
     },
     {
@@ -886,12 +874,6 @@
       "release_date": "2025-06-20"
     },
     {
-      "id": "tt39221898",
-      "performer": "James Donald Forbes McCann",
-      "title": "James Donald Forbes McCann: Black Israelite",
-      "release_date": "2025-09-01"
-    },
-    {
       "id": "tt41115465",
       "performer": "Janeane Garofalo",
       "title": "Janeane Garofalo: With Further Ado",
@@ -904,7 +886,7 @@
       "release_date": "2024-12-18"
     },
     {
-      "id": "tmdb:1807435",
+      "id": "tt50921811",
       "performer": "Janine Harouni",
       "title": "Janine Harouni: Man'oushe",
       "release_date": "2026-10-25"
@@ -940,7 +922,7 @@
       "release_date": "1998-01-23"
     },
     {
-      "id": "tmdb:1223641",
+      "id": "tt33293260",
       "performer": "Jeff Scheen",
       "title": "Jeff Scheen: Only Weirdo",
       "release_date": "2023-12-27"
@@ -968,6 +950,12 @@
       "performer": "Jeremiah Watkins",
       "title": "Jeremiah Watkins: Crazy Pizza",
       "release_date": ""
+    },
+    {
+      "id": "tmdb:1717987",
+      "performer": "Jeremiah Watkins",
+      "title": "The Nightmare Heckler: A Crowd Work Documentary",
+      "release_date": "2026-06-07"
     },
     {
       "id": "tmdb:529703",
@@ -1139,13 +1127,13 @@
     },
     {
       "id": "tmdb:367345",
-      "performer": "Just For Laughs",
+      "performer": "Just for Laughs",
       "title": "Just for Laughs Stand Up, Vol. 2: On the Edge",
       "release_date": "2006-01-01"
     },
     {
       "id": "tmdb:456407",
-      "performer": "Just For Laughs",
+      "performer": "Just for Laughs",
       "title": "Just For Laughs: Working Class Comics",
       "release_date": "2009-01-01"
     },
@@ -1745,7 +1733,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy Chubby Brown",
+      "performer": "Roy 'Chubby' Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },
@@ -1924,12 +1912,6 @@
       "release_date": "2010-11-22"
     },
     {
-      "id": "tmdb:1717987",
-      "performer": "The Nightmare Heckler",
-      "title": "The Nightmare Heckler: A Crowd Work Documentary",
-      "release_date": "2026-06-07"
-    },
-    {
       "id": "tmdb:1647411",
       "performer": "The Noise Next Door",
       "title": "The Noise Next Door: Live",
@@ -2055,33 +2037,28 @@
     },
     {
       "id": "tt39930679",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "Ali Siddiq: Rugged"
     },
     {
       "id": "tmdb:1700724",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "Ali Siddiq: The Animated PTA Special"
     },
     {
       "id": "tt39378479",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "Ali Siddiq: Mondays"
     },
     {
       "id": "tmdb:1879261",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "ALI SIDDIQ: THE DOG"
     },
     {
       "id": "tt0777179",
       "performer": "Andy Kaufman",
       "title": "The 2nd Annual HBO Young Comedians Show"
-    },
-    {
-      "id": "tt42172944",
-      "performer": "Anjelah Johnson-Reyes",
-      "title": "Anjelah Johnson-Reyes: Ugly Baby"
     },
     {
       "id": "tt38711471",
@@ -2334,11 +2311,6 @@
       "title": "Gianmarco Soresi: Shelf Life Vol. 2"
     },
     {
-      "id": "tt50662545",
-      "performer": "Gianmarco Soresi",
-      "title": "Gianmarco Soresi: God Forbid"
-    },
-    {
       "id": "tt0666191",
       "performer": "Gilbert Gottfried",
       "title": "Gilbert Gottfried: Command Performance"
@@ -2384,11 +2356,6 @@
       "title": "Jake Johannsen: I Love You"
     },
     {
-      "id": "tt40444868",
-      "performer": "James Acaster",
-      "title": "James Acaster: Cinemagoers Welcome"
-    },
-    {
       "id": "tt1675303",
       "performer": "Jay Leno",
       "title": "The 1984 Los Angeles Comedy Competition With Host Jay Leno"
@@ -2397,11 +2364,6 @@
       "id": "tt10804678",
       "performer": "Jay Mohr",
       "title": "Jay Mohr: My Turn"
-    },
-    {
-      "id": "tmdb:1734155",
-      "performer": "Jeff Dunham",
-      "title": "Jeff Dunham: 250th Red, White, and Blue Birthday Special"
     },
     {
       "id": "tt34611113",
@@ -2457,6 +2419,11 @@
       "id": "tt1243465",
       "performer": "Kathy Griffin",
       "title": "Kathy Griffin: HBO Comedy Hour"
+    },
+    {
+      "id": "tmdb:1512768",
+      "performer": "Kathy Griffin",
+      "title": "An Evening with Dr. Katz: Live from the Comedy Central Stage"
     },
     {
       "id": "tmdb:1388426",
@@ -2541,17 +2508,12 @@
     {
       "id": "tmdb:1320407",
       "performer": "Morgan Jay",
-      "title": "Morgan Jay - Live at the Village."
+      "title": "Morgan Jay - Live at the Village"
     },
     {
       "id": "tmdb:1591324",
       "performer": "Myq Kaplan",
       "title": "Myq Kaplan - Rini"
-    },
-    {
-      "id": "tt50828463",
-      "performer": "Nate Bargatze",
-      "title": "Nate Bargatze: Good for Nathan"
     },
     {
       "id": "tt2161022",
@@ -2647,6 +2609,11 @@
       "id": "tmdb:1827977",
       "performer": "Rory Scovel",
       "title": "Rory Scovel: Improvised in Brooklyn"
+    },
+    {
+      "id": "tt51097729",
+      "performer": "Russell Brand",
+      "title": "Russell Brand: Brandemic"
     },
     {
       "id": "tmdb:87307",

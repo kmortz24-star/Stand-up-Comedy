@@ -165,6 +165,13 @@
       "releaseInfo": "2006"
     },
     {
+      "id": "tmdb:1512768",
+      "type": "movie",
+      "name": "An Evening with Dr. Katz: Live from the Comedy Central Stage",
+      "poster": "https://image.tmdb.org/t/p/w500/prif4V8QRefGiHQZfxRjTLpGMIZ.jpg",
+      "releaseInfo": "2007"
+    },
+    {
       "id": "tt1150945",
       "type": "movie",
       "name": "Kathy Griffin: Straight to Hell",
@@ -356,13 +363,6 @@
       "name": "Kevin Hart: Seriously Funny",
       "poster": "https://image.tmdb.org/t/p/w500/xzmEzbqIS52IhfN7InU2KsljY04.jpg",
       "releaseInfo": "2010"
-    },
-    {
-      "id": "tt1999192",
-      "type": "movie",
-      "name": "Kevin Hart: Laugh at My Pain",
-      "poster": "https://image.tmdb.org/t/p/w500/jk7C5sIDHSGiJjBQz6bmPNP1WOF.jpg",
-      "releaseInfo": "2011"
     }
   ]
 }

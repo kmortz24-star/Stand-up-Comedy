@@ -3,10 +3,10 @@
     "policy": "Hide weakly reviewed movies by non-established performers",
     "min_votes": 1,
     "rating_below": 6.5,
-    "low_rated_movies_hidden": 56,
-    "hidden_low_sample_1_to_4_votes": 49,
-    "hidden_5_plus_votes": 7,
-    "low_rated_established_movies_kept": 457,
+    "low_rated_movies_hidden": 58,
+    "hidden_low_sample_1_to_4_votes": 50,
+    "hidden_5_plus_votes": 8,
+    "low_rated_established_movies_kept": 463,
     "reversible": true,
     "tv_series_untouched": true
   },
@@ -155,15 +155,15 @@
       "id": "tt43626808",
       "performer": "Gavin Matts",
       "title": "Gavin Matts: present",
-      "votes": 1,
-      "rating": 5.0
+      "votes": 3,
+      "rating": 3.833
     },
     {
       "id": "tt37992733",
       "performer": "George Civeris",
       "title": "George Civeris: A Sense of Urgency",
-      "votes": 1,
-      "rating": 5.0
+      "votes": 2,
+      "rating": 5.5
     },
     {
       "id": "tt21459514",
@@ -206,6 +206,13 @@
       "title": "Janeane Garofalo: If I May",
       "votes": 6,
       "rating": 5.5
+    },
+    {
+      "id": "tt49625485",
+      "performer": "Janelle James",
+      "title": "Janelle James: How Romantic",
+      "votes": 7,
+      "rating": 5.786
     },
     {
       "id": "tt21327638",
@@ -292,6 +299,13 @@
       "rating": 5.0
     },
     {
+      "id": "tt42654471",
+      "performer": "Neil Patrick Harris",
+      "title": "Stamptown",
+      "votes": 4,
+      "rating": 5.625
+    },
+    {
       "id": "tt1670263",
       "performer": "On Location",
       "title": "On Location: Women of the Night II",
@@ -328,7 +342,7 @@
     },
     {
       "id": "tmdb:308643",
-      "performer": "Roy Chubby Brown",
+      "performer": "Roy 'Chubby' Brown",
       "title": "Roy Chubby Brown - Don't Get Fit Get Fat",
       "votes": 5,
       "rating": 6.2
@@ -397,11 +411,11 @@
       "rating": 2.0
     },
     {
-      "id": "tt42654471",
-      "performer": "Zach Zucker",
-      "title": "Stamptown",
-      "votes": 4,
-      "rating": 5.625
+      "id": "tt46670803",
+      "performer": "Zainab Johnson",
+      "title": "Zainab Johnson: Toxically Optimistic",
+      "votes": 3,
+      "rating": 5.167
     }
   ],
   "kept_established": [
@@ -409,15 +423,15 @@
       "id": "tt40224365",
       "performer": "Aaron Chen",
       "title": "Aaron Chen: Funny Garden",
-      "votes": 15,
-      "rating": 5.6
+      "votes": 16,
+      "rating": 5.469
     },
     {
       "id": "tt10376844",
       "performer": "Adam Devine",
       "title": "Adam Devine: Best Time of Our Lives",
-      "votes": 25,
-      "rating": 6.3
+      "votes": 27,
+      "rating": 6.333
     },
     {
       "id": "tt32508331",
@@ -470,14 +484,14 @@
     },
     {
       "id": "tt7962784",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "Ali Siddiq: It's Bigger Than These Bars",
       "votes": 5,
       "rating": 5.8
     },
     {
       "id": "tmdb:1720232",
-      "performer": "Ali Siddiq",
+      "performer": "ALI SIDDIQ",
       "title": "Ali Siddiq: My Father",
       "votes": 1,
       "rating": 6.0
@@ -486,8 +500,8 @@
       "id": "tt33350315",
       "performer": "Ali Wong",
       "title": "Ali Wong: Single Lady",
-      "votes": 40,
-      "rating": 6.4
+      "votes": 41,
+      "rating": 6.366
     },
     {
       "id": "tt8820178",
@@ -507,22 +521,22 @@
       "id": "tt4909348",
       "performer": "Amy Schumer",
       "title": "Amy Schumer: Live at the Apollo",
-      "votes": 71,
-      "rating": 5.8
+      "votes": 72,
+      "rating": 5.847
     },
     {
       "id": "tt9770590",
       "performer": "Amy Schumer",
       "title": "Amy Schumer: Growing",
-      "votes": 91,
-      "rating": 5.764
+      "votes": 92,
+      "rating": 5.712
     },
     {
       "id": "tt27791865",
       "performer": "Amy Schumer",
       "title": "Amy Schumer: Emergency Contact",
-      "votes": 26,
-      "rating": 5.1
+      "votes": 27,
+      "rating": 5.111
     },
     {
       "id": "tt0249355",
@@ -565,6 +579,13 @@
       "title": "Andrew Schulz: 4:4:1",
       "votes": 1,
       "rating": 5.0
+    },
+    {
+      "id": "tt42172944",
+      "performer": "Anjelah Johnson-Reyes",
+      "title": "Anjelah Johnson-Reyes: Ugly Baby",
+      "votes": 1,
+      "rating": 3.5
     },
     {
       "id": "tt4414858",
@@ -750,14 +771,14 @@
     },
     {
       "id": "tt7122106",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: Suspiciously Large Woman",
       "votes": 8,
       "rating": 5.625
     },
     {
       "id": "tt39367866",
-      "performer": "Bob the Drag Queen",
+      "performer": "Bob The Drag Queen",
       "title": "Bob the Drag Queen: This is Wild",
       "votes": 1,
       "rating": 6.0
@@ -780,8 +801,8 @@
       "id": "tt2226050",
       "performer": "Brian Posehn",
       "title": "Brian Posehn: The Fartist",
-      "votes": 17,
-      "rating": 6.4
+      "votes": 18,
+      "rating": 6.306
     },
     {
       "id": "tt5912600",
@@ -969,15 +990,15 @@
       "id": "tt8005338",
       "performer": "Chris Rock",
       "title": "Chris Rock: Tamborine",
-      "votes": 192,
-      "rating": 6.411
+      "votes": 193,
+      "rating": 6.409
     },
     {
       "id": "tt23571908",
       "performer": "Chris Rock",
       "title": "Chris Rock: Selective Outrage",
-      "votes": 167,
-      "rating": 6.138
+      "votes": 171,
+      "rating": 6.129
     },
     {
       "id": "tt1395034",
@@ -990,7 +1011,7 @@
       "id": "tt2523852",
       "performer": "Craig Ferguson",
       "title": "Craig Ferguson: I'm Here to Help",
-      "votes": 30,
+      "votes": 32,
       "rating": 6.1
     },
     {
@@ -1184,14 +1205,14 @@
     },
     {
       "id": "tt8563704",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "Drew Michael",
       "votes": 11,
       "rating": 5.9
     },
     {
       "id": "tt16153658",
-      "performer": "drew michael",
+      "performer": "Drew Michael",
       "title": "drew michael: red blue green",
       "votes": 9,
       "rating": 6.4
@@ -1223,6 +1244,13 @@
       "title": "Earthquake: Joke Telling Business",
       "votes": 7,
       "rating": 5.2
+    },
+    {
+      "id": "tmdb:1829246",
+      "performer": "Ed Byrne",
+      "title": "Ed Byrne: Tragedy Plus Time",
+      "votes": 2,
+      "rating": 3.75
     },
     {
       "id": "tt0435636",
@@ -1470,6 +1498,13 @@
       "rating": 4.6
     },
     {
+      "id": "tt50662545",
+      "performer": "Gianmarco Soresi",
+      "title": "Gianmarco Soresi: God Forbid",
+      "votes": 5,
+      "rating": 5.6
+    },
+    {
       "id": "tt0080790",
       "performer": "Gilda Radner",
       "title": "Gilda Live",
@@ -1501,15 +1536,15 @@
       "id": "tt31021953",
       "performer": "Hannah Berner",
       "title": "Hannah Berner: We Ride at Dawn",
-      "votes": 15,
-      "rating": 5.7
+      "votes": 16,
+      "rating": 5.406
     },
     {
       "id": "tt32368364",
       "performer": "Hannah Einbinder",
       "title": "Hannah Einbinder: Everything Must Go",
-      "votes": 20,
-      "rating": 6.05
+      "votes": 21,
+      "rating": 6.0
     },
     {
       "id": "tt5352432",
@@ -1585,8 +1620,8 @@
       "id": "tt11163008",
       "performer": "Iliza Shlesinger",
       "title": "Iliza Shlesinger: Unveiled",
-      "votes": 62,
-      "rating": 6.2
+      "votes": 63,
+      "rating": 6.198
     },
     {
       "id": "tt22074270",
@@ -1620,8 +1655,8 @@
       "id": "tt34581142",
       "performer": "James Acaster",
       "title": "James Acaster: Hecklers Welcome",
-      "votes": 26,
-      "rating": 6.3
+      "votes": 27,
+      "rating": 6.389
     },
     {
       "id": "tt33338916",
@@ -1648,8 +1683,8 @@
       "id": "tt45915205",
       "performer": "Jamie Foxx",
       "title": "Jamie Foxx: Take Care of Yourself",
-      "votes": 4,
-      "rating": 4.8
+      "votes": 8,
+      "rating": 5.125
     },
     {
       "id": "tt38641690",
@@ -1683,15 +1718,15 @@
       "id": "tt4209802",
       "performer": "Jeff Dunham",
       "title": "Jeff Dunham: All Over the Map",
-      "votes": 26,
-      "rating": 6.2
+      "votes": 27,
+      "rating": 6.167
     },
     {
       "id": "tt5038776",
       "performer": "Jeff Dunham",
       "title": "Jeff Dunham: Unhinged in Hollywood",
-      "votes": 31,
-      "rating": 6.387
+      "votes": 32,
+      "rating": 6.375
     },
     {
       "id": "tt0233973",
@@ -1753,8 +1788,8 @@
       "id": "tt12117854",
       "performer": "Jerry Seinfeld",
       "title": "Jerry Seinfeld: 23 Hours to Kill",
-      "votes": 122,
-      "rating": 6.225
+      "votes": 124,
+      "rating": 6.206
     },
     {
       "id": "tt35699057",
@@ -1837,15 +1872,15 @@
       "id": "tt15907298",
       "performer": "Jim Gaffigan",
       "title": "Jim Gaffigan: Comedy Monster",
-      "votes": 36,
-      "rating": 6.153
+      "votes": 42,
+      "rating": 5.988
     },
     {
       "id": "tt23648010",
       "performer": "Jim Jefferies",
       "title": "Jim Jefferies: High n' Dry",
-      "votes": 59,
-      "rating": 6.483
+      "votes": 60,
+      "rating": 6.458
     },
     {
       "id": "tt3234126",
@@ -1895,6 +1930,13 @@
       "title": "Jo Koy: In His Elements",
       "votes": 20,
       "rating": 5.75
+    },
+    {
+      "id": "tt39052963",
+      "performer": "Jo Koy",
+      "title": "Jo Koy: Blue in the Face",
+      "votes": 7,
+      "rating": 6.071
     },
     {
       "id": "tt7331748",
@@ -1977,8 +2019,8 @@
       "id": "tt37961067",
       "performer": "Jordan Jensen",
       "title": "Jordan Jensen: Take Me with You",
-      "votes": 15,
-      "rating": 6.3
+      "votes": 16,
+      "rating": 6.375
     },
     {
       "id": "tmdb:1694081",
@@ -2012,8 +2054,8 @@
       "id": "tt7738550",
       "performer": "Judd Apatow",
       "title": "Judd Apatow: The Return",
-      "votes": 91,
-      "rating": 6.236
+      "votes": 93,
+      "rating": 6.242
     },
     {
       "id": "tt0119207",
@@ -2028,6 +2070,13 @@
       "title": "Kate Berlant: Cinnamon in the Wind",
       "votes": 8,
       "rating": 5.8
+    },
+    {
+      "id": "tt46062767",
+      "performer": "Kate Berlant",
+      "title": "Kate Berlant: Parmesan",
+      "votes": 5,
+      "rating": 5.3
     },
     {
       "id": "tt26543834",
@@ -2061,8 +2110,8 @@
       "id": "tt38667192",
       "performer": "Kathy Griffin",
       "title": "Kathy Griffin: My Life on the PTSD-List",
-      "votes": 1,
-      "rating": 1.0
+      "votes": 2,
+      "rating": 5.0
     },
     {
       "id": "tt1323575",
@@ -2104,7 +2153,7 @@
       "performer": "Katt Williams",
       "title": "Katt Williams: The Last Report",
       "votes": 12,
-      "rating": 5.6
+      "rating": 5.583
     },
     {
       "id": "tt35585994",
@@ -2124,22 +2173,22 @@
       "id": "tt8466562",
       "performer": "Ken Jeong",
       "title": "Ken Jeong: You Complete Me, Ho",
-      "votes": 88,
-      "rating": 5.8
+      "votes": 90,
+      "rating": 5.783
     },
     {
       "id": "tt4669186",
       "performer": "Kevin Hart",
       "title": "Kevin Hart: What Now?",
-      "votes": 276,
-      "rating": 6.462
+      "votes": 277,
+      "rating": 6.449
     },
     {
       "id": "tt38948229",
       "performer": "Kevin Hart",
       "title": "Kevin Hart: Acting My Age",
-      "votes": 32,
-      "rating": 6.3
+      "votes": 33,
+      "rating": 6.303
     },
     {
       "id": "tmdb:425735",
@@ -2348,8 +2397,8 @@
       "id": "tt41376508",
       "performer": "Louis C.K.",
       "title": "Louis C.K.: Ridiculous",
-      "votes": 41,
-      "rating": 6.1
+      "votes": 44,
+      "rating": 6.216
     },
     {
       "id": "tt26931899",
@@ -2362,8 +2411,8 @@
       "id": "tt26453369",
       "performer": "Marc Maron",
       "title": "Marc Maron: From Bleak to Dark",
-      "votes": 21,
-      "rating": 6.1
+      "votes": 22,
+      "rating": 6.25
     },
     {
       "id": "tt0300274",
@@ -2481,14 +2530,14 @@
       "id": "tt29650142",
       "performer": "Matt Rife",
       "title": "Matt Rife: Natural Selection",
-      "votes": 47,
-      "rating": 6.1
+      "votes": 49,
+      "rating": 6.143
     },
     {
       "id": "tt38873883",
       "performer": "Matt Rife",
       "title": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
-      "votes": 16,
+      "votes": 17,
       "rating": 6.4
     },
     {
@@ -2600,8 +2649,8 @@
       "id": "tt46068179",
       "performer": "Mike Tyson",
       "title": "Mike Tyson: Return of the Mike",
-      "votes": 1,
-      "rating": 5.0
+      "votes": 5,
+      "rating": 4.9
     },
     {
       "id": "tt27241591",
@@ -2761,8 +2810,8 @@
       "id": "tt21379618",
       "performer": "Patton Oswalt",
       "title": "Patton Oswalt: We All Scream",
-      "votes": 22,
-      "rating": 5.9
+      "votes": 23,
+      "rating": 5.913
     },
     {
       "id": "tt0347752",
@@ -2810,8 +2859,8 @@
       "id": "tt0285893",
       "performer": "Peter Kay",
       "title": "Peter Kay: Live at the Top of the Tower",
-      "votes": 24,
-      "rating": 6.4
+      "votes": 25,
+      "rating": 6.38
     },
     {
       "id": "tt2117944",
@@ -2845,8 +2894,8 @@
       "id": "tt36421934",
       "performer": "Ralph Barbosa",
       "title": "Ralph Barbosa: Planet Bosa",
-      "votes": 4,
-      "rating": 2.5
+      "votes": 5,
+      "rating": 4.0
     },
     {
       "id": "tt1326167",
@@ -2957,7 +3006,7 @@
       "id": "tt1156072",
       "performer": "Rodney Carrington",
       "title": "Rodney Carrington: Live at the Majestic",
-      "votes": 4,
+      "votes": 5,
       "rating": 6.1
     },
     {
@@ -2971,8 +3020,8 @@
       "id": "tt7582798",
       "performer": "Rodney Carrington",
       "title": "Rodney Carrington: Here Comes the Truth",
-      "votes": 6,
-      "rating": 4.6
+      "votes": 7,
+      "rating": 4.786
     },
     {
       "id": "tt0148538",
@@ -3025,14 +3074,14 @@
     },
     {
       "id": "tt1692221",
-      "performer": "RUSSELL BRAND",
+      "performer": "Russell Brand",
       "title": "Russell Brand: Scandalous",
       "votes": 14,
       "rating": 5.3
     },
     {
       "id": "tt9349942",
-      "performer": "RUSSELL BRAND",
+      "performer": "Russell Brand",
       "title": "RUSSELL BRAND: RE:BIRTH",
       "votes": 36,
       "rating": 6.4
@@ -3118,7 +3167,7 @@
       "id": "tt27443713",
       "performer": "Sarah Silverman",
       "title": "Sarah Silverman: Someone You Love",
-      "votes": 32,
+      "votes": 33,
       "rating": 6.0
     },
     {
@@ -3160,8 +3209,8 @@
       "id": "tt33749189",
       "performer": "Seth Meyers",
       "title": "Seth Meyers: Dad Man Walking",
-      "votes": 20,
-      "rating": 6.4
+      "votes": 21,
+      "rating": 6.381
     },
     {
       "id": "tt36933778",
@@ -3232,6 +3281,13 @@
       "title": "Stavros Halkias: Fat Rascal",
       "votes": 11,
       "rating": 5.8
+    },
+    {
+      "id": "tt41975820",
+      "performer": "Stavros Halkias",
+      "title": "Stavros Halkias: Uncle Stav",
+      "votes": 14,
+      "rating": 6.429
     },
     {
       "id": "tt36999013",
@@ -3328,8 +3384,8 @@
       "id": "tt48933405",
       "performer": "Theo Von",
       "title": "Theo Von: I'm Doing Fine",
-      "votes": 2,
-      "rating": 2.5
+      "votes": 5,
+      "rating": 4.4
     },
     {
       "id": "tt8342946",
@@ -3440,8 +3496,8 @@
       "id": "tt43339083",
       "performer": "Tony Hinchcliffe",
       "title": "Tony Hinchcliffe: Man of the People",
-      "votes": 7,
-      "rating": 5.3
+      "votes": 8,
+      "rating": 5.5
     },
     {
       "id": "tt1772407",
@@ -3531,8 +3587,8 @@
       "id": "tt1659261",
       "performer": "Whitney Cummings",
       "title": "Whitney Cummings: Money Shot",
-      "votes": 29,
-      "rating": 6.2
+      "votes": 31,
+      "rating": 6.242
     },
     {
       "id": "tt3794552",
