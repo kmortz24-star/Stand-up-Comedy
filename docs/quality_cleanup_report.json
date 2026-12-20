@@ -6,7 +6,7 @@
     "low_rated_movies_hidden": 58,
     "hidden_low_sample_1_to_4_votes": 50,
     "hidden_5_plus_votes": 8,
-    "low_rated_established_movies_kept": 463,
+    "low_rated_established_movies_kept": 464,
     "reversible": true,
     "tv_series_untouched": true
   },
@@ -1205,14 +1205,14 @@
     },
     {
       "id": "tt8563704",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael",
       "votes": 11,
       "rating": 5.9
     },
     {
       "id": "tt16153658",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "drew michael: red blue green",
       "votes": 9,
       "rating": 6.4
@@ -2675,7 +2675,7 @@
     },
     {
       "id": "tt1144913",
-      "performer": "Mo'nique",
+      "performer": "Mo'Nique",
       "title": "Mo'nique: I Coulda Been Your Cellmate",
       "votes": 5,
       "rating": 6.2
@@ -2933,6 +2933,13 @@
       "rating": 6.1
     },
     {
+      "id": "tt53223165",
+      "performer": "Rhod Gilbert",
+      "title": "Rhod Gilbert & The Giant Grapefruit Live",
+      "votes": 2,
+      "rating": 6.0
+    },
+    {
       "id": "tt2339613",
       "performer": "Rhys Darby",
       "title": "Rhys Darby Live - Imagine That!",
@@ -3074,14 +3081,14 @@
     },
     {
       "id": "tt1692221",
-      "performer": "Russell Brand",
+      "performer": "RUSSELL BRAND",
       "title": "Russell Brand: Scandalous",
       "votes": 14,
       "rating": 5.3
     },
     {
       "id": "tt9349942",
-      "performer": "Russell Brand",
+      "performer": "RUSSELL BRAND",
       "title": "RUSSELL BRAND: RE:BIRTH",
       "votes": 36,
       "rating": 6.4

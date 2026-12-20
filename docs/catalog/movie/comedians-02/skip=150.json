@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt9547338",
+      "type": "movie",
+      "name": "David Cross: Oh Come On",
+      "poster": "https://image.tmdb.org/t/p/w500/2enmf2mffXRFzzJ0ExDGu3i1vRG.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt31512903",
+      "type": "movie",
+      "name": "David Cross: Worst Daddy in the World",
+      "poster": "https://image.tmdb.org/t/p/w500/a6R8pizZUzCVMGF4eyX1o1DxJRZ.jpg",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tt40544688",
       "type": "movie",
       "name": "David Cross: The End of the Beginning of the End",
@@ -383,20 +397,6 @@
       "name": "D.L. Hughley: Contrarian",
       "poster": "https://image.tmdb.org/t/p/w500/oa86wKpThSQu2yVQNofpdwuLZRp.jpg",
       "releaseInfo": "2018"
-    },
-    {
-      "id": "tt37610597",
-      "type": "movie",
-      "name": "Dom Irrera: Live from Las Vegas",
-      "poster": "https://image.tmdb.org/t/p/w500/j0OJAusYw5zqtfWKsocQmgBqroW.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt1071280",
-      "type": "movie",
-      "name": "Don Rickles: Alive and Kicking",
-      "poster": "https://image.tmdb.org/t/p/w500/bbBuYOQlsbroResbxadgaXqNeXK.jpg",
-      "releaseInfo": "1972"
     }
   ]
 }

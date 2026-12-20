@@ -22051,11 +22051,11 @@
     "performer": "Tristan Lucas",
     "release_date": "2026-11-27",
     "poster_path": "/oSUyfA12KNTZ0weAlirUjM0ZuLJ.jpg",
-    "popularity": 0.0388,
+    "popularity": 0.5232,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-20",
     "original_language": "fr"
   },
   {
@@ -22393,6 +22393,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-03"
+  },
+  {
+    "id": "tt53223165",
+    "tmdb_id": 1857823,
+    "title": "Rhod Gilbert & The Giant Grapefruit Live",
+    "performer": "Rhod Gilbert",
+    "release_date": "2026-12-07",
+    "poster_path": "/peOXfG8FPAii3nBP7i1a33sxMlk.jpg",
+    "popularity": 0.1818,
+    "original_language": "en",
+    "vote_average": 6.0,
+    "vote_count": 2,
+    "tags": [],
+    "last_checked": "2026-12-20"
   },
   {
     "id": "tmdb:1858405",

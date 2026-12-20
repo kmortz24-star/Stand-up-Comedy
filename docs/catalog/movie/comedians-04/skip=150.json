@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1340588",
+      "type": "movie",
+      "name": "Jo Koy: Don't Make Him Angry",
+      "poster": "https://image.tmdb.org/t/p/w500/WMCMEi2BqfIrjSwunc1cew3cH6.jpg",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tt2380029",
       "type": "movie",
       "name": "Jo Koy: Lights Out",
@@ -364,13 +371,6 @@
       "name": "John Mulaney: The Comeback Kid",
       "poster": "https://image.tmdb.org/t/p/w500/pzM9t33T2YUA7vaCb2GxaDrlTW1.jpg",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tt8271714",
-      "type": "movie",
-      "name": "John Mulaney: Kid Gorgeous at Radio City",
-      "poster": "https://image.tmdb.org/t/p/w500/fERO7sktbElVbGS1SGDKzQJWxtn.jpg",
-      "releaseInfo": "2018"
     }
   ]
 }
