@@ -4,20 +4,20 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 213,
+    "Hidden Gems": 215,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 156,
+    "Viral & Rising Comedians": 165,
     "Roasts & Comedy Events": 68,
     "Comedians AB": 244,
-    "CD": 242,
+    "CD": 244,
     "EFGHI": 200,
-    "J": 236,
+    "J": 237,
     "KLM": 291,
-    "NOPQR": 227,
+    "NOPQR": 228,
     "STUVWXYZ": 227,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3094,
+  "total_unique_records": 3096,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -26,12 +26,12 @@
       "performer": null,
       "release_date": "",
       "poster_path": null,
-      "popularity": 0.0229,
+      "popularity": 0.0524,
       "original_language": "en",
       "vote_average": 9.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tt0788010",
@@ -82,12 +82,12 @@
       "performer": null,
       "release_date": "2022-08-08",
       "poster_path": "/mvkOxHKuSd6mPhLwBhP5OgfxTGP.jpg",
-      "popularity": 0.0881,
+      "popularity": 0.1187,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tt27861034",
@@ -124,12 +124,12 @@
       "performer": null,
       "release_date": "2023-08-28",
       "poster_path": null,
-      "popularity": 0.0,
+      "popularity": 0.0149,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tmdb:1171683",
@@ -138,12 +138,12 @@
       "performer": null,
       "release_date": "2023-08-09",
       "poster_path": null,
-      "popularity": 0.0194,
+      "popularity": 0.0125,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tmdb:1177331",
@@ -194,12 +194,12 @@
       "performer": null,
       "release_date": "2023-12-07",
       "poster_path": "/pFAAb18LpI0sDEAc9TTnIk0UHmV.jpg",
-      "popularity": 0.005,
+      "popularity": 0.0312,
       "original_language": "en",
       "vote_average": 6.0,
       "vote_count": 1,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tmdb:1238006",
@@ -228,6 +228,20 @@
       "tags": [],
       "last_checked": "2026-12-17",
       "original_language": "en"
+    },
+    {
+      "id": "tmdb:1308981",
+      "tmdb_id": 1308981,
+      "title": "Nick Doody vs The Debonair Assassin",
+      "performer": null,
+      "release_date": "2016-09-16",
+      "poster_path": "/cGxhuSmG7VrpPzLvzn0s1S5R5rj.jpg",
+      "popularity": 0.0917,
+      "original_language": "en",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "tags": [],
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tt32731775",
@@ -432,12 +446,12 @@
       "performer": null,
       "release_date": "2025-04-01",
       "poster_path": "/cJImk3FrRKdAMZ6jhbyKOsdng5m.jpg",
-      "popularity": 0.3844,
+      "popularity": 0.4766,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tmdb:1562039",
@@ -754,12 +768,12 @@
       "performer": null,
       "release_date": "2006-06-06",
       "poster_path": "/qktbZnfIVr744stggNMdlyiK8mm.jpg",
-      "popularity": 0.0265,
+      "popularity": 0.0066,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tt2949984",
@@ -838,12 +852,12 @@
       "performer": null,
       "release_date": "2010-05-21",
       "poster_path": "/nqOAP5dE8iXMuTra7YsMCClzNek.jpg",
-      "popularity": 0.7478,
+      "popularity": 0.5013,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "tt6760518",
@@ -1046,9 +1060,9 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1682,
+    "original_alphabetical_movies": 1683,
     "remaining_alphabetical_movies": 1348,
-    "unrated_movies_hidden": 334,
+    "unrated_movies_hidden": 335,
     "unrated_established_movies_kept": 146
   },
   "quality_cleanup": {
@@ -1111,9 +1125,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 151,
-      "hidden_gems_added": 183,
-      "alphabetical_full_specials_added": 319
+      "viral_and_rising_added": 160,
+      "hidden_gems_added": 185,
+      "alphabetical_full_specials_added": 323
     }
   },
   "rankings": {
@@ -1129,21 +1143,21 @@
       "selected": 15,
       "available_comedians": 32,
       "selected_comedians": [
-        "Amy Schumer",
-        "Kevin Hart",
-        "Gabriel Iglesias",
-        "Bill Burr",
         "Shane Gillis",
-        "Chris Rock",
-        "Dave Chappelle",
-        "Jerry Seinfeld",
-        "Jim Gaffigan",
-        "Louis C.K.",
-        "Taylor Tomlinson",
-        "Trevor Noah",
         "Katt Williams",
+        "Adam Sandler",
+        "Amy Schumer",
+        "Jim Gaffigan",
+        "Trevor Noah",
+        "Chelsea Handler",
         "Seth Meyers",
-        "John Mulaney"
+        "Kevin Hart",
+        "John Mulaney",
+        "Chris Rock",
+        "Whitney Cummings",
+        "Ali Wong",
+        "Tom Segura",
+        "Louis C.K."
       ],
       "not_yet_indexed": []
     },
@@ -1152,21 +1166,21 @@
       "selected": 15,
       "available_comedians": 48,
       "selected_comedians": [
-        "Joe List",
-        "Chelsea Peretti",
-        "Dan Soder",
+        "Gary Owen",
         "Big Jay Oakerson",
-        "Stavros Halkias",
-        "Jessica Kirson",
-        "David Spade",
-        "Iliza Shlesinger",
-        "Neal Brennan",
+        "Bobby Lee",
+        "Joe DeRosa",
+        "Judah Friedlander",
+        "Nick Kroll",
+        "Dusty Slay",
         "Tom Papa",
-        "Theo Von",
-        "Jeff Ross",
-        "Demetri Martin",
-        "Nikki Glaser",
-        "Pete Holmes"
+        "Jimmy O. Yang",
+        "Dan Soder",
+        "Moshe Kasher",
+        "Matt Rife",
+        "Ari Shaffir",
+        "Daniel Tosh",
+        "Hannibal Buress"
       ],
       "not_yet_indexed": []
     },
@@ -1175,21 +1189,21 @@
       "selected": 15,
       "available_comedians": 50,
       "selected_comedians": [
-        "Paul Reiser",
-        "Lewis Black",
-        "Patrice O'Neal",
-        "Joe Rogan",
-        "Brian Regan",
-        "Eddie Murphy",
-        "Tracy Morgan",
-        "Jeff Dunham",
-        "Norm Macdonald",
-        "Richard Pryor",
-        "Dom Irrera",
-        "Andrew Dice Clay",
-        "Steven Wright",
+        "Lee Mack",
+        "Jim Norton",
+        "Rodney Carrington",
+        "Bob Saget",
+        "George Lopez",
+        "Denis Leary",
         "Nick Swardson",
-        "Denis Leary"
+        "Andrew Dice Clay",
+        "Craig Ferguson",
+        "Ron White",
+        "Lisa Lampanelli",
+        "Jim Breuer",
+        "Dane Cook",
+        "Eddie Izzard",
+        "Brian Regan"
       ],
       "not_yet_indexed": [
         "Rich Vos"
@@ -1200,21 +1214,21 @@
       "selected": 15,
       "available_comedians": 118,
       "selected_comedians": [
-        "Henry Cho",
-        "Joan Rivers",
-        "Michelle Buteau",
-        "Hank Green",
-        "Paul F. Tompkins",
-        "Kevin Bridges",
+        "Rory Scovel",
+        "Dylan Moran",
+        "Mike Epps",
+        "D.L. Hughley",
+        "Brett Goldstein",
         "Tiffany Haddish",
-        "Adele Givens",
-        "Zarna Garg",
-        "Micky Flanagan",
-        "Margaret Cho",
-        "Matteo Lane",
+        "Stephen Merchant",
         "Bryan Callen",
-        "Zach Galifianakis",
-        "Jeff Arcuri"
+        "Hank Green",
+        "Michael McIntyre",
+        "Frankie Boyle",
+        "Tim Minchin",
+        "Christopher Titus",
+        "Todd Barry",
+        "Marcello Hernández"
       ]
     }
   },

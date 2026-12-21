@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt1646887",
+      "type": "movie",
+      "name": "David Cross: Bigger and Blackerer",
+      "poster": "https://image.tmdb.org/t/p/w500/feEi9S3Y4xJFLFEcbsLx4we33lF.jpg",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt5943936",
+      "type": "movie",
+      "name": "David Cross: Making America Great Again",
+      "poster": "https://image.tmdb.org/t/p/w500/56PQtVg4SGhttbMBPHJobCWQEXJ.jpg",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tt9547338",
       "type": "movie",
       "name": "David Cross: Oh Come On",
@@ -383,20 +397,6 @@
       "name": "D.L. Hughley: Reset",
       "poster": "https://image.tmdb.org/t/p/w500/gZPYMpChNJQ2dswh8veKHoW2WXo.jpg",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tt3589494",
-      "type": "movie",
-      "name": "D.L. Hughley: Clear",
-      "poster": "https://image.tmdb.org/t/p/w500/10jrkEnT2TutZolYOeRr0nKjD7C.jpg",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tt8426270",
-      "type": "movie",
-      "name": "D.L. Hughley: Contrarian",
-      "poster": "https://image.tmdb.org/t/p/w500/oa86wKpThSQu2yVQNofpdwuLZRp.jpg",
-      "releaseInfo": "2018"
     }
   ]
 }
