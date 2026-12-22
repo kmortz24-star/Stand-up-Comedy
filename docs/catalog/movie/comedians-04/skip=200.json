@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt5069564",
+      "type": "movie",
+      "name": "John Mulaney: The Comeback Kid",
+      "poster": "https://image.tmdb.org/t/p/w500/pzM9t33T2YUA7vaCb2GxaDrlTW1.jpg",
+      "releaseInfo": "2015"
+    },
+    {
       "id": "tt8271714",
       "type": "movie",
       "name": "John Mulaney: Kid Gorgeous at Radio City",
@@ -119,6 +126,15 @@
       "background": "https://i.ytimg.com/vi/c-iW-bLBiEU/hqdefault.jpg",
       "description": "Josh Edelman · 44 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "standupyt_ai_ygtk94_M",
+      "type": "movie",
+      "name": "Josh Glanc | Vrooom Vrooom (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/ai_ygtk94_M/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/ai_ygtk94_M/hqdefault.jpg",
+      "description": "Josh Glanc · 48 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
     },
     {
       "id": "standupyt_tYfwv2HZfr8",

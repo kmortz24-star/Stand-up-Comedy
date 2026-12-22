@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0815456",
+      "type": "movie",
+      "name": "Jim Gaffigan: Beyond the Pale",
+      "poster": "https://image.tmdb.org/t/p/w500/wY49QXYWm6tnVNPItjPxtQThAxv.jpg",
+      "releaseInfo": "2006"
+    },
+    {
       "id": "tt1390471",
       "type": "movie",
       "name": "Jim Gaffigan: King Baby",
@@ -354,15 +361,6 @@
       "name": "Jimmy O. Yang: Guess How Much?",
       "poster": "https://image.tmdb.org/t/p/w500/cFAFtCrSb9JzxmUhP9SLC7hV1be.jpg",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "standupyt_20GirBFBbv4",
-      "type": "movie",
-      "name": "Jimmy Shin | Wok This Way (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/20GirBFBbv4/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/20GirBFBbv4/hqdefault.jpg",
-      "description": "Jimmy Shin · 45 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
     }
   ]
 }

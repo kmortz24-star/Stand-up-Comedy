@@ -7,9 +7,9 @@
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 28,
     "unmatched_work_leads": 58,
-    "catalog_movie_records": 3096,
+    "catalog_movie_records": 3097,
     "tv_review_leads": 3299,
-    "youtube_review_candidates": 1577
+    "youtube_review_candidates": 1609
   },
   "comedians": [
     {
@@ -37,7 +37,7 @@
       "priority": "established",
       "movie_special_records": 0,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 1,
       "independent_unmatched_works": [],
       "needs_attention": true,
       "coverage_claim": "incomplete_evidence_only"
@@ -47,7 +47,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 5,
       "independent_unmatched_works": [
         {
           "title": "The Fartist",
@@ -331,7 +331,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 4,
+      "youtube_review_candidates": 5,
       "independent_unmatched_works": [
         {
           "title": "Do You Believe in Gosh?",
@@ -2129,7 +2129,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 5,
+      "youtube_review_candidates": 4,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2539,7 +2539,7 @@
       "priority": "established",
       "movie_special_records": 15,
       "tv_episode_review_leads": 3,
-      "youtube_review_candidates": 32,
+      "youtube_review_candidates": 37,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

@@ -229,6 +229,12 @@
       "releaseInfo": "1990"
     },
     {
+      "id": "tmdb:1886764",
+      "type": "movie",
+      "name": "The Roast of Linus Sebastian",
+      "poster": "https://image.tmdb.org/t/p/w500/cdjxM8E0ocsclhuaKnyIsxCy7Q1.jpg"
+    },
+    {
       "id": "tt8075256",
       "type": "movie",
       "name": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life",
@@ -339,13 +345,6 @@
       "name": "Dave Attell's Insomniac Tour: Uncensored!",
       "poster": "https://image.tmdb.org/t/p/w500/4EXnMe1daIgpO9VC15qwcmkRw2h.jpg",
       "releaseInfo": "2005"
-    },
-    {
-      "id": "tt0332720",
-      "type": "movie",
-      "name": "The Original Latin Kings of Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/9vO1cHD0zOxFhWrZ82TxQ5ej3TB.jpg",
-      "releaseInfo": "2002"
     }
   ]
 }

@@ -21883,11 +21883,11 @@
     "performer": "Gareth Reynolds",
     "release_date": "2026-11-10",
     "poster_path": "/lHnkaBYAA3KdqAyPR2fgKWrGlWp.jpg",
-    "popularity": 0.2417,
+    "popularity": 0.2617,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-22",
+    "last_checked": "2026-12-22",
     "original_language": "en"
   },
   {
@@ -21981,11 +21981,11 @@
     "performer": "Chad Daniels",
     "release_date": "2026-11-19",
     "poster_path": "/vdhEItUnLOn38iBfzHZpUbR7ZpW.jpg",
-    "popularity": 0.0533,
+    "popularity": 0.2221,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-22",
+    "last_checked": "2026-12-22",
     "original_language": "en"
   },
   {
@@ -22051,11 +22051,11 @@
     "performer": "Dustin Nickerson",
     "release_date": "2026-11-19",
     "poster_path": "/5mCtlSk7vC3EI9V3P1cQk943aRu.jpg",
-    "popularity": 0.0845,
+    "popularity": 0.1191,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-22",
+    "last_checked": "2026-12-22",
     "original_language": "en"
   },
   {
@@ -22143,17 +22143,17 @@
     "original_language": "fa"
   },
   {
-    "id": "tmdb:1837248",
+    "id": "tt52569868",
     "tmdb_id": 1837248,
     "title": "Gabriel Iglesias: Lone Star Fluffy",
     "performer": "Gabriel Iglesias",
     "release_date": "2026-12-24",
     "poster_path": "/kZpPVfPFPVl83ucJz3qGzf49WRK.jpg",
-    "popularity": 0.0,
+    "popularity": 0.5903,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-22",
+    "last_checked": "2026-12-22",
     "original_language": "en"
   },
   {
@@ -22583,12 +22583,12 @@
     "performer": null,
     "release_date": "2026-12-11",
     "poster_path": "/2OHtYz3LUjKPWcl0h6YqZErA2jq.jpg",
-    "popularity": 0.3097,
+    "popularity": 0.397,
     "original_language": "es",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-15"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "tmdb:1874474",
@@ -22757,6 +22757,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-19"
+  },
+  {
+    "id": "tmdb:1886764",
+    "tmdb_id": 1886764,
+    "title": "The Roast of Linus Sebastian",
+    "performer": null,
+    "release_date": "",
+    "poster_path": "/cdjxM8E0ocsclhuaKnyIsxCy7Q1.jpg",
+    "popularity": 0.0583,
+    "original_language": "en",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-22"
   },
   {
     "id": "tmdb:1887765",

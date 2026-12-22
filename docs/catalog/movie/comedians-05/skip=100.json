@@ -101,6 +101,15 @@
       "releaseInfo": "2010"
     },
     {
+      "id": "standupyt_wMkw6DYdJRU",
+      "type": "movie",
+      "name": "Lenny Schmidt | Fire Sign! (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/wMkw6DYdJRU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/wMkw6DYdJRU/hqdefault.jpg",
+      "description": "Lenny Schmidt · 53 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt29712087",
       "type": "movie",
       "name": "Leo Reich: Literally Who Cares?!",
@@ -348,13 +357,6 @@
       "name": "Louis C.K.: Shameless",
       "poster": "https://image.tmdb.org/t/p/w500/kSAKi7kvolRwrV5vGM5aMLdhYnX.jpg",
       "releaseInfo": "2007"
-    },
-    {
-      "id": "tt1190722",
-      "type": "movie",
-      "name": "Louis C.K.: Chewed Up",
-      "poster": "https://image.tmdb.org/t/p/w500/jJpTrCHb4ETP2zzjA5RQgJHBxed.jpg",
-      "releaseInfo": "2008"
     }
   ]
 }

@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "tt36744239",
+      "type": "movie",
+      "name": "Arnez J: Not Gonna Stop",
+      "poster": "https://image.tmdb.org/t/p/w500/b4MfFig1m5o1dGkag86YWn9ajkr.jpg"
+    },
+    {
       "id": "tt2631472",
       "type": "movie",
       "name": "Arnez J: Racially Motivated",
@@ -356,13 +362,6 @@
       "name": "Bill Burr: Live at Red Rocks",
       "poster": "https://image.tmdb.org/t/p/w500/w3VmDVhgVq8c9lWNkMzsSeJIdgA.jpg",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tt34686029",
-      "type": "movie",
-      "name": "Bill Burr: Drop Dead Years",
-      "poster": "https://image.tmdb.org/t/p/w500/vBdVi94tI9AH3oNgNtVuHc6vYu7.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

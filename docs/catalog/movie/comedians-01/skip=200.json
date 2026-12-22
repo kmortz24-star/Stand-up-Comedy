@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "tt1037704",
+      "type": "movie",
+      "name": "The Bob Hope All Star Christmas Comedy Special",
+      "releaseInfo": "1977"
+    },
+    {
       "id": "tmdb:290985",
       "type": "movie",
       "name": "Bob Monkhouse: Live And Forbidden",
@@ -169,6 +175,15 @@
       "name": "Brian Posehn: Criminally Posehn",
       "poster": "https://image.tmdb.org/t/p/w500/i7NldZfG1pMSns23YeO5ta8EZM.jpg",
       "releaseInfo": "2016"
+    },
+    {
+      "id": "standupyt_YACippNlVGA",
+      "type": "movie",
+      "name": "Brian Posehn | Posehna Non Grata (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/YACippNlVGA/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/YACippNlVGA/hqdefault.jpg",
+      "description": "Brian Posehn · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:1430875",
