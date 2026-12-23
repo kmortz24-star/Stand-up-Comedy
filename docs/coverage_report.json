@@ -9,7 +9,7 @@
     "unmatched_work_leads": 58,
     "catalog_movie_records": 3097,
     "tv_review_leads": 3299,
-    "youtube_review_candidates": 1609
+    "youtube_review_candidates": 1669
   },
   "comedians": [
     {
@@ -37,7 +37,7 @@
       "priority": "established",
       "movie_special_records": 0,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 1,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [],
       "needs_attention": true,
       "coverage_claim": "incomplete_evidence_only"
@@ -547,7 +547,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 2,
-      "youtube_review_candidates": 9,
+      "youtube_review_candidates": 17,
       "independent_unmatched_works": [
         {
           "title": "Jack and Jeremy's Real Lives",
@@ -566,7 +566,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 15,
+      "youtube_review_candidates": 14,
       "independent_unmatched_works": [
         {
           "title": "JRE #1511 - Oliver Stone",
@@ -1589,7 +1589,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 18,
+      "youtube_review_candidates": 17,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1689,7 +1689,7 @@
       "priority": "established",
       "movie_special_records": 4,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 20,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2049,7 +2049,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 3,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2269,7 +2269,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 8,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"

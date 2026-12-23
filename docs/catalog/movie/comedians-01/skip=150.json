@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt21106500",
+      "type": "movie",
+      "name": "Bill Burr: Live at Red Rocks",
+      "poster": "https://image.tmdb.org/t/p/w500/w3VmDVhgVq8c9lWNkMzsSeJIdgA.jpg",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tt34686029",
       "type": "movie",
       "name": "Bill Burr: Drop Dead Years",
@@ -347,13 +354,6 @@
       "name": "Bob Goldthwait: Don't Watch This Show",
       "poster": "https://image.tmdb.org/t/p/w500/mrLDE4AgNZPOSLF2mzivH84LmR0.jpg",
       "releaseInfo": "1986"
-    },
-    {
-      "id": "tt7690148",
-      "type": "movie",
-      "name": "Bob Goldthwait: Is He Like That All the Time?",
-      "poster": "https://image.tmdb.org/t/p/w500/dNrOGkuTVycAS2yjjl48Y3cZT3g.jpg",
-      "releaseInfo": "1988"
     }
   ]
 }

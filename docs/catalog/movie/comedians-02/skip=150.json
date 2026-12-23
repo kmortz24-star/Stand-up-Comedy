@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt0251656",
+      "type": "movie",
+      "name": "David Cross: The Pride Is Back",
+      "poster": "https://image.tmdb.org/t/p/w500/4wYi80NyKnh3mmgg17krlTmEKD5.jpg",
+      "releaseInfo": "1999"
+    },
+    {
       "id": "tt1646887",
       "type": "movie",
       "name": "David Cross: Bigger and Blackerer",
@@ -390,13 +397,6 @@
       "name": "D.L. Hughley: Going Home",
       "poster": "https://image.tmdb.org/t/p/w500/8VmaaSILY70JiML6QmgsflbW4sS.jpg",
       "releaseInfo": "1999"
-    },
-    {
-      "id": "tt2229095",
-      "type": "movie",
-      "name": "D.L. Hughley: Reset",
-      "poster": "https://image.tmdb.org/t/p/w500/gZPYMpChNJQ2dswh8veKHoW2WXo.jpg",
-      "releaseInfo": "2012"
     }
   ]
 }

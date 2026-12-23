@@ -328,6 +328,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_xKLmtmIs9gI",
+      "type": "movie",
+      "name": "Every Joke About HALLOWEEN | Dry Bar Comedy Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/xKLmtmIs9gI/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/xKLmtmIs9gI/hqdefault.jpg",
+      "description": "Every Joke About HALLOWEEN · 69 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "standupyt_uGwS2r7ICRA",
       "type": "movie",
       "name": "Fabrizio Copano | From The Future (Full Comedy Special) [YouTube]",
@@ -349,12 +358,6 @@
       "name": "LowKey Comedy Special",
       "poster": "https://image.tmdb.org/t/p/w500/1sf4uBmtmqq3x4Gzta60lhOJ3Ly.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1688283",
-      "type": "movie",
-      "name": "Fahim Anwar: Intrusive Thoughts",
-      "releaseInfo": "2026"
     }
   ]
 }

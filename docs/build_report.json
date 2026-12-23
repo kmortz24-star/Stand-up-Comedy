@@ -4,16 +4,16 @@
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 223,
+    "Hidden Gems": 227,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 165,
+    "Viral & Rising Comedians": 170,
     "Roasts & Comedy Events": 69,
-    "Comedians AB": 246,
-    "CD": 244,
-    "EFGHI": 201,
-    "J": 239,
+    "Comedians AB": 247,
+    "CD": 245,
+    "EFGHI": 202,
+    "J": 241,
     "KLM": 292,
-    "NOPQR": 229,
+    "NOPQR": 230,
     "STUVWXYZ": 227,
     "Stand-Up TV Shows": 37
   },
@@ -1048,12 +1048,12 @@
       "performer": "2020",
       "release_date": "2021-09-15",
       "poster_path": "/1JJx0q5F6eIZSAJCMFEfiexPWrC.jpg",
-      "popularity": 0.3387,
+      "popularity": 0.6529,
       "original_language": "en",
       "vote_average": 0.0,
       "vote_count": 0,
       "tags": [],
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-23"
     }
   ],
   "unrated_cleanup": {
@@ -1083,8 +1083,8 @@
       "Comedy Central Presents": 286,
       "One Night Stand": 65,
       "Live at the Apollo": 136,
-      "Last Comic Standing": 102,
       "Def Comedy Jam": 77,
+      "Last Comic Standing": 102,
       "Roast Battle": 21,
       "HBO Comedy Half Hour": 32,
       "The Standups": 18,
@@ -1108,8 +1108,8 @@
       "The Comedy Lineup": 16,
       "Gotham Comedy Live": 135,
       "Premium Blend": 97,
-      "John Oliver's New York Stand-Up Show": 26,
       "Comedy Now!": 6,
+      "John Oliver's New York Stand-Up Show": 26,
       "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
       "Just for Laughs: All Access": 28,
@@ -1125,9 +1125,9 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 160,
-      "hidden_gems_added": 193,
-      "alphabetical_full_specials_added": 330
+      "viral_and_rising_added": 165,
+      "hidden_gems_added": 197,
+      "alphabetical_full_specials_added": 336
     }
   },
   "rankings": {

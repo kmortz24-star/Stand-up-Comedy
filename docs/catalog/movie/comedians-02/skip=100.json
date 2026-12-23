@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt2946084",
+      "type": "movie",
+      "name": "Dana Gould: I Know It's Wrong",
+      "poster": "https://image.tmdb.org/t/p/w500/wTfKr423JEsNGedeyK4EyqWQUTd.jpg",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tt34541625",
       "type": "movie",
       "name": "Dana Gould: Perfectly Normal",
@@ -353,13 +360,6 @@
       "name": "David Cross: HBO Comedy Half-Hour",
       "poster": "https://image.tmdb.org/t/p/w500/8UxhfEWEmmP9cqVi6kjIw1vdkfS.jpg",
       "releaseInfo": "1996"
-    },
-    {
-      "id": "tt0251656",
-      "type": "movie",
-      "name": "David Cross: The Pride Is Back",
-      "poster": "https://image.tmdb.org/t/p/w500/4wYi80NyKnh3mmgg17krlTmEKD5.jpg",
-      "releaseInfo": "1999"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "standupyt_0f26mysL_kg",
+      "type": "movie",
+      "name": "Ariel Elias | A Jewish Star (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/0f26mysL_kg/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/0f26mysL_kg/hqdefault.jpg",
+      "description": "Ariel Elias · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt36744239",
       "type": "movie",
       "name": "Arnez J: Not Gonna Stop",
@@ -355,13 +364,6 @@
       "name": "Bill Burr: Paper Tiger",
       "poster": "https://image.tmdb.org/t/p/w500/zho1ypBSxia3bHCSeB4Znpzh7nM.jpg",
       "releaseInfo": "2019"
-    },
-    {
-      "id": "tt21106500",
-      "type": "movie",
-      "name": "Bill Burr: Live at Red Rocks",
-      "poster": "https://image.tmdb.org/t/p/w500/w3VmDVhgVq8c9lWNkMzsSeJIdgA.jpg",
-      "releaseInfo": "2022"
     }
   ]
 }
