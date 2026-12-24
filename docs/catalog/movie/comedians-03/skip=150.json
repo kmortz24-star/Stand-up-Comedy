@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt33204098",
+      "type": "movie",
+      "name": "Greg Fitzsimmons: You Know Me",
+      "poster": "https://image.tmdb.org/t/p/w500/boLLZCH3Pi5ADZx2ckt5RxLxB71.jpg",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_dIWpSd11-20",
       "type": "movie",
       "name": "Greg Fitzsimmons | You Know Me (Full Comedy Special) [YouTube]",
@@ -365,13 +372,6 @@
       "name": "Iliza Shlesinger: A Different Animal",
       "poster": "https://image.tmdb.org/t/p/w500/wcbX32cfEeTvCyiI9icF0sclZKK.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39383161",
-      "type": "movie",
-      "name": "Isabel Hagen at the Bitter End",
-      "poster": "https://image.tmdb.org/t/p/w500/i01ecjxsrvV7KrA9eC2omqI4aMT.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

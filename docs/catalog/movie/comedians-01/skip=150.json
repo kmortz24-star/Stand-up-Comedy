@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt10847306",
+      "type": "movie",
+      "name": "Bill Burr: Paper Tiger",
+      "poster": "https://image.tmdb.org/t/p/w500/zho1ypBSxia3bHCSeB4Znpzh7nM.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tt21106500",
       "type": "movie",
       "name": "Bill Burr: Live at Red Rocks",
@@ -347,13 +354,6 @@
       "name": "Bo Johnson: Two Sailboats",
       "poster": "https://image.tmdb.org/t/p/w500/rvLpTJMisjltIsxvojLD5PY0x8G.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt31013511",
-      "type": "movie",
-      "name": "Bob Goldthwait: Don't Watch This Show",
-      "poster": "https://image.tmdb.org/t/p/w500/mrLDE4AgNZPOSLF2mzivH84LmR0.jpg",
-      "releaseInfo": "1986"
     }
   ]
 }

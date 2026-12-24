@@ -81,6 +81,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_gKN_4pBKGt8",
+      "type": "movie",
+      "name": "Ava Val | So Brave (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/gKN_4pBKGt8/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/gKN_4pBKGt8/hqdefault.jpg",
+      "description": "Ava Val · 73 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tt9569212",
       "type": "movie",
       "name": "Azeem Banatwalla: Problems",
@@ -357,13 +366,6 @@
       "name": "Bill Burr: Walk Your Way Out",
       "poster": "https://image.tmdb.org/t/p/w500/wQpJbMzfmzwb14MiUVC991LEyTV.jpg",
       "releaseInfo": "2017"
-    },
-    {
-      "id": "tt10847306",
-      "type": "movie",
-      "name": "Bill Burr: Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/zho1ypBSxia3bHCSeB4Znpzh7nM.jpg",
-      "releaseInfo": "2019"
     }
   ]
 }

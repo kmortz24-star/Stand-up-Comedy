@@ -24,20 +24,20 @@
       "background": "https://image.tmdb.org/t/p/w780/gAJcVD0lweNKpW1xwniL1Xldr3I.jpg"
     },
     {
-      "id": "tmdb:190",
-      "type": "series",
-      "name": "Def Comedy Jam",
-      "releaseInfo": "1992",
-      "poster": "https://image.tmdb.org/t/p/w500/ksjgVXKnovogx01Xqf9GzYKIZKq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vqjAu8Qdkc4uwJVlypU8Pep3QL5.jpg"
-    },
-    {
       "id": "tmdb:1699",
       "type": "series",
       "name": "Last Comic Standing",
       "releaseInfo": "2003",
       "poster": "https://image.tmdb.org/t/p/w500/niuE91WVx8TcFNzL972Qb6pHrhD.jpg",
       "background": "https://image.tmdb.org/t/p/w780/k2k4TeOnOXxy3bPt1LSjf4uWdqP.jpg"
+    },
+    {
+      "id": "tmdb:190",
+      "type": "series",
+      "name": "Def Comedy Jam",
+      "releaseInfo": "1992",
+      "poster": "https://image.tmdb.org/t/p/w500/ksjgVXKnovogx01Xqf9GzYKIZKq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vqjAu8Qdkc4uwJVlypU8Pep3QL5.jpg"
     },
     {
       "id": "tmdb:82820",
@@ -48,19 +48,19 @@
       "background": "https://image.tmdb.org/t/p/w780/335mm6FMA2O8rBMmEwrE5q1e0CK.jpg"
     },
     {
-      "id": "tmdb:57324",
-      "type": "series",
-      "name": "HBO Comedy Half Hour",
-      "releaseInfo": "1994",
-      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
-    },
-    {
       "id": "tmdb:72671",
       "type": "series",
       "name": "The Standups",
       "releaseInfo": "2017",
       "poster": "https://image.tmdb.org/t/p/w500/abXFOhCuAJVzpmTwYbC3IKaWTX1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/55MvUksSH1kfAxex26i9KeWXQLV.jpg"
+    },
+    {
+      "id": "tmdb:57324",
+      "type": "series",
+      "name": "HBO Comedy Half Hour",
+      "releaseInfo": "1994",
+      "poster": "https://image.tmdb.org/t/p/w500/iB4ug7AHCg1O3eFJZvfm3ckwzcN.jpg"
     },
     {
       "id": "tmdb:1667",
@@ -159,19 +159,19 @@
       "background": "https://image.tmdb.org/t/p/w780/hqzle7QIKvk8PvIMcK1gh9waOH4.jpg"
     },
     {
+      "id": "tmdb:65770",
+      "type": "series",
+      "name": "This Is Not Happening",
+      "releaseInfo": "2013",
+      "poster": "https://image.tmdb.org/t/p/w500/q8A42aOldJ2TLRLKcKKAgGIWQoF.jpg"
+    },
+    {
       "id": "tmdb:64964",
       "type": "series",
       "name": "Comedy Underground with Dave Attell",
       "releaseInfo": "2014",
       "poster": "https://image.tmdb.org/t/p/w500/o5W8ubhdkChFrezDFS488hVAv6u.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gwOl7p6gQwZYBqpmCwhjBw5gJrF.jpg"
-    },
-    {
-      "id": "tmdb:65770",
-      "type": "series",
-      "name": "This Is Not Happening",
-      "releaseInfo": "2013",
-      "poster": "https://image.tmdb.org/t/p/w500/q8A42aOldJ2TLRLKcKKAgGIWQoF.jpg"
     },
     {
       "id": "tmdb:59746",
@@ -182,20 +182,20 @@
       "background": "https://image.tmdb.org/t/p/w780/aF3FJASLyFc9bzipjtountIufm2.jpg"
     },
     {
-      "id": "tmdb:42",
-      "type": "series",
-      "name": "ComicView",
-      "releaseInfo": "1992",
-      "poster": "https://image.tmdb.org/t/p/w500/iQQ5hsyJzfQGn7nyllQaegpMxnO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
-    },
-    {
       "id": "tmdb:92379",
       "type": "series",
       "name": "Tiffany Haddish Presents: They Ready",
       "releaseInfo": "2019",
       "poster": "https://image.tmdb.org/t/p/w500/l5qyP6lDsHDGdLsSCHbCg8FvgxV.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xn1dmvIkK0WbLoTbLSUPE0hdxiZ.jpg"
+    },
+    {
+      "id": "tmdb:42",
+      "type": "series",
+      "name": "ComicView",
+      "releaseInfo": "1992",
+      "poster": "https://image.tmdb.org/t/p/w500/iQQ5hsyJzfQGn7nyllQaegpMxnO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tH46VjVOaj9TrjyYR5d03cpbLnN.jpg"
     },
     {
       "id": "tmdb:80366",
@@ -221,6 +221,14 @@
       "background": "https://image.tmdb.org/t/p/w780/gw4lusdg6pdWELr6VadVzs2zE1C.jpg"
     },
     {
+      "id": "tmdb:44758",
+      "type": "series",
+      "name": "The Half Hour",
+      "releaseInfo": "2012",
+      "poster": "https://image.tmdb.org/t/p/w500/ciZlDJmfIpWTUUcqJDHHHbEYJfa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nSWMNLDyGEuU948jmzoQe3gFFDU.jpg"
+    },
+    {
       "id": "tmdb:11545",
       "type": "series",
       "name": "Comedy Now!",
@@ -233,14 +241,6 @@
       "name": "John Oliver's New York Stand-Up Show",
       "releaseInfo": "2010",
       "poster": "https://image.tmdb.org/t/p/w500/58SLx5YE6mfeqv8KSH3yozEXQzo.jpg"
-    },
-    {
-      "id": "tmdb:44758",
-      "type": "series",
-      "name": "The Half Hour",
-      "releaseInfo": "2012",
-      "poster": "https://image.tmdb.org/t/p/w500/ciZlDJmfIpWTUUcqJDHHHbEYJfa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nSWMNLDyGEuU948jmzoQe3gFFDU.jpg"
     },
     {
       "id": "tmdb:73943",

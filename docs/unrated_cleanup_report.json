@@ -3,10 +3,10 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1683,
-    "remaining_alphabetical_movies": 1348,
-    "unrated_movies_hidden": 335,
-    "unrated_established_movies_kept": 146
+    "original_alphabetical_movies": 1689,
+    "remaining_alphabetical_movies": 1349,
+    "unrated_movies_hidden": 340,
+    "unrated_established_movies_kept": 147
   },
   "hidden": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "id": "tt29134283",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok",
       "release_date": "2024-01-18"
     },
     {
       "id": "tt35052947",
-      "performer": "ALOK",
+      "performer": "Alok",
       "title": "Alok: Biology!",
       "release_date": "2024-12-18"
     },
@@ -664,6 +664,12 @@
       "release_date": "2025-09-26"
     },
     {
+      "id": "tmdb:1889304",
+      "performer": "Eric Rushton",
+      "title": "Eric Rushton: Innkeeper",
+      "release_date": "2026-12-23"
+    },
+    {
       "id": "tt38882543",
       "performer": "Evan Hull",
       "title": "Evan Hull: Big Cool Bug",
@@ -1030,6 +1036,30 @@
       "release_date": "2003-12-01"
     },
     {
+      "id": "tmdb:325958",
+      "performer": "Jim Cornette",
+      "title": "Jim Cornette Live In Birmingham",
+      "release_date": "2014-06-28"
+    },
+    {
+      "id": "tmdb:325961",
+      "performer": "Jim Cornette",
+      "title": "Jim Cornette Live In Cardiff",
+      "release_date": "2014-06-28"
+    },
+    {
+      "id": "tmdb:325963",
+      "performer": "Jim Cornette",
+      "title": "Jim Cornette Live In London",
+      "release_date": "2014-06-28"
+    },
+    {
+      "id": "tmdb:325957",
+      "performer": "Jim Cornette",
+      "title": "Jim Cornette Live In Manchester",
+      "release_date": "2014-06-28"
+    },
+    {
       "id": "tmdb:1746549",
       "performer": "Jin Hao Li",
       "title": "Swimming in a Submarine",
@@ -1127,13 +1157,13 @@
     },
     {
       "id": "tmdb:367345",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just for Laughs Stand Up, Vol. 2: On the Edge",
       "release_date": "2006-01-01"
     },
     {
       "id": "tmdb:456407",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just For Laughs: Working Class Comics",
       "release_date": "2009-01-01"
     },
@@ -1739,7 +1769,7 @@
     },
     {
       "id": "tmdb:1019686",
-      "performer": "Roy 'Chubby' Brown",
+      "performer": "Roy Chubby Brown",
       "title": "Roy Chubby Brown - Harmless Vulgarity & Friendly Smut",
       "release_date": "2022-01-22"
     },
@@ -2292,6 +2322,11 @@
       "title": "Frank Caliendo: The Giggles Shakey Cam"
     },
     {
+      "id": "tt52569868",
+      "performer": "Gabriel Iglesias",
+      "title": "Gabriel Iglesias: Lone Star Fluffy"
+    },
+    {
       "id": "tt36625651",
       "performer": "Gary Owen",
       "title": "Gary Owen: No \"S\""
@@ -2618,7 +2653,7 @@
     },
     {
       "id": "tt51097729",
-      "performer": "Russell Brand",
+      "performer": "RUSSELL BRAND",
       "title": "Russell Brand: Brandemic"
     },
     {

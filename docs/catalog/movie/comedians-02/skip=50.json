@@ -188,6 +188,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "standupyt_iiRrlRpLnD4",
+      "type": "movie",
+      "name": "Connor Burns | Gallus (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/iiRrlRpLnD4/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/iiRrlRpLnD4/hqdefault.jpg",
+      "description": "Connor Burns · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt1395034",
       "type": "movie",
       "name": "Craig Ferguson: A Wee Bit o' Revolution",
@@ -367,13 +376,6 @@
       "background": "https://i.ytimg.com/vi/oUz9V8QeFmY/hqdefault.jpg",
       "description": "Dan Tiernan · 53 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt1391890",
-      "type": "movie",
-      "name": "Dana Gould: Let Me Put My Thoughts in You",
-      "poster": "https://image.tmdb.org/t/p/w500/bzyxSY7vPR2RSGU1Ka9KtcP7O1m.jpg",
-      "releaseInfo": "2009"
     }
   ]
 }

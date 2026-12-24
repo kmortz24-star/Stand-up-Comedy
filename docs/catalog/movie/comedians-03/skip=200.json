@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt39383161",
+      "type": "movie",
+      "name": "Isabel Hagen at the Bitter End",
+      "poster": "https://image.tmdb.org/t/p/w500/i01ecjxsrvV7KrA9eC2omqI4aMT.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1418455",
       "type": "movie",
       "name": "Ivan Decker: Popcorn",

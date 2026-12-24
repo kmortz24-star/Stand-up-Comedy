@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt1243458",
+      "type": "movie",
+      "name": "David Cross: HBO Comedy Half-Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/8UxhfEWEmmP9cqVi6kjIw1vdkfS.jpg",
+      "releaseInfo": "1996"
+    },
+    {
       "id": "tt0251656",
       "type": "movie",
       "name": "David Cross: The Pride Is Back",
@@ -390,13 +397,6 @@
       "name": "One Night Stand: D.L. Hughley",
       "poster": "https://image.tmdb.org/t/p/w500/4K7Mx37LQI0bPZs7g9OmbagJVMH.jpg",
       "releaseInfo": "1992"
-    },
-    {
-      "id": "tt0233511",
-      "type": "movie",
-      "name": "D.L. Hughley: Going Home",
-      "poster": "https://image.tmdb.org/t/p/w500/8VmaaSILY70JiML6QmgsflbW4sS.jpg",
-      "releaseInfo": "1999"
     }
   ]
 }

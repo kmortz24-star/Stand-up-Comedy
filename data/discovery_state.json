@@ -11578,7 +11578,8 @@
     "rachid badouri": "2026-12-19",
     "yvon deschamps": "2026-12-20",
     "mohamed bouhafsi": "2026-12-20",
-    "reuben kaye": "2026-12-22"
+    "reuben kaye": "2026-12-22",
+    "jim cornette": "2026-12-24"
   },
   "checked_works": {
     "Q101552469": "2026-11-23",
@@ -11851,12 +11852,12 @@
     "Q111941952": "2026-12-10",
     "Q142387467": "2026-12-10"
   },
-  "last_run": "2026-12-23",
+  "last_run": "2026-12-24",
   "last_discovery": {
     "wikidata_people": 1535,
     "wikidata_works": 434,
-    "performers_searched": 0,
-    "total_tmdb_candidates": 1690,
+    "performers_searched": 1,
+    "total_tmdb_candidates": 1695,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11928,15 +11929,17 @@
     "mitch hedberg": "2026-12-22",
     "susie essman": "2026-12-22",
     "don rickles": "2026-12-23",
-    "chris distefano": "2026-12-23"
+    "chris distefano": "2026-12-23",
+    "gina yashere": "2026-12-24",
+    "sarah millican": "2026-12-24"
   },
-  "youtube_last_run": "2026-12-23",
+  "youtube_last_run": "2026-12-24",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
     "videos_checked": 901,
-    "new_candidates": 60,
+    "new_candidates": 38,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12169,7 +12172,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 56,
-  "youtube_daily_date": "2026-12-23",
+  "youtube_daily_date": "2026-12-24",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12225,7 +12228,9 @@
     "dave chappelle": "2026-12-22",
     "mitch hedberg": "2026-12-22",
     "susie essman": "2026-12-23",
-    "don rickles": "2026-12-23"
+    "don rickles": "2026-12-23",
+    "chris distefano": "2026-12-24",
+    "gina yashere": "2026-12-24"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12284,7 +12289,9 @@
     "Q17004151": "2026-12-22",
     "Q5683352": "2026-12-22",
     "Q6115941": "2026-12-23",
-    "Q7381571": "2026-12-23"
+    "Q7381571": "2026-12-23",
+    "Q131806449": "2026-12-24",
+    "Q64138292": "2026-12-24"
   },
   "youtube_general_searched": "2026-12-10",
   "youtube_general_rotation": 2,
@@ -12294,20 +12301,20 @@
       "checked": "2026-12-23"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
-      "page": "EAAaH1BUOkNPZ0hJaEJFTkRSQ01rSkVPVEkwT1RBelJETXg",
-      "checked": "2026-12-22"
+      "page": "EAAaH1BUOkNKb0lJaEEzTWpjNVJETkZSalZHTVVJeE56aEQ",
+      "checked": "2026-12-24"
     },
     "UCMpmSyI1e_6tf5ctDY547xw": {
-      "page": "",
-      "checked": "2026-12-22"
+      "page": "EAAaHlBUOkNHUWlFRGhFTUVRME1USTJNVVV6UVVGR1JEUQ",
+      "checked": "2026-12-24"
     },
     "UCObk_g1hQBy0RKKriVX_zOQ": {
-      "page": "EAAaH1BUOkNOSUdJaEJCTmprMlFUWkVSVEk1T0Rjek1URXk",
-      "checked": "2026-12-22"
+      "page": "EAAaH1BUOkNJUUhJaEF3TUVSQk9FUkdPRE0yUTBaRk1UbEI",
+      "checked": "2026-12-24"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
-      "page": "EAAaH1BUOkNPNEZJaEJETTBGRk9ETXdSVFV3UWtaR1JEVTI",
-      "checked": "2026-12-22"
+      "page": "EAAaH1BUOkNLQUdJaEEwTlVGRE1qQXdSa0UzTVRkRFFqZ3g",
+      "checked": "2026-12-24"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
       "page": "EAAaH1BUOkNMd0ZJaEExTjBWQk4wRkNNamRGUlVORVF6RTA",
@@ -12330,19 +12337,19 @@
       "checked": "2026-12-23"
     },
     "UCxyCzPY2pjAjrxoSYclpuLg": {
-      "page": "EAAaH1BUOkNONENJaEJDUVRGRFJrVXpPVFZDUmtWR1JURTQ",
-      "checked": "2026-12-21"
+      "page": "EAAaH1BUOkNKQURJaEJDTkVFNFF6RTJSVU0wUXpkR1JEbEM",
+      "checked": "2026-12-24"
     },
     "UCEBzHKX-rcyfAzAwftOWMMA": {
-      "page": "EAAaH1BUOkNNSURJaEJCUXpsRlFVTXhNVGRHUmpnd05VUTQ",
-      "checked": "2026-12-22"
+      "page": "EAAaH1BUOkNQUURJaEEzUmpCRVFVVTRNek5CUkRBd09EbEY",
+      "checked": "2026-12-24"
     },
     "UCBZo4bO6K7JKnIv6HBWhkzg": {
       "page": "EAAaH1BUOkNKQURJaEEyTWpBMlF6QkZORGhFTXpVMU1URTQ",
       "checked": "2026-12-23"
     }
   },
-  "youtube_channel_scan_date": "2026-12-23",
+  "youtube_channel_scan_date": "2026-12-24",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",
