@@ -12819,18 +12819,18 @@
     "original_language": "en"
   },
   {
-    "id": "tmdb:1487586",
+    "id": "tt0666175",
     "tmdb_id": 1487586,
     "title": "Norm MacDonald - One Night Stand",
     "performer": "Norm Macdonald",
-    "release_date": "",
+    "release_date": "1991-05-04",
     "poster_path": "/9gRLWWmAMzYBdVYnuOFSpjTiT2c.jpg",
-    "popularity": 0.0813,
+    "popularity": 0.1367,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-24"
+    "last_checked": "2026-12-25"
   },
   {
     "id": "tt37027594",
@@ -22437,6 +22437,20 @@
     "last_checked": "2026-12-03"
   },
   {
+    "id": "tmdb:1858955",
+    "tmdb_id": 1858955,
+    "title": "Eva Jin på Månen",
+    "performer": null,
+    "release_date": "2025-10-29",
+    "poster_path": "/SfAnu0f3YCHB6RZnfvq5YzESJW.jpg",
+    "popularity": 0.052,
+    "original_language": "da",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-25"
+  },
+  {
     "id": "tt39018656",
     "tmdb_id": 1859523,
     "title": "Chest Out",
@@ -22709,12 +22723,12 @@
     "performer": null,
     "release_date": "2026-04-17",
     "poster_path": null,
-    "popularity": 0.0582,
+    "popularity": 0.0996,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-25"
   },
   {
     "id": "tmdb:1884384",
@@ -22723,12 +22737,12 @@
     "performer": null,
     "release_date": "2026-12-01",
     "poster_path": "/ns55ppmQH5EAgFmtU5pdtA084QT.jpg",
-    "popularity": 0.097,
+    "popularity": 0.1408,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-25"
   },
   {
     "id": "tmdb:1885728",
