@@ -4093,6 +4093,10 @@
       "name": "Mojak Lehoko"
     },
     {
+      "qid": "Q136395917",
+      "name": "Molly McGuinness"
+    },
+    {
       "qid": "Q63058876",
       "name": "Molly Thornhill"
     },
@@ -6628,7 +6632,7 @@
     {
       "qid": "Q125446106",
       "name": "Oliver Muirhead/Immature ft Smooth and Kel Mitchell",
-      "imdb": "",
+      "imdb": "tt2106791",
       "tmdb": "",
       "performer": "Kel Mitchell"
     },
@@ -6714,7 +6718,7 @@
       "name": "Saturday Night Live 50th Anniversary Special",
       "imdb": "tt35469118",
       "tmdb": "1697420",
-      "performer": "David Spade"
+      "performer": "Ayo Edebiri"
     },
     {
       "qid": "Q1320997",
@@ -7239,7 +7243,7 @@
       "name": "Stand Up Comedy Academy",
       "imdb": "",
       "tmdb": "",
-      "performer": "Rizky Firdaus Wijaksana"
+      "performer": "Arie Kriting"
     },
     {
       "qid": "Q2622271",
@@ -7911,7 +7915,7 @@
       "name": "Get Up Stand Up",
       "imdb": "",
       "tmdb": "969070",
-      "performer": "Sri Rahayu"
+      "performer": "Rizky Firdaus Wijaksana"
     },
     {
       "qid": "Q56405912",
@@ -9073,7 +9077,7 @@
       "name": "Saturday Night Live at Home",
       "imdb": "",
       "tmdb": "",
-      "performer": "Melissa Villaseñor"
+      "performer": "Pete Davidson"
     },
     {
       "qid": "Q90350923",
@@ -9181,7 +9185,7 @@
       "performer": "Bård Tufte Johansen"
     }
   ],
-  "wikidata_refreshed": "2026-12-18",
+  "wikidata_refreshed": "2026-12-26",
   "searched_performers": {
     "ari matti": "2026-11-23",
     "bobby lee": "2026-11-23",
@@ -11580,7 +11584,8 @@
     "mohamed bouhafsi": "2026-12-20",
     "reuben kaye": "2026-12-22",
     "jim cornette": "2026-12-24",
-    "jerome commandeur": "2026-12-25"
+    "jerome commandeur": "2026-12-25",
+    "molly mcguinness": "2026-12-26"
   },
   "checked_works": {
     "Q101552469": "2026-11-23",
@@ -11851,14 +11856,15 @@
     "Q142345509": "2026-12-02",
     "Q142345522": "2026-12-02",
     "Q111941952": "2026-12-10",
-    "Q142387467": "2026-12-10"
+    "Q142387467": "2026-12-10",
+    "Q125446106": "2026-12-26"
   },
-  "last_run": "2026-12-25",
+  "last_run": "2026-12-26",
   "last_discovery": {
-    "wikidata_people": 1535,
+    "wikidata_people": 1536,
     "wikidata_works": 434,
     "performers_searched": 1,
-    "total_tmdb_candidates": 1692,
+    "total_tmdb_candidates": 1693,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11934,15 +11940,17 @@
     "gina yashere": "2026-12-24",
     "sarah millican": "2026-12-24",
     "chelsea peretti": "2026-12-25",
-    "ali siddiq": "2026-12-25"
+    "ali siddiq": "2026-12-25",
+    "kevin james": "2026-12-26",
+    "larry the cable guy": "2026-12-26"
   },
-  "youtube_last_run": "2026-12-25",
+  "youtube_last_run": "2026-12-26",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 806,
-    "new_candidates": 45,
+    "videos_checked": 885,
+    "new_candidates": 43,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12175,7 +12183,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 56,
-  "youtube_daily_date": "2026-12-25",
+  "youtube_daily_date": "2026-12-26",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12234,7 +12242,9 @@
     "don rickles": "2026-12-23",
     "chris distefano": "2026-12-24",
     "gina yashere": "2026-12-24",
-    "sarah millican": "2026-12-25"
+    "sarah millican": "2026-12-25",
+    "chelsea peretti": "2026-12-26",
+    "ali siddiq": "2026-12-26"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12297,7 +12307,9 @@
     "Q131806449": "2026-12-24",
     "Q64138292": "2026-12-24",
     "Q18354430": "2026-12-25",
-    "Q51325057": "2026-12-25"
+    "Q51325057": "2026-12-25",
+    "Q6037962": "2026-12-26",
+    "Q116470857": "2026-12-26"
   },
   "youtube_general_searched": "2026-12-25",
   "youtube_general_rotation": 3,
@@ -12307,24 +12319,24 @@
       "checked": "2026-12-25"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
-      "page": "EAAaH1BUOkNKb0lJaEEzTWpjNVJETkZSalZHTVVJeE56aEQ",
-      "checked": "2026-12-24"
+      "page": "EAAaH1BUOkNNd0lJaEEzT0VNNFJUWTNNek5HTmtaQk5qWXo",
+      "checked": "2026-12-26"
     },
     "UCMpmSyI1e_6tf5ctDY547xw": {
-      "page": "EAAaHlBUOkNHUWlFRGhFTUVRME1USTJNVVV6UVVGR1JEUQ",
-      "checked": "2026-12-24"
+      "page": "EAAaH1BUOkNKWUJJaEEyT1RZMU5FWXdPVE5CUVRZNE5UUXo",
+      "checked": "2026-12-26"
     },
     "UCObk_g1hQBy0RKKriVX_zOQ": {
-      "page": "EAAaH1BUOkNJUUhJaEF3TUVSQk9FUkdPRE0yUTBaRk1UbEI",
-      "checked": "2026-12-24"
+      "page": "EAAaH1BUOkNMWUhJaEJDTlROQ01UUXdORFEwUlVNeE4wVkM",
+      "checked": "2026-12-26"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
-      "page": "EAAaH1BUOkNLQUdJaEEwTlVGRE1qQXdSa0UzTVRkRFFqZ3g",
-      "checked": "2026-12-24"
+      "page": "EAAaH1BUOkNOSUdJaEEyTmpWRVJrWXlOVGszTXpaQ1FUUXc",
+      "checked": "2026-12-26"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
-      "page": "EAAaH1BUOkNMd0ZJaEExTjBWQk4wRkNNamRGUlVORVF6RTA",
-      "checked": "2026-12-23"
+      "page": "EAAaH1BUOkNPNEZJaEE1UVVRMk9UaEVOek00TlRGR1JrVkI",
+      "checked": "2026-12-26"
     },
     "UCWHZt1zsnWz3ksHg-YND7PQ": {
       "page": "EAAaH1BUOkNLQUdJaEJCT0VZelF6RkJOVVU0TmtRMk1ESkI",
@@ -12347,15 +12359,15 @@
       "checked": "2026-12-24"
     },
     "UCEBzHKX-rcyfAzAwftOWMMA": {
-      "page": "EAAaH1BUOkNQUURJaEEzUmpCRVFVVTRNek5CUkRBd09EbEY",
-      "checked": "2026-12-24"
+      "page": "EAAaH1BUOkNLWUVJaEF5T0VFeU9FVTVNell5UTBNNVJEa3g",
+      "checked": "2026-12-26"
     },
     "UCBZo4bO6K7JKnIv6HBWhkzg": {
       "page": "EAAaH1BUOkNNSURJaEEzUmtORFFUQTBNVVUyUmtZMU5EZ3g",
       "checked": "2026-12-25"
     }
   },
-  "youtube_channel_scan_date": "2026-12-25",
+  "youtube_channel_scan_date": "2026-12-26",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",

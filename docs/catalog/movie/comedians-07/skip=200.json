@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt6191090",
+      "type": "movie",
+      "name": "Wanda Sykes: What Happened… Ms. Sykes?",
+      "poster": "https://image.tmdb.org/t/p/w500/AieB0S3XA4tpZBFggYKhrerbiqa.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt9169592",
+      "type": "movie",
+      "name": "Wanda Sykes: Not Normal",
+      "poster": "https://image.tmdb.org/t/p/w500/rgP8ZrffMCWZE3XKf5NpTuO5YX7.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tt41269788",
       "type": "movie",
       "name": "Wanda Sykes: Legacy",
@@ -55,6 +69,15 @@
       "name": "Whitney Cummings: Mouthy",
       "poster": "https://image.tmdb.org/t/p/w500/bRcRxcqP1Mp9ibxG3vZN2LM0lIr.jpg",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "standupyt_NSZBTvZS7eo",
+      "type": "movie",
+      "name": "Whitney Cummings: I Love You - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/NSZBTvZS7eo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/NSZBTvZS7eo/hqdefault.jpg",
+      "description": "Whitney Cummings · 55 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
     },
     {
       "id": "tt0428045",

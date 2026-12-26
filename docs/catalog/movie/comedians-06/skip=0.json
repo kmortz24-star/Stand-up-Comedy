@@ -189,6 +189,15 @@
       "releaseInfo": "2017"
     },
     {
+      "id": "standupyt_r__NIxqZO08",
+      "type": "movie",
+      "name": "Nick Offerman | American Ham (Full Comedy Special) [YouTube]",
+      "poster": "https://i.ytimg.com/vi/r__NIxqZO08/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/r__NIxqZO08/hqdefault.jpg",
+      "description": "Nick Offerman · 79 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_99qPjAi9P2M",
       "type": "movie",
       "name": "Nick Offerman | Full Bush (Full Comedy Special) [YouTube]",
@@ -360,15 +369,6 @@
       "name": "Norm Macdonald: Nothing Special",
       "poster": "https://image.tmdb.org/t/p/w500/jwQJSMxMn4aIlgNzHIp8HRKIKcF.jpg",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "standupyt_yv7JX3bu0ig",
-      "type": "movie",
-      "name": "Norm MacDonald | Me Doing Standup (Full Audio Album) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/yv7JX3bu0ig/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/yv7JX3bu0ig/hqdefault.jpg",
-      "description": "Norm Macdonald · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
     }
   ]
 }

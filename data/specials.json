@@ -18411,11 +18411,11 @@
     "performer": "Earthquake",
     "release_date": "2003-03-07",
     "poster_path": null,
-    "popularity": 0.4256,
+    "popularity": 0.2639,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-26",
     "original_language": "en"
   },
   {
@@ -18509,11 +18509,11 @@
     "performer": "Dave Attell",
     "release_date": "1999-07-10",
     "poster_path": null,
-    "popularity": 0.2223,
+    "popularity": 0.2899,
     "vote_average": 6.0,
     "vote_count": 2,
     "tags": [],
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-26",
     "original_language": "en"
   },
   {
@@ -22037,11 +22037,11 @@
     "performer": "Mohd suhel",
     "release_date": "2026-11-13",
     "poster_path": "/rNLnMgr9nGVSrHckU5a3GsoGj7y.jpg",
-    "popularity": 0.1723,
+    "popularity": 0.038,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-26",
     "original_language": "hi"
   },
   {
@@ -22217,42 +22217,42 @@
     "tmdb_id": 1847766,
     "title": "Juston McKinney: It's the Little Things",
     "performer": "Juston McKinney",
-    "release_date": "",
+    "release_date": "2026-11-24",
     "poster_path": null,
-    "popularity": 0.0,
+    "popularity": 0.0794,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tt32801265",
     "tmdb_id": 1847771,
     "title": "Juston McKinney: Parentally Challenged",
     "performer": "Juston McKinney",
-    "release_date": "",
+    "release_date": "2018-11-01",
     "poster_path": null,
-    "popularity": 0.0,
+    "popularity": 0.1673,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tt31179762",
     "tmdb_id": 1847776,
     "title": "Juston McKinney: On The Bright Side",
     "performer": "Juston McKinney",
-    "release_date": "",
+    "release_date": "2022-09-01",
     "poster_path": null,
-    "popularity": 0.0,
+    "popularity": 0.0244,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tt0840297",
@@ -22485,12 +22485,12 @@
     "performer": null,
     "release_date": "2026-11-15",
     "poster_path": "/yZpVf4YBx9wCwuJibaIcFdXiEjf.jpg",
-    "popularity": 0.2493,
+    "popularity": 0.2545,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tmdb:1860737",
@@ -22499,12 +22499,12 @@
     "performer": null,
     "release_date": "2025-10-30",
     "poster_path": null,
-    "popularity": 0.1287,
+    "popularity": 0.0782,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tmdb:1860745",
@@ -22513,12 +22513,12 @@
     "performer": null,
     "release_date": "2026-11-21",
     "poster_path": "/lBHpeEdKvG6p0OBT2hlFZWlPWsu.jpg",
-    "popularity": 0.4037,
+    "popularity": 0.4089,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tmdb:1860748",
@@ -22527,12 +22527,12 @@
     "performer": null,
     "release_date": "2026-11-20",
     "poster_path": "/xFOtnQyPvffKwZJTuTY27szgNBn.jpg",
-    "popularity": 0.2267,
+    "popularity": 0.3615,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tmdb:1870436",
@@ -22813,6 +22813,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-24"
+  },
+  {
+    "id": "tmdb:1890471",
+    "tmdb_id": 1890471,
+    "title": "Clara Schøn - En hilsen fra din eks",
+    "performer": null,
+    "release_date": "2026-12-20",
+    "poster_path": "/4H2128zILE0wjcC8l5vL0sbgPos.jpg",
+    "popularity": 0.0582,
+    "original_language": "da",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2026-12-26"
   },
   {
     "id": "tt0808179",
@@ -32775,11 +32789,11 @@
     "performer": "Steen Holbek",
     "release_date": "2010-02-03",
     "poster_path": "/5vZbT0gUEdgAm7U9J0YVTphOcrU.jpg",
-    "popularity": 0.7362,
+    "popularity": 0.8846,
     "vote_average": 6.944,
     "vote_count": 9,
     "tags": [],
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-26",
     "original_language": "da"
   },
   {
@@ -40961,15 +40975,15 @@
   {
     "id": "tt1243467",
     "tmdb_id": 830661,
-    "title": "HBO Comedy Half Hour: Marc Maron",
+    "title": "Marc Maron: HBO Comedy Half-Hour",
     "performer": "Marc Maron",
     "release_date": "1995-09-07",
     "poster_path": "/1IRtAdYAKPTByUNVbGSuiC7Ja9n.jpg",
-    "popularity": 0.4813,
+    "popularity": 0.4906,
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-26",
     "original_language": "en"
   },
   {
