@@ -9,7 +9,7 @@
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3104,
     "tv_review_leads": 3324,
-    "youtube_review_candidates": 1795
+    "youtube_review_candidates": 1831
   },
   "comedians": [
     {
@@ -1970,7 +1970,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 13,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2500,7 +2500,7 @@
       "priority": "established",
       "movie_special_records": 11,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 9,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2630,7 +2630,7 @@
       "priority": "select_underrated",
       "movie_special_records": 1,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 5,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
