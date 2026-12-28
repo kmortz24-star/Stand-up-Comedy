@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt3041030",
+      "type": "movie",
+      "name": "Chris Porter: Ugly and Angry",
+      "poster": "https://image.tmdb.org/t/p/w500/8Zlmi9O1uZRWALvGgBAYmo0FYd5.jpg",
+      "releaseInfo": "2014"
+    },
+    {
       "id": "tt8880188",
       "type": "movie",
       "name": "Chris Porter: A Man From Kansas",
@@ -367,15 +374,6 @@
       "background": "https://i.ytimg.com/vi/BjRW9WhfGgo/hqdefault.jpg",
       "description": "Dan Soder · 41 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "standupyt_oUz9V8QeFmY",
-      "type": "movie",
-      "name": "Dan Tiernan | Full Of Beans (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/oUz9V8QeFmY/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/oUz9V8QeFmY/hqdefault.jpg",
-      "description": "Dan Tiernan · 53 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2025"
     }
   ]
 }

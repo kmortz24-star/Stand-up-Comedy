@@ -11859,12 +11859,12 @@
     "Q142387467": "2026-12-10",
     "Q125446106": "2026-12-26"
   },
-  "last_run": "2026-12-27",
+  "last_run": "2026-12-28",
   "last_discovery": {
     "wikidata_people": 1536,
     "wikidata_works": 434,
     "performers_searched": 0,
-    "total_tmdb_candidates": 1693,
+    "total_tmdb_candidates": 1694,
     "exact_title_searches": 0,
     "exact_title_matches": 0,
     "matched_by_source": {}
@@ -11944,15 +11944,17 @@
     "kevin james": "2026-12-26",
     "larry the cable guy": "2026-12-26",
     "trevor noah": "2026-12-27",
-    "shane mauss": "2026-12-27"
+    "shane mauss": "2026-12-27",
+    "sam tallent": "2026-12-28",
+    "kevin bridges": "2026-12-28"
   },
-  "youtube_last_run": "2026-12-27",
+  "youtube_last_run": "2026-12-28",
   "youtube_last_discovery": {
     "queries_completed": 6,
     "daily_queries_used": 6,
     "daily_query_budget": 6,
-    "videos_checked": 886,
-    "new_candidates": 36,
+    "videos_checked": 847,
+    "new_candidates": 34,
     "channels_scanned": 6,
     "quota_or_connection_blocked": false
   },
@@ -12185,7 +12187,7 @@
   },
   "last_discovery_title_searches": 0,
   "credited_works_count": 56,
-  "youtube_daily_date": "2026-12-27",
+  "youtube_daily_date": "2026-12-28",
   "youtube_daily_queries": 6,
   "youtube_set_searched": {
     "ian fidance": "2026-11-24",
@@ -12248,7 +12250,9 @@
     "chelsea peretti": "2026-12-26",
     "ali siddiq": "2026-12-26",
     "kevin james": "2026-12-27",
-    "larry the cable guy": "2026-12-27"
+    "larry the cable guy": "2026-12-27",
+    "trevor noah": "2026-12-28",
+    "shane mauss": "2026-12-28"
   },
   "youtube_searched_titles": {
     "Q4658588": "2026-11-24",
@@ -12315,7 +12319,9 @@
     "Q6037962": "2026-12-26",
     "Q116470857": "2026-12-26",
     "Q142345541": "2026-12-27",
-    "Q7811094": "2026-12-27"
+    "Q7811094": "2026-12-27",
+    "Q18326251": "2026-12-28",
+    "Q7923066": "2026-12-28"
   },
   "youtube_general_searched": "2026-12-25",
   "youtube_general_rotation": 3,
@@ -12325,20 +12331,20 @@
       "checked": "2026-12-27"
     },
     "UCJ9hfZ2sU7jFT9isA2rN58Q": {
-      "page": "EAAaH1BUOkNNd0lJaEEzT0VNNFJUWTNNek5HTmtaQk5qWXo",
-      "checked": "2026-12-26"
+      "page": "EAAaH1BUOkNQNElJaEF3TWtFNFEwWTRPVFF3TWpORk56UXc",
+      "checked": "2026-12-28"
     },
     "UCMpmSyI1e_6tf5ctDY547xw": {
-      "page": "EAAaH1BUOkNKWUJJaEEyT1RZMU5FWXdPVE5CUVRZNE5UUXo",
-      "checked": "2026-12-26"
+      "page": "EAAaH1BUOkNNZ0JJaEF3T0RJeU1rTXlSVGxGUVVWR1JUaEY",
+      "checked": "2026-12-28"
     },
     "UCObk_g1hQBy0RKKriVX_zOQ": {
-      "page": "EAAaH1BUOkNMWUhJaEJDTlROQ01UUXdORFEwUlVNeE4wVkM",
-      "checked": "2026-12-26"
+      "page": "EAAaH1BUOkNPZ0hJaEF6T1RBd05rRkJRelkxUWpSRlFqY3k",
+      "checked": "2026-12-28"
     },
     "UCtw7q4SyOeoCwM1i_3x8lDg": {
-      "page": "EAAaH1BUOkNOSUdJaEEyTmpWRVJrWXlOVGszTXpaQ1FUUXc",
-      "checked": "2026-12-26"
+      "page": "EAAaH1BUOkNJUUhJaEEwUVRGRVFqUXpOamREUVRVNU5EUkc",
+      "checked": "2026-12-28"
     },
     "UCvlVuntLjdURVD3b3Hx7kxw": {
       "page": "EAAaH1BUOkNPNEZJaEE1UVVRMk9UaEVOek00TlRGR1JrVkI",
@@ -12350,7 +12356,7 @@
     },
     "UCyQ3OZzpD5Vh6YBUfejR4eA": {
       "page": "",
-      "checked": "2026-12-25"
+      "checked": "2026-12-28"
     },
     "UCXe71uKL96wbG-OZbDrQU2Q": {
       "page": "EAAaH1BUOkNPNEZJaEEyUlVOQ00wUXdPVUk1UXpCRlJVTkM",
@@ -12365,15 +12371,15 @@
       "checked": "2026-12-27"
     },
     "UCEBzHKX-rcyfAzAwftOWMMA": {
-      "page": "EAAaH1BUOkNLWUVJaEF5T0VFeU9FVTVNell5UTBNNVJEa3g",
-      "checked": "2026-12-26"
+      "page": "EAAaH1BUOkNOZ0VJaEJFTURaQ1JFWXlOelUxTmtGQk9VVkU",
+      "checked": "2026-12-28"
     },
     "UCBZo4bO6K7JKnIv6HBWhkzg": {
       "page": "EAAaH1BUOkNQUURJaEJFTWpNMk1qSTBOa016UVVRMVJqZEU",
       "checked": "2026-12-27"
     }
   },
-  "youtube_channel_scan_date": "2026-12-27",
+  "youtube_channel_scan_date": "2026-12-28",
   "language_backfill_attempts": {
     "823754": "2026-11-24",
     "508933": "2026-11-24",

@@ -254,6 +254,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "standupyt_pREuynsdiYo",
+      "type": "movie",
+      "name": "Ron Funches: Giggle Fit - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/pREuynsdiYo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/pREuynsdiYo/hqdefault.jpg",
+      "description": "Ron Funches · 61 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "standupyt_KKzEkqLZs1E",
       "type": "movie",
       "name": "Ron Funches | Eat Cookies & Die (Full Comedy Special) [YouTube]",
@@ -344,13 +353,6 @@
       "name": "Rory Scovel: Improvised in Brooklyn",
       "poster": "https://image.tmdb.org/t/p/w500/vdlz9clK50eadRmE6xLzIjPCwba.jpg",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0865521",
-      "type": "movie",
-      "name": "Roseanne Barr: Blonde and Bitchin'",
-      "poster": "https://image.tmdb.org/t/p/w500/cUkQQnfPTonMXRroZzCyw11eKXr.jpg",
-      "releaseInfo": "2006"
     }
   ]
 }

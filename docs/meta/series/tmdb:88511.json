@@ -13,6 +13,62 @@
         "season": 1,
         "episode": 1,
         "released": "2019-04-09T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:88511:1:2",
+        "title": "Criminality",
+        "season": 1,
+        "episode": 2,
+        "released": "2019-04-26T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Criminality."
+      },
+      {
+        "id": "tmdb:88511:1:3",
+        "title": "Wokeness",
+        "season": 1,
+        "episode": 3,
+        "released": "2019-05-03T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Wokeness."
+      },
+      {
+        "id": "tmdb:88511:1:4",
+        "title": "Toxic Masculinity",
+        "season": 1,
+        "episode": 4,
+        "released": "2019-05-10T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Toxic Masculinity."
+      },
+      {
+        "id": "tmdb:88511:1:5",
+        "title": "Self Care",
+        "season": 1,
+        "episode": 5,
+        "released": "2019-05-17T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Self Care."
+      },
+      {
+        "id": "tmdb:88511:1:6",
+        "title": "Money",
+        "season": 1,
+        "episode": 6,
+        "released": "2019-05-24T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Money."
+      },
+      {
+        "id": "tmdb:88511:1:7",
+        "title": "Representation",
+        "season": 1,
+        "episode": 7,
+        "released": "2019-05-31T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Representation."
+      },
+      {
+        "id": "tmdb:88511:1:8",
+        "title": "Fear",
+        "season": 1,
+        "episode": 8,
+        "released": "2019-05-31T00:00:00.000Z",
+        "overview": "Stand-up performance featuring Fear."
       }
     ]
   }

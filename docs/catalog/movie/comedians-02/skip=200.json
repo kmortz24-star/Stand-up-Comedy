@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tmdb:801963",
+      "type": "movie",
+      "name": "One Night Stand: D.L. Hughley",
+      "poster": "https://image.tmdb.org/t/p/w500/4K7Mx37LQI0bPZs7g9OmbagJVMH.jpg",
+      "releaseInfo": "1992"
+    },
+    {
       "id": "tt0233511",
       "type": "movie",
       "name": "D.L. Hughley: Going Home",
