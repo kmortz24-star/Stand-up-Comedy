@@ -10,7 +10,7 @@
     "NOPQR",
     "STUVWXYZ"
   ],
-  "weekly_roulette_count": 60,
+  "weekly_roulette_count": 120,
   "weekly_hidden_gems_count": 30,
   "weekly_viral_rising_count": 30,
   "new_specials_months": 18,
@@ -485,7 +485,7 @@
     "tt9622158",
     "tt9833154"
   ],
-  "roulette_group_size": 15,
+  "roulette_group_size": 30,
   "roulette_groups": {
     "well_known": [
       "Bill Burr",
