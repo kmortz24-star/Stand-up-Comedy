@@ -338,8 +338,8 @@ def ranked_specials(records: list[dict], config: dict) -> tuple[list[dict], list
     """Top Rated rewards rating consensus; Fan Favorites also values reputation.
 
     Use Bayesian shrinkage so a very small vote sample doesn't dominate;
-    Fan Favorites adds a modest, transparent A/B-comedian prior rather than
-    manually forcing in any one performer. This is an editorial proxy, not a
+    Fan Favorites prioritizes voting participation, career recognition and
+    popularity above the existing quality floor. This is an editorial proxy, not a
     measurement of social-media followers or a real audience poll.
     """
     rated_limit = int(config.get("ranked_list_size", 150))
@@ -381,26 +381,58 @@ def ranked_specials(records: list[dict], config: dict) -> tuple[list[dict], list
     )]
     tiers = config.get("roulette_groups", {})
     tier_bonuses = {}
-    for group, bonus in (("well_known", 0.45), ("b_tier", 0.30), ("classic_older", 0.30)):
+    for group, bonus in (("well_known", 1.8), ("b_tier", 0.8), ("classic_older", 0.9)):
         for name in tiers.get(group, []):
             tier_bonuses[norm(name)] = max(tier_bonuses.get(norm(name), 0), bonus)
     for name in config.get("coverage_priority", {}).get("established_extra", []):
-        tier_bonuses[norm(name)] = max(tier_bonuses.get(norm(name), 0), 0.25)
+        tier_bonuses[norm(name)] = max(tier_bonuses.get(norm(name), 0), 0.65)
+
+    # Estimate recognition from the performer's three most-voted eligible
+    # specials, not sheer filmography size or social-media follower counts.
+    career_votes = defaultdict(list)
+    for record in pool:
+        career_votes[norm(record["performer"])].append(int(record.get("vote_count") or 0))
+    career_reach = {person: sum(sorted(votes, reverse=True)[:3])
+                    for person, votes in career_votes.items()}
 
     def fan_score(record):
         vote_count = int(record.get("vote_count") or 0)
-        performer_bonus = tier_bonuses.get(norm(record.get("performer") or ""), 0)
-        return (weighted_rating(record, 25, 6.6)
-                + 0.11 * math.log10(vote_count + 1) + performer_bonus)
+        person = norm(record.get("performer") or "")
+        performer_bonus = tier_bonuses.get(person, 0)
+        return (0.45 * weighted_rating(record, 25, 6.6)
+                + 1.65 * math.log10(vote_count + 1)
+                + 1.15 * math.log10(1 + career_reach.get(person, 0))
+                + 0.30 * math.log10(1 + max(0, float(record.get("popularity") or 0)))
+                + performer_bonus)
 
     fan_favorites.sort(key=lambda r: (
         -fan_score(r),
-        -float(r.get("vote_average") or 0),
         -int(r.get("vote_count") or 0),
+        -float(r.get("vote_average") or 0),
         norm(display_title(r)),
+        r["id"],
     ))
     return top_rated[:rated_limit], fan_favorites[:fan_limit]
 
+
+def weekly_fan_favorites(records: list[dict], today: date) -> list[dict]:
+    """Rotate the entire high-quality fan-favorite pool once per ISO week.
+
+    A stable per-ID hash means daily metadata refreshes do not reshuffle the
+    relative order of retained titles. Avoid clusters of the same performer
+    where possible, without quotas, rank protection, or excluding Top Rated.
+    """
+    week = today.isocalendar()
+    salt = f"{week.year}-W{week.week}-fan-favorites"
+    remaining = sorted(records, key=lambda r: hashlib.sha256(
+        f"{salt}-{r['id']}".encode()).digest())
+    result = []
+    while remaining:
+        recent = {performer_sort_name(r["performer"]) for r in result[-2:]}
+        index = next((i for i, r in enumerate(remaining)
+                      if performer_sort_name(r["performer"]) not in recent), 0)
+        result.append(remaining.pop(index))
+    return result
 
 def month_window_start(today: date, months: int) -> date:
     year = today.year
@@ -610,6 +642,7 @@ def categories(records: list[dict], config: dict, today: date | None = None, *, 
     # actual installed addon's config enables the new catalogs and ordering.
     if config.get("enable_ranked_150", False):
         rated, favorites = ranked_specials(accepted, config)
+        favorites = weekly_fan_favorites(favorites, today)
         outputs = [
             ("new-specials", "New Specials", new),
             ("top-150-rated", "Top Rated", rated),
@@ -918,7 +951,7 @@ def build(records: list[dict], config: dict, out_dir: Path, today: date | None =
         report["rankings"] = {
             "source": "TMDB audience vote_average + vote_count",
             "top_rated": f"Bayesian-weighted TMDB average (25-vote prior of 6.5), minimum {config.get('top_rated_min_votes', 20)} votes; top {config.get('ranked_list_size', 150)}",
-            "fan_favorites": f"Bayesian-weighted TMDB ratings plus participation and modest A/B-roster bonus; top {config.get('fan_favorites_size', config.get('ranked_list_size', 150))}; editorial proxy, not a dedicated audience poll",
+            "fan_favorites": f"Popularity/participation and career recognition-led pool, with Bayesian quality weighting and a minimum rating; weekly deterministic rotation of top {config.get('fan_favorites_size', config.get('ranked_list_size', 150))}; editorial proxy, not a dedicated audience poll",
             "overlap_allowed": True,
             "language_filter": "Exclude explicitly non-English metadata; records missing original_language remain eligible until refreshed" if config.get("rankings_english_only", False) else "All languages",
         }
