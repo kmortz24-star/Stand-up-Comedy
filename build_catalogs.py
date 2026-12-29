@@ -222,7 +222,7 @@ ROULETTE_TIERS = ("well_known", "b_tier", "classic_older", "discovery")
 
 
 def weekly_roulette(records: list[dict], config: dict, today: date) -> tuple[list[dict], dict]:
-    """Pick a balanced 15/15/15/15 weekly mix, then shuffle without tier blocks.
+    """Pick configured weekly tier quotas, then shuffle without tier blocks.
 
     The first three tier pools are intentionally curated by comedian, not by
     special release year. Discovery pulls from other well-rated performers.
@@ -235,9 +235,13 @@ def weekly_roulette(records: list[dict], config: dict, today: date) -> tuple[lis
         return selected, {}
 
     group_size = int(config.get("roulette_group_size", 15))
-    requested = int(config.get("weekly_roulette_count", 4 * group_size))
-    if group_size < 1 or requested != 4 * group_size:
-        raise ValueError("weekly_roulette_count must equal four times roulette_group_size")
+    quotas = config.get("roulette_tier_counts", {tier: group_size for tier in ROULETTE_TIERS})
+    if set(quotas) != set(ROULETTE_TIERS):
+        raise ValueError("roulette_tier_counts must specify all four tiers")
+    quotas = {tier: int(quotas[tier]) for tier in ROULETTE_TIERS}
+    requested = int(config.get("weekly_roulette_count", sum(quotas.values())))
+    if min(quotas.values()) < 1 or requested != sum(quotas.values()):
+        raise ValueError("weekly_roulette_count must equal the sum of positive tier counts")
 
     membership = {}
     for tier in ROULETTE_TIERS:
@@ -272,10 +276,26 @@ def weekly_roulette(records: list[dict], config: dict, today: date) -> tuple[lis
     chosen = []
     details = {}
     for tier in ROULETTE_TIERS:
-        picks = take_distinct_performers(by_tier[tier], group_size, f"roulette-{tier}", today)
+        target = quotas[tier]
+        picks = take_distinct_performers(by_tier[tier], target, f"roulette-{tier}", today)
+        if len(picks) < target and config.get("roulette_allow_repeat_performer", False):
+            # Fill only after distinct performers have had a chance. Each
+            # subsequent pass selects at most one unused title per performer.
+            used_ids = {r["id"] for r in picks}
+            pass_no = 1
+            while len(picks) < target:
+                remaining = [r for r in by_tier[tier] if r["id"] not in used_ids]
+                extra = take_distinct_performers(remaining, target - len(picks),
+                                                 f"roulette-{tier}-extra-{pass_no}", today)
+                if not extra:
+                    break
+                picks.extend(extra)
+                used_ids.update(r["id"] for r in extra)
+                pass_no += 1
         chosen.extend(picks)
         details[tier] = {
-            "target": group_size,
+            "target": target,
+            "distinct_selected_comedians": len({performer_sort_name(r["performer"]) for r in picks}),
             "selected": len(picks),
             "available_comedians": len(available_by_tier[tier]),
             "selected_comedians": [r["performer"] for r in picks],
