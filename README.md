@@ -6,8 +6,8 @@ A GitHub Pages-hosted, Stremio-compatible catalog for Nuvio. TMDB movie specials
 
 1. New Specials
 2. Top Rated — up to 200 TMDB-rated specials
-3. Fan Favorites — up to 200 audience favorites; overlap with Top Rated is allowed
-4. Comedy Roulette — 60 weekly picks, targeting 15 different comedians per tier (well known / B-tier / classic / discovery)
+3. Fan Favorites — up to 200 popularity- and comedian-recognition-led favorites, rotated weekly; overlap with Top Rated is allowed
+4. Comedy Roulette — 120 weekly picks: 55 well-known, 30 B-tier, 15 classic, 20 discovery; distinct performers first, then unique additional specials if needed
 5. Hidden Gems — 30 weekly picks
 6. Comedy Legends
 7. Viral & Rising Comedians
@@ -39,7 +39,7 @@ This will not find *every* special in every catalog, and some sources may lack p
 - Repairs explicit performer labels such as `Comedy Central Presents: Dave Attell`, and names that appear before a clear title separator; known names come from cached specials, configured comedians and the Wikidata roster.
 - Keeps the presenting host separate from the featured comedian when the title explicitly names both (such as Gabriel Iglesias presenting Rick Gutierrez).
 - Places roasts/group events in their dedicated row, not automatically into a comedian's solo alphabetical list.
-- Preserves the 60-item weekly Roulette layout, 200 Top Rated and 200 Fan Favorites rows and stable alphabet/catalog IDs.
+- Preserves 120 weekly Roulette picks, 200 Top Rated and 200 weekly rotating Fan Favorites, and stable alphabet/catalog IDs.
 
 The underlying TMDB data remains available in `data/specials.json` for reconsideration; low ratings do not permanently delete it.
 
