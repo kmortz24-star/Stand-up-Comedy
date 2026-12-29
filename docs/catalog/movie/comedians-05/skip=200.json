@@ -100,6 +100,13 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1892695",
+      "type": "movie",
+      "name": "Matt Richardson: Brash",
+      "poster": "https://image.tmdb.org/t/p/w500/zpJmAdx4cyJo4BTg8pGMcUXN1CH.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt16711670",
       "type": "movie",
       "name": "Matt Rife: Only Fans",
@@ -369,15 +376,6 @@
       "name": "Michelle Wolf: The Well",
       "poster": "https://image.tmdb.org/t/p/w500/mY1dUsGEYrDzbPTrIW56r48xH2q.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_IZ0wg6oxIO0",
-      "type": "movie",
-      "name": "Michelle Wolf - \"For Linda\" A YouTube Comedy Special [YouTube]",
-      "poster": "https://i.ytimg.com/vi/IZ0wg6oxIO0/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/IZ0wg6oxIO0/hqdefault.jpg",
-      "description": "Michelle Wolf · 57 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
     }
   ]
 }

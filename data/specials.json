@@ -22303,12 +22303,12 @@
     "performer": "Pete Correale",
     "release_date": "2026-08-01",
     "poster_path": "/xZwzbTqwQDJxy00Xp22reaJ1E5g.jpg",
-    "popularity": 0.0388,
+    "popularity": 0.2798,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-29"
   },
   {
     "id": "tt2828960",
@@ -22597,12 +22597,12 @@
     "performer": null,
     "release_date": "2026-12-11",
     "poster_path": "/2OHtYz3LUjKPWcl0h6YqZErA2jq.jpg",
-    "popularity": 0.397,
+    "popularity": 2.3114,
     "original_language": "es",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-29"
   },
   {
     "id": "tmdb:1874474",
@@ -22779,12 +22779,12 @@
     "performer": null,
     "release_date": "",
     "poster_path": "/cdjxM8E0ocsclhuaKnyIsxCy7Q1.jpg",
-    "popularity": 0.0583,
+    "popularity": 0.0753,
     "original_language": "en",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-29"
   },
   {
     "id": "tmdb:1887765",
@@ -22841,6 +22841,20 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-28"
+  },
+  {
+    "id": "tmdb:1892695",
+    "tmdb_id": 1892695,
+    "title": "Matt Richardson: Brash",
+    "performer": "Matt Richardson",
+    "release_date": "2026-06-05",
+    "poster_path": "/zpJmAdx4cyJo4BTg8pGMcUXN1CH.jpg",
+    "popularity": 0.0,
+    "original_language": "en",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "tags": [],
+    "last_checked": "2026-12-29"
   },
   {
     "id": "tt0808179",

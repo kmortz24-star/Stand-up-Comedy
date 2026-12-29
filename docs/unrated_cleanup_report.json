@@ -3,8 +3,8 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1689,
-    "remaining_alphabetical_movies": 1349,
+    "original_alphabetical_movies": 1690,
+    "remaining_alphabetical_movies": 1350,
     "unrated_movies_hidden": 340,
     "unrated_established_movies_kept": 147
   },
@@ -599,13 +599,13 @@
     },
     {
       "id": "tmdb:1354467",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael: 41 Minutes of Stand-Up",
       "release_date": ""
     },
     {
       "id": "tmdb:1097047",
-      "performer": "Drew Michael",
+      "performer": "drew michael",
       "title": "Drew Michael: Lovely",
       "release_date": "2013-05-17"
     },
@@ -1157,13 +1157,13 @@
     },
     {
       "id": "tmdb:367345",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just for Laughs Stand Up, Vol. 2: On the Edge",
       "release_date": "2006-01-01"
     },
     {
       "id": "tmdb:456407",
-      "performer": "Just for Laughs",
+      "performer": "Just For Laughs",
       "title": "Just For Laughs: Working Class Comics",
       "release_date": "2009-01-01"
     },

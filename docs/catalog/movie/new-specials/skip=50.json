@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "tt42057132",
+      "type": "movie",
+      "name": "Jack Tucker: Comedy Standup Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/2qqZYQj03Lr8RtUoENO8FBqCZzL.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt38575417",
       "type": "movie",
       "name": "Nikki Glaser: Good Girl",
@@ -341,13 +348,6 @@
       "type": "movie",
       "name": "Ali Siddiq: The Animated PTA Special",
       "poster": "https://image.tmdb.org/t/p/w500/uI2Vg7Wt54I44EpuxwmmNoAGB0L.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39115106",
-      "type": "movie",
-      "name": "Daniel Sloss: Can't",
-      "poster": "https://image.tmdb.org/t/p/w500/gea21k4O07TUoHzgHfNr1RMJtxg.jpg",
       "releaseInfo": "2025"
     }
   ]

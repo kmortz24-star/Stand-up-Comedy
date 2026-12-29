@@ -1,23 +1,23 @@
 {
   "counts": {
-    "New Specials": 151,
+    "New Specials": 152,
     "Top Rated": 200,
     "Fan Favorites": 200,
     "Comedy Roulette": 60,
-    "Hidden Gems": 269,
+    "Hidden Gems": 272,
     "Comedy Legends": 77,
-    "Viral & Rising Comedians": 187,
+    "Viral & Rising Comedians": 193,
     "Roasts & Comedy Events": 69,
     "Comedians AB": 257,
     "CD": 247,
     "EFGHI": 207,
     "J": 243,
-    "KLM": 298,
+    "KLM": 299,
     "NOPQR": 234,
     "STUVWXYZ": 235,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3105,
+  "total_unique_records": 3106,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1060,8 +1060,8 @@
     "policy": "Hide zero-vote movies by comics outside the curated A/B roster",
     "applies_to": "All movie catalogs built from the accepted performer pool; not TV or YouTube",
     "reversible": true,
-    "original_alphabetical_movies": 1689,
-    "remaining_alphabetical_movies": 1349,
+    "original_alphabetical_movies": 1690,
+    "remaining_alphabetical_movies": 1350,
     "unrated_movies_hidden": 340,
     "unrated_established_movies_kept": 147
   },
@@ -1108,8 +1108,8 @@
       "The Comedy Lineup": 16,
       "Gotham Comedy Live": 135,
       "Premium Blend": 97,
-      "Comedy Now!": 6,
       "John Oliver's New York Stand-Up Show": 26,
+      "Comedy Now!": 6,
       "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
       "The Degenerates": 12,
@@ -1125,8 +1125,8 @@
     "unverified_playback": true,
     "fallback": "YouTube external link",
     "counts": {
-      "viral_and_rising_added": 182,
-      "hidden_gems_added": 239,
+      "viral_and_rising_added": 188,
+      "hidden_gems_added": 242,
       "alphabetical_full_specials_added": 372
     }
   },
