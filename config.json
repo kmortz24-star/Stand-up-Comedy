@@ -486,6 +486,13 @@
     "tt9833154"
   ],
   "roulette_group_size": 30,
+  "roulette_tier_counts": {
+    "well_known": 55,
+    "b_tier": 30,
+    "classic_older": 15,
+    "discovery": 20
+  },
+  "roulette_allow_repeat_performer": true,
   "roulette_groups": {
     "well_known": [
       "Bill Burr",
