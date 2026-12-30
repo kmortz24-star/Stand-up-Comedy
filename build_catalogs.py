@@ -882,9 +882,21 @@ def build(records: list[dict], config: dict, out_dir: Path, today: date | None =
     for record in records:
         if record.get("id") in published_movies and str(record.get("tmdb_id", "")).isdigit():
             youtube_allow["movie"].add("tmdb:" + str(record["tmdb_id"]))
+    # Map every published IMDb movie ID to its TMDB identity so the
+    # gateway can exclude titles shared with either Movie Central app.
+    movie_tmdb = {
+        str(record["id"]): str(record["tmdb_id"])
+        for record in records
+        if record.get("id") in published_movies
+        and str(record.get("tmdb_id", "")).isdigit()
+    }
+    for ident in youtube_allow["movie"]:
+        if ident.startswith("tmdb:"):
+            movie_tmdb[ident] = ident.split(":", 1)[1]
     write_json(out_dir / "youstream-allowlist.json", {
         "version": 1, "movie": sorted(youtube_allow["movie"]),
-        "series": sorted(youtube_allow["series"])
+        "series": sorted(youtube_allow["series"]),
+        "movie_tmdb": movie_tmdb,
     })
     report = {"counts": counts, "total_unique_records": len(unique_records(records)), "needs_review": unassigned}
     if config.get("alphabet_unrated_only_established", False):
