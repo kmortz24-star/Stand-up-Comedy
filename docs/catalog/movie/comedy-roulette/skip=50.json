@@ -1,18 +1,248 @@
 {
   "metas": [
     {
-      "id": "tt28033159",
+      "id": "tt6648926",
       "type": "movie",
-      "name": "Matteo Lane: Hair Plugs & Heartache",
-      "poster": "https://image.tmdb.org/t/p/w500/wNEuZAkT9zt52vAj0PgRf88DfAG.jpg",
+      "name": "Dave Chappelle: The Age of Spin",
+      "poster": "https://image.tmdb.org/t/p/w500/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt2573024",
+      "type": "movie",
+      "name": "Rhod Gilbert: The Man With The Flaming Battenberg Tattoo",
+      "poster": "https://image.tmdb.org/t/p/w500/xA4o2Oc86bmqpNpLU9LFXj8c2Q9.jpg",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt33081211",
+      "type": "movie",
+      "name": "Adam Sandler: Love You",
+      "poster": "https://image.tmdb.org/t/p/w500/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt1190722",
+      "type": "movie",
+      "name": "Louis C.K.: Chewed Up",
+      "poster": "https://image.tmdb.org/t/p/w500/jJpTrCHb4ETP2zzjA5RQgJHBxed.jpg",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt10521638",
+      "type": "movie",
+      "name": "Whitney Cummings: Can I Touch It?",
+      "poster": "https://image.tmdb.org/t/p/w500/pxDekfQeobu7zONfRGzA5vy0RxL.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt11168100",
+      "type": "movie",
+      "name": "Seth Meyers: Lobby Baby",
+      "poster": "https://image.tmdb.org/t/p/w500/cOkN2Mfw76HkZRvS3kQqDeTqhrf.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt3794552",
+      "type": "movie",
+      "name": "Whitney Cummings: I Love You",
+      "poster": "https://image.tmdb.org/t/p/w500/6Z861NVOYQByMSPoWYPsfhYnoQb.jpg",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt39367471",
+      "type": "movie",
+      "name": "Taylor Tomlinson: Prodigal Daughter",
+      "poster": "https://image.tmdb.org/t/p/w500/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt4604642",
+      "type": "movie",
+      "name": "Eugene Mirman: Vegan on His Way to the Complain Store",
+      "poster": "https://image.tmdb.org/t/p/w500/hJBA7wJbJjZyMYikupeF76PSHtu.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt27443713",
+      "type": "movie",
+      "name": "Sarah Silverman: Someone You Love",
+      "poster": "https://image.tmdb.org/t/p/w500/tDR5rQi3d6fzoAoh43Tsg4LlFGl.jpg",
       "releaseInfo": "2023"
     },
     {
-      "id": "tt36421934",
+      "id": "tt1588412",
       "type": "movie",
-      "name": "Ralph Barbosa: Planet Bosa",
-      "poster": "https://image.tmdb.org/t/p/w500/pba4mTD4WyYtaSe2WI8aB04xHIa.jpg",
+      "name": "Aziz Ansari: Intimate Moments for a Sensual Evening",
+      "poster": "https://image.tmdb.org/t/p/w500/nx5WPhgoGLM8U6xhPFA4r1rNsHH.jpg",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt4669186",
+      "type": "movie",
+      "name": "Kevin Hart: What Now?",
+      "poster": "https://image.tmdb.org/t/p/w500/lFg4tx0jAYkgrcm1bPBlM0FbQvH.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt5066574",
+      "type": "movie",
+      "name": "Ali Wong: Baby Cobra",
+      "poster": "https://image.tmdb.org/t/p/w500/8stTLVktSAATgFdCeaEUSh6WU2j.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt30088797",
+      "type": "movie",
+      "name": "Ricky Gervais: Armageddon",
+      "poster": "https://image.tmdb.org/t/p/w500/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt27219603",
+      "type": "movie",
+      "name": "Jimmy O. Yang: Guess How Much?",
+      "poster": "https://image.tmdb.org/t/p/w500/cFAFtCrSb9JzxmUhP9SLC7hV1be.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt3833400",
+      "type": "movie",
+      "name": "Robert Kelly: Live at the Village Underground",
+      "poster": "https://image.tmdb.org/t/p/w500/ehYwNOW9OkOKB24X8ExdvGkChjc.jpg",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt6264486",
+      "type": "movie",
+      "name": "Kathleen Madigan: Bothering Jesus",
+      "poster": "https://image.tmdb.org/t/p/w500/wUj9yz24ZgfqTJifoT3YPz6Olqv.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt0894116",
+      "type": "movie",
+      "name": "Steve Harvey - HBO Comedy Half-Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/jSmtWaBsqWtbR1IvyjMrcKMLTt0.jpg",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0391525",
+      "type": "movie",
+      "name": "Wanda Sykes: Tongue Untied",
+      "poster": "https://image.tmdb.org/t/p/w500/jeMGHHCFVWOrniAnW2ld618voD3.jpg",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt5066564",
+      "type": "movie",
+      "name": "Theo Von: No Offense",
+      "poster": "https://image.tmdb.org/t/p/w500/bXlygET5oc2ElepvYHJ2lW37wEX.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt5192124",
+      "type": "movie",
+      "name": "Bo Burnham: Make Happy",
+      "poster": "https://image.tmdb.org/t/p/w500/qVThhskXZZHDfj4m8jOx2CxIVIW.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt8005338",
+      "type": "movie",
+      "name": "Chris Rock: Tamborine",
+      "poster": "https://image.tmdb.org/t/p/w500/AdL5Vu9GcBlyC9T9bowojEOFs8X.jpg",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt2345308",
+      "type": "movie",
+      "name": "Steve Harvey's Grand Finale",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt32345083",
+      "type": "movie",
+      "name": "Jo Koy: Live from Brooklyn",
+      "poster": "https://image.tmdb.org/t/p/w500/vvB6YrPAKrutoiPh7qhRey3f3nq.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt0249535",
+      "type": "movie",
+      "name": "George Carlin: George's Best Stuff",
+      "poster": "https://image.tmdb.org/t/p/w500/w8Cz07ewoPhj1aGIxVG8ZsBsqph.jpg",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "tt50828463",
+      "type": "movie",
+      "name": "Nate Bargatze: Good for Nathan",
+      "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt29416028",
+      "type": "movie",
+      "name": "Pete Holmes: I Am Not for Everyone",
+      "poster": "https://image.tmdb.org/t/p/w500/9QLh2P4u0z0kJHH706PnQTkHMkM.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt4653606",
+      "type": "movie",
+      "name": "Nate Bargatze: Full Time Magic",
+      "poster": "https://image.tmdb.org/t/p/w500/1s4RGBJrXKBwGRv73Dcqsoak91X.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt1037855",
+      "type": "movie",
+      "name": "Steven Wright: Wicker Chairs and Gravity",
+      "poster": "https://image.tmdb.org/t/p/w500/8mXkAqynH8BUBsVpNYO3gq7bO9U.jpg",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "tt0432719",
+      "type": "movie",
+      "name": "Artie Lange: It's the Whiskey Talkin'",
+      "poster": "https://image.tmdb.org/t/p/w500/6CM9ltYaEr2Th4EDUcClqm84jzA.jpg",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt32767869",
+      "type": "movie",
+      "name": "Ricky Gervais: Mortality",
+      "poster": "https://image.tmdb.org/t/p/w500/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tt1809315",
+      "type": "movie",
+      "name": "Nick Kroll: Thank You Very Cool",
+      "poster": "https://image.tmdb.org/t/p/w500/5zDfDHy7q8frUoeS6rIJNWIOEj0.jpg",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt41975820",
+      "type": "movie",
+      "name": "Stavros Halkias: Uncle Stav",
+      "poster": "https://image.tmdb.org/t/p/w500/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1476883",
+      "type": "movie",
+      "name": "Chad Daniels: For Reels",
+      "poster": "https://image.tmdb.org/t/p/w500/y5OGrwpwowTxpPBUccpyJzBEsBb.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt12357266",
+      "type": "movie",
+      "name": "Jo Koy: In His Elements",
+      "poster": "https://image.tmdb.org/t/p/w500/zx7kOO45cNcE8ag5co9uzYRmUd3.jpg",
+      "releaseInfo": "2020"
     },
     {
       "id": "tt3486648",
@@ -22,53 +252,102 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tt3041030",
+      "id": "tt9770590",
       "type": "movie",
-      "name": "Chris Porter: Ugly and Angry",
-      "poster": "https://image.tmdb.org/t/p/w500/8Zlmi9O1uZRWALvGgBAYmo0FYd5.jpg",
+      "name": "Amy Schumer: Growing",
+      "poster": "https://image.tmdb.org/t/p/w500/uQa9lkX1fYCpsG5Uq8ONOsqlbQw.jpg",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt31529613",
+      "type": "movie",
+      "name": "Dan Soder: On the Road",
+      "poster": "https://image.tmdb.org/t/p/w500/2wxEdFsNGz2CbG0fkAIfICatRkF.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt23711530",
+      "type": "movie",
+      "name": "Chelsea Handler: Revolution",
+      "poster": "https://image.tmdb.org/t/p/w500/bL0bA4aZqml7BjTSRWH8uh2UvyC.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt12588160",
+      "type": "movie",
+      "name": "Jim Jefferies: Intolerant",
+      "poster": "https://image.tmdb.org/t/p/w500/h4lRLoaeISvLncMVwGt8BcecGIM.jpg",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt0867339",
+      "type": "movie",
+      "name": "Paul Mooney: Know Your History - Jesus Is Black... So Was Cleopatra",
+      "poster": "https://image.tmdb.org/t/p/w500/8lZSTctMabsQTiQ4NmhBHTcpxPt.jpg",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt3740404",
+      "type": "movie",
+      "name": "David Spade: My Fake Problems",
+      "poster": "https://image.tmdb.org/t/p/w500/hgLpUDbiGwdCgZzjHJt9bIgHcXk.jpg",
       "releaseInfo": "2014"
     },
     {
-      "id": "tt2519318",
+      "id": "tt6948354",
       "type": "movie",
-      "name": "Joan Rivers: Don't Start with Me",
-      "poster": "https://image.tmdb.org/t/p/w500/rRoaJow1NCKsxGycS78YccNybrf.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt0814187",
-      "type": "movie",
-      "name": "Lewis Black: Red, White & Screwed",
-      "poster": "https://image.tmdb.org/t/p/w500/8HfmL7Hxub7ZwMBKjo4UpB6Dq5f.jpg",
-      "releaseInfo": "2006"
-    },
-    {
-      "id": "tt28741830",
-      "type": "movie",
-      "name": "Shane Gillis: Beautiful Dogs",
-      "poster": "https://image.tmdb.org/t/p/w500/8SYsQOur3wAfh1LJf6rvTFpIPHy.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tt27428075",
-      "type": "movie",
-      "name": "Matthew Steven Rife",
-      "poster": "https://image.tmdb.org/t/p/w500/9UoQp2sPmNspsbEKXPCUAzvmhB3.jpg",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tt6562866",
-      "type": "movie",
-      "name": "Trevor Noah: Afraid of the Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/hXbNEZWoK9SeTPwZCXqx9fYrYDF.jpg",
+      "name": "Sarah Silverman: A Speck of Dust",
+      "poster": "https://image.tmdb.org/t/p/w500/bvTyPBdS4tiJ4Nv2zPnT9kAjSoD.jpg",
       "releaseInfo": "2017"
     },
     {
-      "id": "tt5066564",
+      "id": "tt39308444",
       "type": "movie",
-      "name": "Theo Von: No Offense",
-      "poster": "https://image.tmdb.org/t/p/w500/bXlygET5oc2ElepvYHJ2lW37wEX.jpg",
+      "name": "Hannah Berner: None of My Business",
+      "poster": "https://image.tmdb.org/t/p/w500/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt4530184",
+      "type": "movie",
+      "name": "Aziz Ansari: Live at Madison Square Garden",
+      "poster": "https://image.tmdb.org/t/p/w500/jmZKABNheJNx6etJlGTPAvmJce9.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt34253921",
+      "type": "movie",
+      "name": "Fortune Feimster: Crushing It",
+      "poster": "https://image.tmdb.org/t/p/w500/nzr70rq2m82zJc4SbGeFBVa2yuD.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt5352432",
+      "type": "movie",
+      "name": "Hannibal Buress: Comedy Camisado",
+      "poster": "https://image.tmdb.org/t/p/w500/hUuUA4eA3aAwKOrP6JL3vcna6fg.jpg",
       "releaseInfo": "2016"
+    },
+    {
+      "id": "tt36421934",
+      "type": "movie",
+      "name": "Ralph Barbosa: Planet Bosa",
+      "poster": "https://image.tmdb.org/t/p/w500/pba4mTD4WyYtaSe2WI8aB04xHIa.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt18096250",
+      "type": "movie",
+      "name": "Taylor Tomlinson: Look at You",
+      "poster": "https://image.tmdb.org/t/p/w500/de8ZRKr0TEFTuvdvlolIt6bLJUk.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt1954794",
+      "type": "movie",
+      "name": "Russell Peters: The Green Card Tour",
+      "poster": "https://image.tmdb.org/t/p/w500/2iqDAH4zslV4LqNSWbjajvIwESt.jpg",
+      "releaseInfo": "2011"
     }
   ]
 }

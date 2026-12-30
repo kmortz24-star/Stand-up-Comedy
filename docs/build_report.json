@@ -2,19 +2,19 @@
   "counts": {
     "New Specials": 152,
     "Top Rated": 200,
-    "Fan Favorites": 200,
-    "Comedy Roulette": 60,
-    "Hidden Gems": 272,
-    "Comedy Legends": 77,
+    "Fan Favorites": 150,
+    "Comedy Roulette": 120,
+    "Hidden Gems": 277,
+    "Comedy Legends": 86,
     "Viral & Rising Comedians": 193,
     "Roasts & Comedy Events": 69,
     "Comedians AB": 257,
-    "CD": 247,
-    "EFGHI": 207,
-    "J": 243,
-    "KLM": 299,
+    "CD": 248,
+    "EFGHI": 208,
+    "J": 244,
+    "KLM": 300,
     "NOPQR": 234,
-    "STUVWXYZ": 235,
+    "STUVWXYZ": 236,
     "Stand-Up TV Shows": 37
   },
   "total_unique_records": 3106,
@@ -1126,21 +1126,22 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 188,
-      "hidden_gems_added": 242,
-      "alphabetical_full_specials_added": 372
+      "hidden_gems_added": 247,
+      "alphabetical_full_specials_added": 377
     }
   },
   "rankings": {
     "source": "TMDB audience vote_average + vote_count",
     "top_rated": "Bayesian-weighted TMDB average (25-vote prior of 6.5), minimum 20 votes; top 200",
-    "fan_favorites": "Bayesian-weighted TMDB ratings plus participation and modest A/B-roster bonus; top 200; editorial proxy, not a dedicated audience poll",
+    "fan_favorites": "Popularity/participation and career recognition-led pool, with Bayesian quality weighting and a minimum rating; weekly deterministic rotation of top 150; editorial proxy, not a dedicated audience poll",
     "overlap_allowed": true,
     "language_filter": "Exclude explicitly non-English metadata; records missing original_language remain eligible until refreshed"
   },
   "roulette_mix": {
     "well_known": {
-      "target": 15,
-      "selected": 15,
+      "target": 55,
+      "distinct_selected_comedians": 32,
+      "selected": 55,
       "available_comedians": 32,
       "selected_comedians": [
         "Tom Segura",
@@ -1157,13 +1158,54 @@
         "Jimmy Carr",
         "Bill Burr",
         "Adam Sandler",
-        "Shane Gillis"
+        "Shane Gillis",
+        "Dave Chappelle",
+        "Ali Wong",
+        "Sebastian Maniscalco",
+        "Sarah Silverman",
+        "Nate Bargatze",
+        "Amy Schumer",
+        "Bo Burnham",
+        "Bert Kreischer",
+        "Katt Williams",
+        "Aziz Ansari",
+        "Taylor Tomlinson",
+        "Gabriel Iglesias",
+        "Jerry Seinfeld",
+        "Chris Rock",
+        "Whitney Cummings",
+        "John Mulaney",
+        "Seth Meyers",
+        "Bert Kreischer",
+        "Seth Meyers",
+        "Amy Schumer",
+        "Gabriel Iglesias",
+        "Shane Gillis",
+        "Ricky Gervais",
+        "Bo Burnham",
+        "Russell Peters",
+        "Aziz Ansari",
+        "Sarah Silverman",
+        "Jerry Seinfeld",
+        "Chelsea Handler",
+        "Jim Gaffigan",
+        "Taylor Tomlinson",
+        "Dave Chappelle",
+        "Steve Harvey",
+        "Nate Bargatze",
+        "Sebastian Maniscalco",
+        "Whitney Cummings",
+        "Jo Koy",
+        "Chris Rock",
+        "Trevor Noah",
+        "Louis C.K."
       ],
       "not_yet_indexed": []
     },
     "b_tier": {
-      "target": 15,
-      "selected": 15,
+      "target": 30,
+      "distinct_selected_comedians": 30,
+      "selected": 30,
       "available_comedians": 48,
       "selected_comedians": [
         "Moshe Kasher",
@@ -1180,12 +1222,28 @@
         "Ralph Barbosa",
         "Hannibal Buress",
         "Ronny Chieng",
-        "Matt Rife"
+        "Matt Rife",
+        "Tony Hinchcliffe",
+        "Dan Soder",
+        "Marc Maron",
+        "Stavros Halkias",
+        "Jen Kirkman",
+        "Nick Kroll",
+        "Dusty Slay",
+        "Judah Friedlander",
+        "Jimmy O. Yang",
+        "Jessica Kirson",
+        "Fortune Feimster",
+        "Anthony Jeselnik",
+        "Jeff Ross",
+        "David Spade",
+        "Hasan Minhaj"
       ],
       "not_yet_indexed": []
     },
     "classic_older": {
       "target": 15,
+      "distinct_selected_comedians": 15,
       "selected": 15,
       "available_comedians": 50,
       "selected_comedians": [
@@ -1210,8 +1268,9 @@
       ]
     },
     "discovery": {
-      "target": 15,
-      "selected": 15,
+      "target": 20,
+      "distinct_selected_comedians": 20,
+      "selected": 20,
       "available_comedians": 118,
       "selected_comedians": [
         "Jon Richardson Live",
@@ -1228,7 +1287,12 @@
         "Micky Flanagan",
         "Paul Mooney",
         "Jerrod Carmichael",
-        "Sarah Millican"
+        "Sarah Millican",
+        "Margaret Cho",
+        "Leslie Jones",
+        "Steve Martin",
+        "Stewart Lee",
+        "Bill Bailey"
       ]
     }
   },

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "standupyt_BjRW9WhfGgo",
+      "type": "movie",
+      "name": "Dan Soder: Not Special - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/BjRW9WhfGgo/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/BjRW9WhfGgo/hqdefault.jpg",
+      "description": "Dan Soder · 41 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_oUz9V8QeFmY",
       "type": "movie",
       "name": "Dan Tiernan | Full Of Beans (Full Comedy Special) [YouTube]",
@@ -354,15 +363,6 @@
       "background": "https://i.ytimg.com/vi/C-La-8WKpZc/hqdefault.jpg",
       "description": "Dave Chappelle · 89 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "standupyt_mVVeUxx2KjE",
-      "type": "movie",
-      "name": "Dave Chappelle's Full Stand-Up 2026 😂🔥 | Netflix's Counterattack [YouTube]",
-      "poster": "https://i.ytimg.com/vi/mVVeUxx2KjE/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/mVVeUxx2KjE/hqdefault.jpg",
-      "description": "Dave Chappelle · 58 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2026"
     }
   ]
 }

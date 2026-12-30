@@ -1,15 +1,15 @@
 {
   "description": "Evidence-only coverage audit. Zero records does not prove a comedian has no special. Nonzero records do not prove their filmography is complete or that playback works.",
   "summary": {
-    "established_comedians": 207,
+    "established_comedians": 206,
     "selected_underrated_comedians": 12,
-    "priority_comedians_total": 219,
+    "priority_comedians_total": 218,
     "priority_comedians_without_movie_records": 4,
     "priority_comedians_with_unmatched_works": 27,
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3106,
     "tv_review_leads": 3331,
-    "youtube_review_candidates": 1898
+    "youtube_review_candidates": 1941
   },
   "comedians": [
     {
@@ -1090,7 +1090,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 13,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1171,16 +1171,6 @@
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
       "youtube_review_candidates": 13,
-      "independent_unmatched_works": [],
-      "needs_attention": false,
-      "coverage_claim": "incomplete_evidence_only"
-    },
-    {
-      "name": "Richard Lewis",
-      "priority": "established",
-      "movie_special_records": 2,
-      "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 4,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1860,7 +1850,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 13,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2040,7 +2030,7 @@
       "priority": "established",
       "movie_special_records": 5,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 3,
+      "youtube_review_candidates": 2,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2450,7 +2440,7 @@
       "priority": "established",
       "movie_special_records": 9,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 15,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
