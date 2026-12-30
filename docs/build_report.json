@@ -17,7 +17,7 @@
     "STUVWXYZ": 236,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3106,
+  "total_unique_records": 3107,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -720,6 +720,20 @@
       "last_checked": "2026-12-24"
     },
     {
+      "id": "tmdb:1893368",
+      "tmdb_id": 1893368,
+      "title": "Fringe Fellas - Shoot From The Hip Full Comedy Special",
+      "performer": null,
+      "release_date": "2026-12-20",
+      "poster_path": null,
+      "popularity": 0.0,
+      "original_language": "en",
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "tags": [],
+      "last_checked": "2026-12-30"
+    },
+    {
       "id": "tt1092633",
       "tmdb_id": 19905,
       "title": "The Goods: Live Hard, Sell Hard",
@@ -1103,8 +1117,8 @@
       "Comedy Underground with Dave Attell": 8,
       "This Is Not Happening": 26,
       "Tiffany Haddish Presents: They Ready": 13,
-      "ComicView": 12,
       "Gabriel Iglesias Presents Stand-Up Revolution": 19,
+      "ComicView": 12,
       "The Comedy Lineup": 16,
       "Gotham Comedy Live": 135,
       "Premium Blend": 97,
