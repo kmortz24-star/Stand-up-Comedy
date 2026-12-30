@@ -16,5 +16,6 @@ class LegendsOrder(unittest.TestCase):
         self.assertEqual(names, [n for n in c['legends_comedians'] if n in names])
         self.assertEqual(names[:4], ['George Carlin', 'Richard Pryor', 'Eddie Murphy', 'Robin Williams'])
         self.assertTrue(set(c['legends_comedians'][13:]) <= set(names))
-        self.assertFalse(set(names) & {'Joan Rivers','Bernie Mac','Jerry Seinfeld','Doug Stanhope','Dave Chappelle','Chris Rock'})
+        self.assertFalse(set(names) & {'Joan Rivers','Bernie Mac','Jerry Seinfeld','Richard Lewis','Dave Chappelle','Chris Rock'})
+        self.assertIn('Doug Stanhope', names)
         self.assertFalse({r['id'] for r in legends} & set(c['legends_excluded_ids']))
