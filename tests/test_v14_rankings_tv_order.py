@@ -9,17 +9,17 @@ from tv_catalogs import build_tv_series
 ROOT = Path(__file__).resolve().parents[1]
 
 class V14Tests(unittest.TestCase):
-    def test_top_rated_200_and_favorites_200_without_new_catalog_ids(self):
+    def test_top_rated_200_and_favorites_150_without_new_catalog_ids(self):
         cfg = json.loads((ROOT / 'config.json').read_text())
         self.assertEqual(cfg['ranked_list_size'], 200)
-        self.assertEqual(cfg['fan_favorites_size'], 200)
+        self.assertEqual(cfg['fan_favorites_size'], 150)
         records = [dict(id=f'tmdb:{i}', title=f'Comic {i} Special',
                         performer=f'Comic {i}', original_language='en',
                         vote_average=7.0 + (i % 25) / 20, vote_count=25 + i,
                         release_date='2020-01-01') for i in range(250)]
         rated, favorites = ranked_specials(records, cfg)
         self.assertEqual(len(rated), 200)
-        self.assertEqual(len(favorites), 200)
+        self.assertEqual(len(favorites), 150)
         self.assertEqual(len({r['id'] for r in rated}), 200)
 
     def test_tv_recognition_first_and_all_episodes_preserved(self):
