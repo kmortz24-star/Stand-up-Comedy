@@ -860,6 +860,32 @@ def build(records: list[dict], config: dict, out_dir: Path, today: date | None =
                 ]
             })
     write_json(out_dir / "manifest.json", manifest)
+    # Publish only IDs from actual emitted catalog pages, not unreviewed
+    # source data. YouTube-native standupyt_ cards already have own streams.
+    youtube_allow = {"version": 1, "movie": set(), "series": set()}
+    published_movies = set()
+    for catalog in manifest["catalogs"]:
+        kind = catalog["type"]
+        if kind not in ("movie", "series"):
+            continue
+        folder = out_dir / "catalog" / kind
+        pages = [folder / (catalog["id"] + ".json")]
+        pages += sorted((folder / catalog["id"]).glob("skip=*.json"))
+        for page in pages:
+            for meta in read_json(page, {}).get("metas", []):
+                ident = str(meta.get("id", ""))
+                if re.fullmatch(r"(?:tt\d{7,10}|tmdb:\d+)", ident):
+                    youtube_allow[kind].add(ident)
+                    if kind == "movie":
+                        published_movies.add(ident)
+    # Allow TMDB alternate movie IDs only for published, verified source IDs.
+    for record in records:
+        if record.get("id") in published_movies and str(record.get("tmdb_id", "")).isdigit():
+            youtube_allow["movie"].add("tmdb:" + str(record["tmdb_id"]))
+    write_json(out_dir / "youstream-allowlist.json", {
+        "version": 1, "movie": sorted(youtube_allow["movie"]),
+        "series": sorted(youtube_allow["series"])
+    })
     report = {"counts": counts, "total_unique_records": len(unique_records(records)), "needs_review": unassigned}
     if config.get("alphabet_unrated_only_established", False):
         # Compare the same build with the preference disabled, so this report
