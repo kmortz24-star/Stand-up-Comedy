@@ -1,0 +1,29 @@
+name: Validate Stand-Up YouStream Filter
+on:
+  push:
+    paths:
+      - 'youstream-filter/**'
+      - 'build_catalogs.py'
+      - 'config.json'
+      - 'tests/**'
+      - '.github/workflows/youstream-filter-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --test youstream-filter/worker.test.mjs
+      - run: python3 -m unittest discover -s tests -v
+      - name: Check generated allowlist without publishing
+        run: |
+          python3 build_catalogs.py --output /tmp/standup-test
+          python3 -c "import json; a=json.load(open('/tmp/standup-test/youstream-allowlist.json')); assert a['version']==1 and len(a['movie'])>=100; print('Movie IDs:',len(a['movie']),'Series IDs:',len(a['series']))"
