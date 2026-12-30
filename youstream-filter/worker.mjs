@@ -1,5 +1,6 @@
 // Stand-up-only YouStream gate. No video proxying; preserve upstream stream objects.
 const ALLOWLIST = "https://kmortz24-star.github.io/Stand-up-Comedy/youstream-allowlist.json";
+const MOVIE_CENTRAL = "https://raw.githubusercontent.com/kmortz24-star/Movie-Central/main/Catalog-Live.json";
 const ID = /^(?:tt\d{7,10}|tmdb:\d+)$/;
 let memo;
 function json(body, status=200) {
@@ -19,7 +20,29 @@ async function allowed(fetcher) {
   if (a.version !== 1 || !Array.isArray(a.movie) || !Array.isArray(a.series) ||
       a.movie.length < 100 || ![...a.movie,...a.series].every(x => typeof x === "string" && ID.test(x)))
     throw Error("invalid allowlist");
-  const value = {movie:new Set(a.movie), series:new Set(a.series)};
+  if (!a.movie_tmdb || typeof a.movie_tmdb !== "object" || Array.isArray(a.movie_tmdb))
+    throw Error("missing identity mapping");
+  const mc = await fetcher(MOVIE_CENTRAL, {redirect:"error"});
+  if (!mc.ok) throw Error("Movie Central catalog unavailable");
+  const catalog = (await mc.json()).catalogs;
+  const shared = new Set();
+  for (const app of ["major","minor"]) {
+    const rows = catalog?.[app];
+    if (!rows || typeof rows !== "object" || Array.isArray(rows) || !Object.keys(rows).length)
+      throw Error("invalid Movie Central catalog");
+    for (const ids of Object.values(rows)) {
+      if (!Array.isArray(ids) || !ids.every(x => /^\d+$/.test(String(x))))
+        throw Error("invalid Movie Central IDs");
+      for (const id of ids) shared.add(String(id));
+    }
+  }
+  if (shared.size < 100) throw Error("incomplete Movie Central catalog");
+  const movie = new Set(a.movie.filter(id => {
+    const tmdb = id.startsWith("tmdb:") ? id.slice(5) : a.movie_tmdb[id];
+    // Fail closed on unmapped IDs: can't prove they're absent from Movie Central.
+    return /^\d+$/.test(String(tmdb ?? "")) && !shared.has(String(tmdb));
+  }));
+  const value = {movie, series:new Set(a.series)};
   memo = {value, until:Date.now()+900000};
   return value;
 }
@@ -55,8 +78,8 @@ export function createHandler(fetcher=fetch) {
       if (isManifest) {
         const movies = [...a.movie].sort();
         const series = [...a.series].sort().map(x=>x+":");
-        return json({id:"com.kevin.youstream.standup.only",version:"1.0.0",name:"YouStream · Stand-Up Only",
-          description:"YouTube streams for approved Stand-Up Comedy titles only.",
+        return json({id:"com.kevin.youstream.standup.only",version:"1.1.0",name:"YouStream · Stand-Up Only",
+          description:"YouTube streams for approved stand-up titles not shared with Movie Central or Beyond.",
           types:["movie","series"],catalogs:[],idPrefixes:[...movies,...series],
           resources:[{name:"stream",types:["movie"],idPrefixes:movies},
                      {name:"stream",types:["series"],idPrefixes:series}]});
