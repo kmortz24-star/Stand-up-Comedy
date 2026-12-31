@@ -9,7 +9,7 @@
     "unmatched_work_leads": 57,
     "catalog_movie_records": 3107,
     "tv_review_leads": 3331,
-    "youtube_review_candidates": 1941
+    "youtube_review_candidates": 1989
   },
   "comedians": [
     {
@@ -158,7 +158,7 @@
       "priority": "established",
       "movie_special_records": 3,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 9,
+      "youtube_review_candidates": 8,
       "independent_unmatched_works": [
         {
           "title": "Flying Saucer Tour Vol. 1",
@@ -1090,7 +1090,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 1,
-      "youtube_review_candidates": 13,
+      "youtube_review_candidates": 20,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1100,7 +1100,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 16,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -1210,7 +1210,7 @@
       "priority": "established",
       "movie_special_records": 2,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 16,
+      "youtube_review_candidates": 15,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2100,7 +2100,7 @@
       "priority": "established",
       "movie_special_records": 6,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 24,
+      "youtube_review_candidates": 23,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2290,7 +2290,7 @@
       "priority": "established",
       "movie_special_records": 7,
       "tv_episode_review_leads": 3,
-      "youtube_review_candidates": 0,
+      "youtube_review_candidates": 21,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
@@ -2440,7 +2440,7 @@
       "priority": "established",
       "movie_special_records": 9,
       "tv_episode_review_leads": 0,
-      "youtube_review_candidates": 15,
+      "youtube_review_candidates": 17,
       "independent_unmatched_works": [],
       "needs_attention": false,
       "coverage_claim": "incomplete_evidence_only"
