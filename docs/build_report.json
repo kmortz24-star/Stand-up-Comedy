@@ -1,23 +1,23 @@
 {
   "counts": {
-    "New Specials": 152,
+    "New Specials": 151,
     "Top Rated": 200,
     "Fan Favorites": 150,
     "Comedy Roulette": 120,
-    "Hidden Gems": 284,
+    "Hidden Gems": 296,
     "Comedy Legends": 86,
     "Viral & Rising Comedians": 199,
     "Roasts & Comedy Events": 69,
-    "Comedians AB": 257,
+    "Comedians AB": 259,
     "CD": 248,
-    "EFGHI": 208,
+    "EFGHI": 209,
     "J": 246,
-    "KLM": 300,
+    "KLM": 303,
     "NOPQR": 234,
-    "STUVWXYZ": 236,
+    "STUVWXYZ": 237,
     "Stand-Up TV Shows": 37
   },
-  "total_unique_records": 3107,
+  "total_unique_records": 3112,
   "needs_review": [
     {
       "id": "tt0322129",
@@ -1124,13 +1124,13 @@
       "Premium Blend": 97,
       "Comedy Now!": 6,
       "John Oliver's New York Stand-Up Show": 26,
-      "The Half Hour": 74,
       "Comedy Central Stand-Up Presents": 34,
+      "The Half Hour": 74,
       "The Degenerates": 12,
       "Just for Laughs: All Access": 28,
+      "Live from the BBC": 18,
       "The New Negroes": 8,
-      "Live at Gotham": 30,
-      "Live from the BBC": 18
+      "Live at Gotham": 30
     },
     "playback_verified": false,
     "stream_source": "Other installed Nuvio stream addons; not hosted by this addon"
@@ -1140,8 +1140,8 @@
     "fallback": "YouTube external link",
     "counts": {
       "viral_and_rising_added": 194,
-      "hidden_gems_added": 254,
-      "alphabetical_full_specials_added": 379
+      "hidden_gems_added": 266,
+      "alphabetical_full_specials_added": 386
     }
   },
   "rankings": {
@@ -1312,7 +1312,7 @@
   },
   "english_language_policy": {
     "status": "Known non-English excluded; unknown language needs confirmation",
-    "known_non_english_source_records": 819,
+    "known_non_english_source_records": 822,
     "unknown_language_source_records": 0,
     "unknown_language_alphabetical_records": 0,
     "known_non_english_published_movie_records": 0,

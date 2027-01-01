@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt1992097",
+      "type": "movie",
+      "name": "Bruce Bruce: Losin' It!",
+      "poster": "https://image.tmdb.org/t/p/w500/4MCuebCikW3SHp3Zqul8vA3KW7b.jpg",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt39379814",
+      "type": "movie",
+      "name": "Bruce Bruce: I Ain't Playin'",
+      "poster": "https://image.tmdb.org/t/p/w500/evZxpA5suqQpfO5Mh2MRakMkQyz.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt2363109",
       "type": "movie",
       "name": "Bryan Callen: Man Class",

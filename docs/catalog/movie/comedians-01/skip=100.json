@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt34225422",
+      "type": "movie",
+      "name": "Anthony Jeselnik: Bones and All",
+      "poster": "https://image.tmdb.org/t/p/w500/lU96zGB4H8X1Jkrmh40J3I1enjE.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "standupyt_ts5FalYIzMw",
+      "type": "movie",
+      "name": "Anthony Jeselnik: Caligula - Full Special [YouTube]",
+      "poster": "https://i.ytimg.com/vi/ts5FalYIzMw/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/ts5FalYIzMw/hqdefault.jpg",
+      "description": "Anthony Jeselnik · 41 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "standupyt_U__1QOxB-n0",
       "type": "movie",
       "name": "ANTHONY RODIA - FULL COMEDY SPECIAL - TOTALLY RELATABLE #standupcomedy [YouTube]",
@@ -356,22 +372,6 @@
       "name": "Big Jay Oakerson: Them",
       "poster": "https://image.tmdb.org/t/p/w500/pnw36UdwFkZ9NCtN3bI6R5y8Syf.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tt36095265",
-      "type": "movie",
-      "name": "Big Jay Oakerson: They",
-      "poster": "https://image.tmdb.org/t/p/w500/1gHBOuBANf3jzNpL6tqwJ31qVKT.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "standupyt_b21DdX6d7TY",
-      "type": "movie",
-      "name": "Big Jay Oakerson | Dog Belly (Full Comedy Special) [YouTube]",
-      "poster": "https://i.ytimg.com/vi/b21DdX6d7TY/hqdefault.jpg",
-      "background": "https://i.ytimg.com/vi/b21DdX6d7TY/hqdefault.jpg",
-      "description": "Big Jay Oakerson · 59 min · YouTube upload. Preview candidate: availability and playback are not guaranteed; may open YouTube externally.",
-      "releaseInfo": "2024"
     }
   ]
 }

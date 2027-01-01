@@ -19987,6 +19987,20 @@
     "original_language": "en"
   },
   {
+    "id": "tmdb:1727381",
+    "tmdb_id": 1727381,
+    "title": "Jon Rudnitsky: Special Boy",
+    "performer": "Jon Rudnitsky",
+    "release_date": "2027-01-12",
+    "poster_path": "/y4GzXqBICZ9VQR9Oebk1XzTsENQ.jpg",
+    "popularity": 1.8882,
+    "original_language": "en",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2027-01-01"
+  },
+  {
     "id": "tmdb:1727661",
     "tmdb_id": 1727661,
     "title": "Mike Reid - Seriously Funny",
@@ -22661,6 +22675,20 @@
     "last_checked": "2026-12-15"
   },
   {
+    "id": "tt1665729",
+    "tmdb_id": 1881166,
+    "title": "Funny: The Documentary",
+    "performer": "Funny",
+    "release_date": "2027-01-15",
+    "poster_path": "/xl64pfkhZzW7Ua2w3C6Jg0maIe8.jpg",
+    "popularity": 0.5329,
+    "original_language": "en",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2027-01-01"
+  },
+  {
     "id": "tt2317255",
     "tmdb_id": 188215,
     "title": "The Secret Policeman's Ball",
@@ -22723,12 +22751,12 @@
     "performer": null,
     "release_date": "2026-04-17",
     "poster_path": null,
-    "popularity": 0.0996,
+    "popularity": 0.3262,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-25"
+    "last_checked": "2027-01-01"
   },
   {
     "id": "tmdb:1884384",
@@ -22737,12 +22765,12 @@
     "performer": null,
     "release_date": "2026-12-01",
     "poster_path": "/ns55ppmQH5EAgFmtU5pdtA084QT.jpg",
-    "popularity": 0.1408,
+    "popularity": 0.39,
     "original_language": "da",
     "vote_average": 0.0,
     "vote_count": 0,
     "tags": [],
-    "last_checked": "2026-12-25"
+    "last_checked": "2027-01-01"
   },
   {
     "id": "tmdb:1885728",
@@ -22843,6 +22871,20 @@
     "last_checked": "2026-12-28"
   },
   {
+    "id": "tmdb:1892281",
+    "tmdb_id": 1892281,
+    "title": "Tanguy Pastureau - Un monde hostile",
+    "performer": "Tanguy Pastureau",
+    "release_date": "2027-01-05",
+    "poster_path": "/s6hy5SODqeO1bp2bT6fmGPl9hfF.jpg",
+    "popularity": 0.1724,
+    "original_language": "fr",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2027-01-01"
+  },
+  {
     "id": "tmdb:1892695",
     "tmdb_id": 1892695,
     "title": "Matt Richardson: Brash",
@@ -22869,6 +22911,34 @@
     "vote_count": 0,
     "tags": [],
     "last_checked": "2026-12-30"
+  },
+  {
+    "id": "tmdb:1894748",
+    "tmdb_id": 1894748,
+    "title": "Rahul Dua: Allow Me",
+    "performer": "Rahul Dua",
+    "release_date": "2027-01-01",
+    "poster_path": "/pg3RhPM1XOn3xLwpGcP1jK26FeW.jpg",
+    "popularity": 0.0,
+    "original_language": "hi",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "tmdb:1894792",
+    "tmdb_id": 1894792,
+    "title": "Show dans la Baie fête l'humour au Mont-Saint-Michel molotov",
+    "performer": null,
+    "release_date": "",
+    "poster_path": null,
+    "popularity": 0.0,
+    "original_language": "fr",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "tags": [],
+    "last_checked": "2027-01-01"
   },
   {
     "id": "tt0808179",
