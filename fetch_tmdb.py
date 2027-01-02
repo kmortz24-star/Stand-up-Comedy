@@ -190,6 +190,26 @@ def discovery_names(config: dict, state: dict, cache: dict) -> tuple[list[str], 
     return list(unique.values()), {norm(x) for x in curated}
 
 
+def add_tv_discovery_names(names: list[str], tv_rows: list[dict]) -> tuple[list[str], set[str]]:
+    """Search verified TV-set performers even when absent from Wikidata and movies.
+
+    TV evidence is a discovery lead, not permission to publish a non-stand-up
+    film or bypass the existing language and quality filters.
+    """
+    unique = {norm(name): name for name in names}
+    tv_priority = set()
+    for row in tv_rows:
+        name = str(row.get("performer") or "").strip()
+        if not (3 <= len(name) <= 80 and len(re.findall(r"[a-z]", name.casefold())) >= 3):
+            continue
+        key = norm(name)
+        if not key:
+            continue
+        unique.setdefault(key, name)
+        tv_priority.add(key)
+    return list(unique.values()), tv_priority
+
+
 def scheduled_names(names: list[str], curated: set[str], state: dict, cache: dict,
                     *, today: date, max_searches: int,
                     tv_performers: set[str] | None = None) -> list[str]:
@@ -387,7 +407,7 @@ def fetch_all(api: TMDB, from_year: int, to_year: int, cache: dict, refresh_days
 
     names, curated = discovery_names(config, state, cache)
     tv_rows = read_json(ROOT / 'data' / 'tv_episode_candidates.json', [])
-    tv_priority = {norm(row['performer']) for row in tv_rows if row.get('performer')}
+    names, tv_priority = add_tv_discovery_names(names, tv_rows)
     due = scheduled_names(names, curated, state, cache, today=today,
                           max_searches=max_performer_searches, tv_performers=tv_priority)
     performer_hints = {}
