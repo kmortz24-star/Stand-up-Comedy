@@ -683,7 +683,7 @@
   "fan_favorites_min_rating": 6.5,
   "rankings_english_only": true,
   "alphabet_quality_min_votes": 15,
-  "alphabet_min_rating": 4.0,
+  "alphabet_min_rating": 4,
   "coverage_priority": {
     "established_extra": [
       "Doug Stanhope",
@@ -755,7 +755,12 @@
       "Vir Das",
       "Jerrod Carmichael",
       "Daniel Sloss",
-      "Alex Edelman"
+      "Alex Edelman",
+      "Tony Roberts",
+      "Aries Spears",
+      "Godfrey",
+      "Rachel Feinstein",
+      "Billy Gardell"
     ],
     "select_underrated": [
       "Josh Blue",
@@ -1212,7 +1217,14 @@
     "tt9618280",
     "tt12509942",
     "tt34379477",
-    "tt15338656"
+    "tt15338656",
+    "tt1611184",
+    "tt5085082",
+    "tt4973270",
+    "tt1876248",
+    "tt2040292",
+    "tt32201624",
+    "tt1860180"
   ],
   "legends_excluded_ids": [
     "tt14365068",
