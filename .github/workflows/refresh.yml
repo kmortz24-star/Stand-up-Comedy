@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: "23 9 * * *"
   workflow_dispatch:
+  # A verified missing-special correction should publish without waiting for
+  # the next daily run. Generated catalog/data commits do not match this path.
+  push:
+    branches: [main]
+    paths:
+      - 'data/manual_additions.json'
+      - '.github/workflows/refresh.yml'
 
 # Prevent manual and scheduled refreshes from fighting over the same branch.
 concurrency:
